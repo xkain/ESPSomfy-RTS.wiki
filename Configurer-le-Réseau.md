@@ -1,40 +1,9 @@
-# Connexion de réseau initiale
-
-Lorsque le logiciel est connecté pour la première fois, il démarre son propre réseau Wifi `ESPSomfyRTS` en mode Point d'accès (AP). Vous devrez vous connecter à ce réseau afin de pouvoir configurer ESPSomfy-RTS pour vous connecter à votre réseau. 
-
-1. ouvrez vos réseaux WiFi et connectez-vous au réseau non sécurisé nommé `ESPSomfyRTS`. 
-2. Une fois connecté, naviguez vers http://192.168.4.1 , la page d'accueil apparaîtra.
-3. sélectionnez la section `Réseau`.
-
-> [!IMPORTANT]
-> Ne vous inquiétez pas si le statut indique `Désactivé` pour la radio à ce stade. Elle ne sera activée qu'après la validation des broches (GPIO) dans une étape ultérieure. L'objectif immédiat est d'établir la connexion à votre réseau local.
-
-> [!NOTE]
-> Si vous utilisez un boîtier pré-assemblé [xkain], la radio est déjà activée et les GPIO sont préconfigurés.
-
-## Définir les options du système initial
-
-Lors de la première configuration, vous devez définir les paramètres de base pour adapter l'appareil à vos besoins.
-
-### Paramètres régionaux et apparence
-* **Identification** : Donnez un nom unique à votre appareil (Nom d'hôte). Si vous possédez plusieurs boîtiers, assurez-vous que chaque nom soit différent.
-* **Fuseau horaire** : Configurez votre zone géographique pour synchroniser l'heure. Vous pouvez également spécifier votre propre serveur NTP si nécessaire.
-* **Langue** : Depuis la version `v2.5.0`, l'interface est disponible en **Français**, Anglais et Allemand.
-* **Personnalisation graphique** : Vous pouvez choisir entre le **Mode Sombre**, **Mode Clair**, ou laisser le navigateur décider automatiquement. La couleur d'accentuation de l'interface est également personnalisable.
-
-### Connectivité avancée et mises à jour
-* **uPnP (SSDP)** : Si cette option est activée, votre appareil apparaîtra automatiquement dans les périphériques réseau de systèmes comme Microsoft Windows.
-* **Mises à jour logicielles** : ESPSomfy-RTS peut vérifier automatiquement sur GitHub si une nouvelle version est disponible. Une alerte s'affichera dans l'interface web (et dans Home Assistant si l'intégration est installée).
-
-<img alt="Capture d’écran 2026-02-28 à 18 28 22" src="https://github.com/user-attachments/assets/0454bdc0-f4b1-4a99-a651-57782c399789" />
-
-Une fois vos informations saisies, cliquez sur le bouton **Sauvegarder** pour appliquer les modifications.
 
 ## Configurez votre adaptateur réseau
 
 Vous devez d'abord indiquer si vous utilisez un adaptateur Ethernet câblé ou un WiFi. Si vous avez construit votre périphérique ESPsomfy-RTS à partir d'un module ESP32 qui dispose d'un port Ethernet RJ45 câblé et ne l'a pas connecté à votre réseau local, branchez-le maintenant. De toute façon, choisissez la section suivante pour vous connecter à votre réseau.
 
-### Utiliser une connexion WiFi
+#### Utiliser une connexion WiFi
 
 Appuyez sur le bouton `chercher réseau wi-fi` pour comme son nom l'indique rechercher les réseaux WiFi disponibles. Lorsque la liste apparait, sélectionnez votre réseau WiFi, il vous suffira de mettre le mot de passe de votre wifi et appuyez sur `sauvegarder`. Si vous utilisez un SSID caché, arrêtez-le. si votre SSID n'est pas répertorié, vous pouvez le taper dans le champ `SSID du réseau` et entrer votre mot de passe.
 
@@ -45,14 +14,14 @@ Une fois que vous avez entré les informations, vous pouvez cliquer sur le bouto
 ESPSomfy-RTS ne se connectera pas à votre réseau WiFi tant que vous n'êtes pas déconnecté du point d'accès dédié auquel vous êtes actuellement connecté. Donc, pour permettre à ESPsomfy-RTS de se connecter à votre réseau local, déconnectez votre ordinateur du réseau ESPsomfyRTS Wifi et/ou redemarrer ESPSomfy-RTS.
 
 
-### 📶 Utilisation d'un SSID caché
+#### Utilisation d'un SSID caché
 
 Si votre réseau Wi-Fi ne diffuse pas son nom publiquement, cochez la case **"Utiliser le SSID caché"**. 
 
 > [!TIP]
 > **Note sur la sécurité :** L'utilisation d'un SSID caché n'augmente pas réellement la sécurité de votre réseau. Au contraire, cela force vos appareils à "chercher" activement le réseau, ce qui peut les rendre plus identifiables de l'extérieur. Si vous recherchez une sécurité accrue, privilégiez un mot de passe complexe et un chiffrement robuste (WPA2/WPA3).
 
-#### Inconvénients et limitations
+##### Inconvénients et limitations
 L'utilisation d'un SSID caché entraîne deux contraintes majeures pour l'ESP32 :
 
 1. **Sélection du signal :** ESPSomfy-RTS ne pourra pas scanner le point d'accès (AP) le plus puissant. L'appareil se connectera au premier point d'accès qui répondra à sa requête. 
@@ -61,7 +30,7 @@ L'utilisation d'un SSID caché entraîne deux contraintes majeures pour l'ESP32 
 
 **Recommandation :** Pour une stabilité optimale, il est préférable de laisser votre SSID visible.
 
-### 🔄 Itinérance (Roaming)
+#### Itinérance (Roaming)
 
 À partir de la version `v2.4.1`, ESPSomfy-RTS prend en charge l'itinérance entre les différents points d'accès d'un **réseau maillé (Mesh)**. 
 
@@ -82,7 +51,7 @@ Par défaut, l'itinérance est **activée** pour garantir la meilleure stabilit�
 > [!TIP]
 > Si vous constatez des déconnexions fréquentes alors que votre boîtier est fixe, essayez de désactiver le Roaming pour stabiliser la connexion sur une seule borne.
 
-### 🔌 Utilisation de l'Ethernet (Câblé)
+### Utilisation de l'Ethernet (Câblé)
 
 Si votre appareil dispose d'un port Ethernet physique, cochez la case **"Connexion Ethernet"**. Cela affichera les options de configuration du matériel (PHY) spécifique à votre puce Ethernet.
 
@@ -105,7 +74,7 @@ ESPSomfy-RTS permet de basculer automatiquement sur le réseau Wi-Fi si le câbl
 
 <img alt="Capture d’écran 2026-02-28 à 19 21 21" src="https://github.com/user-attachments/assets/244c145a-ea55-462c-aae8-d05b73a86c2d" />
 
-### 🛡️ Validation et enregistrement
+#### Validation et enregistrement
 
 Une fois que vous aurez cliqué sur le bouton **"Enregistrer l'adaptateur"**, une fenêtre de confirmation apparaîtra. 
 
@@ -124,7 +93,7 @@ Une fois ces étapes validées, votre appareil tentera de se connecter via le c�
 
 <img  alt="Capture d’écran 2026-02-28 à 19 46 55" src="https://github.com/user-attachments/assets/2a3807e4-c2c3-446a-9e4e-2d9281d2cf66" />
 
-### 🌐 Connexion au réseau local
+### Connexion au réseau local
 
 Pour que **ESPSomfy-RTS** puisse rejoindre votre réseau domestique (Wi-Fi ou Ethernet), vous devez mettre fin à la session de configuration actuelle. L'appareil ne basculera pas tant qu'un utilisateur est encore connecté à son point d'accès temporaire.
 
@@ -146,7 +115,7 @@ Une fois le redémarrage terminé, vous pouvez accéder à l'interface de plusie
 > * En cas d'échec de connexion prolongé, le boîtier réactivera automatiquement son propre réseau `ESPSomfyRTS` pour vous permettre de corriger la configuration.
 > * **Hard Reset :** Si l'appareil reste totalement inaccessible malgré vos tentatives, une procédure de réinitialisation (Hard Reset) est possible. Les détails de cette procédure sont indiqués dans la section [Dépannage & Reset](./Depannage-Reset) à la fin de cette documentation.
 
-### 🌐 Gestion de l'adresse IP (DHCP vs Statique)
+### Gestion de l'adresse IP (DHCP vs Statique)
 
 Par défaut, **ESPSomfy-RTS** utilise le protocole **DHCP** de votre routeur pour obtenir automatiquement une adresse IP. 
 

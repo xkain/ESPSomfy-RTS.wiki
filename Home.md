@@ -1,0 +1,12 @@
+# Bienvenue sur le Wiki ESPSomfy-RTS (Fork [xkain])
+
+Ce projet est une branche dérivée du logiciel original développé par **[rstrouse](https://github.com/rstrouse/ESPSomfy-RTS)**. Il propose une approche **moderne et simplifiée** de l'interface, tout en intégrant des fonctionnalités ergonomiques supplémentaires pour faciliter la gestion de vos équipements Somfy RTS.
+
+
+### ⚙️ Cœur du système & Compatibilité
+
+Ce fork repose entièrement sur le **moteur et le protocole RTS** implémentés par l'auteur original. La fiabilité du signal et la compatibilité avec vos volets restent identiques au projet source.
+
+> [!NOTE]
+> Pour les détails techniques avancés (Installation, API, MQTT, intégrations ou fonctionnement interne du protocole), la documentation de **rstrouse** reste la référence absolue :
+> 📖 **[Consulter la documentation officielle](https://github.com/rstrouse/ESPSomfy-RTS/wiki)**

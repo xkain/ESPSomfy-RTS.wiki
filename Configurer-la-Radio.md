@@ -52,28 +52,39 @@ Le **RSSI** est votre indicateur de force du signal :
 ### Réglages Fins et Calibration
 Utilisez les **sliders** pour les ajustements globaux, ou les boutons **<** **>** pour une précision maximale. Les sélecteurs `1` `10` `100` permettent de définir le pas d'incrémentation.
 
-> [!TIP]
-> Des **info-bulles (?)** sont disponibles à côté de chaque réglage pour vous rappeler leur fonction.
-
 <p align="center">
   <img alt="Interface Radio Complète" src="https://github.com/user-attachments/assets/5c6a5a81-04b0-4d18-9f03-c9eb4a826b26" width="800" />
 </p>
 
-* **Fréquence de Base** : Standard RTS à **433.420 MHz**. Certains moteurs utilisent le **433.920 MHz**.
-* **Largeur de bande RX** : La "taille des oreilles" du module. Plus elle est étroite, moins il y a de parasites, mais plus la fréquence doit être précise.
-* **Déviation de Fréquence** : Définit l'écart nécessaire pour distinguer un signal du bruit ambiant.
-* **TX Puissance** : Réglée à **10dBm** par défaut. Peut être montée à 12dBm si vos volets sont très éloignés.
+#### 🛠️ Comment bien accorder votre module ?
+Les paramètres par défaut ne sont pas toujours optimaux pour votre environnement. Voici la procédure recommandée pour un réglage parfait :
 
+1. **Valeurs de départ** : Réglez la **Largeur de bande RX** sur `96.96 kHz` et la **Déviation** sur `11.43 kHz`. Cliquez sur **SAUVEGARDER**.
+2. **Test de distance** : Placez-vous avec une télécommande à environ **1 mètre** du boîtier et appuyez sur un bouton.
+3. **Observez le RSSI** : Le but est d'obtenir la valeur la plus proche de 0 (voir [Interpréter le RSSI](#interpréter-la-qualité-du-signal-rssi)). 
+    * *Un bon module (type E07-M1101D) peut descendre à -32dBm, alors qu'un module standard tournera autour de -60dBm à cette distance.*
 
-### Balayage des Fréquences (Scan)
+#### 📋 Détails des paramètres
+* **Fréquence de Base** : Standard RTS à **433.420 MHz**. Si vous modifiez cette valeur, faites-le par très petits incréments. Si vous êtes perdu, revenez à `433.420 MHz` et recommencez.
+* **Largeur de bande RX** : Contrôle la quantité de fréquences écoutées. 
+    * *Plus c'est étroit (gauche)* : Filtre le bruit, mais demande une fréquence ultra-précise. 
+    * *Plus c'est large (droite)* : Capte mieux les signaux qui dérivent, mais subit plus d'interférences.
+* **Déviation de Fréquence** : Détermine l'écart nécessaire pour valider un bit de donnée. Une valeur de `11.92 kHz` est souvent le meilleur compromis entre portée et réduction du bruit.
+* **TX Puissance** : Puissance à laquelle le boîtier "crie" vers vos volets. À **10dBm**, la portée est déjà bien supérieure à une télécommande Somfy classique.
 
+> [!TIP]
+> **Emplacement :** Ne placez jamais votre boîtier sur un micro-ondes ou à proximité immédiate d'appareils générant de fortes interférences, cela réduirait drastiquement la sensibilité de réception.
+
+---
+
+### 🔍 Balayage des Fréquences (Scan)
 Si vos volets ne répondent pas ou si vous ne connaissez pas la fréquence exacte de vos télécommandes d'origine, cet outil permet de calibrer automatiquement votre module CC1101.
 
 #### Procédure de détection
 1. Cliquez sur le bouton **BALAYER LES FRÉQUENCES**. Un popup interactif s'ouvre.
-2. **Action** : Maintenez enfoncé n'importe quel bouton de votre télécommande Somfy à proximité du boîtier.
-3. Observez le pic de signal et la valeur RSSI (voir [Interpréter le RSSI](#interpréter-la-qualité-du-signal-rssi)).
-3. **Analyse** : L'ESPSomfy-RTS scanne les fréquences. Lorsqu'un pic de signal est détecté, la fréquence s'affiche  (ex: `433.19 MHz`) et le graphique affiche un "pic" représentant l'intensité du signal.
+2. **Action** : Maintenez enfoncé n'importe quel bouton de votre télécommande Somfy à environ 1 mètre du boîtier.
+3. **Analyse** : L'ESPSomfy-RTS scanne les fréquences. Lorsqu'un pic de signal est détecté, la fréquence s'affiche (ex: `433.19 MHz`) et le graphique affiche un "pic" représentant l'intensité du signal.
+4. **RSSI** : Observez la force du signal pour confirmer la qualité (voir [Interpréter le RSSI](#interpréter-la-qualité-du-signal-rssi)).
 
 ---
 

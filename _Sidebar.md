@@ -1,4 +1,8 @@
 * [[Home]]
-* [[Configurer le Réseau]]
 * [[Configurer le Système]]
+  * [[OPTIONS]]
+  * [[SÉCURITÉ]]
+  * [[FIRMWARE]]
+* [[Configurer le Réseau]]
+
 * [[Configurer la Radio]]

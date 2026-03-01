@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Configurer le Système]]
-  * [OPTIONS](#options)
+  * [OPTIONS](#OPTIONS)
   * [SÉCURITÉ](#sécurité)
   * [FIRMWARE](#firmware)
 * [[Configurer le Réseau]]

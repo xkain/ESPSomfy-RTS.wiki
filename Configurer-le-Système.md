@@ -1,4 +1,4 @@
-# Définir les options du système
+# OPTIONS
 
 Cette page détaille chaque option présente dans le premier onglet de configuration. Pour garantir la prise en compte de vos réglages, suivez l'ordre d'affichage de l'interface.
 
@@ -31,7 +31,7 @@ Cette page détaille chaque option présente dans le premier onglet de configura
 > **Sauvegarde :** Une fois que vous avez passé en revue toutes les options de haut en bas, cliquez sur le bouton **Sauvegarder** pour enregistrer définitivement vos modifications en mémoire.
 
 ---
-# Définir les options de sécurité
+# SÉCURITÉ
 
 Cette section vous permet de protéger l'accès à votre interface ESPSomfy-RTS afin d'éviter toute manipulation non autorisée de vos volets ou de la configuration.
 
@@ -57,7 +57,7 @@ Cette section vous permet de protéger l'accès à votre interface ESPSomfy-RTS 
 
 ---
 
-# Informations Système & Mises à jour
+# FIRMWARE
 
 Cet onglet vous permet de surveiller l'état de santé de votre ESP32, de gérer les mises à jour et de consulter les crédits du projet.
 

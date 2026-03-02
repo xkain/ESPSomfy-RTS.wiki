@@ -64,7 +64,7 @@ Commencez par cliquer sur le Bouton ***AJOUTER VOLET** cela vous permettra d'acc
 * **Adresse Radio** : Un identifiant unique (24-bit). L'appareil en génère un par défaut (basé sur l'adresse MAC). **Ne le changez pas après l'appairage.**
 * **Temps de course (Timing)** : Le temps en millisecondes (1s = 1000ms) pour faire un trajet complet.
 * **Télécommande liée (Linke Remote)** : Télécommande physique déjà existante que l'ESPSomfy-RTS doit surveiller pour rester synchronisé.
-* **Capteurs** : Si votre appareil dispose de capteur solaire par exemple, vous pourrez l'activer ici.
+* **Type** : Si votre appareil dispose de capteur solaire par exemple, vous pourrez l'activer ici.
 
 
 ## Configuration d'un Volet (Détails)
@@ -178,38 +178,15 @@ Ces valeurs s'expriment en **millisecondes** (1s = 1000ms). C'est le secret d'un
 
 ---
 
-### Prochaines Étapes
+
 Une fois les réglages validés et le volet ajouté via le bouton **AJOUTER VOLET**, de nouvelles options apparaissent :
 
-1. **Sauvegarder Volet** : Enregistre vos modifications.
-2. **Appairer le Volet** : Lance la procédure pour lier numériquement l'ESP au moteur (le moteur doit être en mode "Prog").
-3. **Lier Télécommande** : Permet à l'ESPSomfy-RTS d'écouter vos télécommandes physiques existantes. Vous pouvez lier jusqu'à **5 canaux** par volet. Au-delà, l'auteur suggère avec humour de "simplifier votre vie car vous avez des télécommandes partout".
+* **APPAIRER VOLET** : Lance la procédure pour lier numériquement l'ESP au moteur (le moteur doit être en mode "Prog").
+* **DÉFINIR CODE** : Lance la procédure pour lier numériquement l'ESP au moteur (le moteur doit être en mode "Prog")
+* **APPAIRER TÉLÉCOMMANDE** : Permet à l'ESPSomfy-RTS d'écouter vos télécommandes physiques existantes. Vous pouvez lier jusqu'à **5 canaux** par volet. Au-delà, l'auteur suggère avec humour de "simplifier votre vie car vous avez des télécommandes partout".
 
----
----
----
-
-| Paramètre | Conseil de configuration |
-| :--- | :--- |
-| **Nom** | Soyez précis (ex: "Baie Vitrée"). Limité à 20 caractères. |
-| **Type** | Choisissez l'icône qui correspond (Volet, Store, Portail, Garage). |
-| **Temps Haut/Bas** | **Important :** Chronométrez votre volet. Si la descente prend 12,5s, entrez `12500`. |
-| **Inverser Pos.** | Par défaut, 100% = Fermé. Cochez cette case si vous préférez 100% = Ouvert. |
-
-#### 2. Appairage (Pairing)
-Une fois le volet créé, il faut "marier" l'ESPSomfy-RTS au moteur :
-1. Prenez votre télécommande d'origine.
-2. Appuyez sur le bouton **PROG** au dos jusqu'à ce que le volet fasse un bref va-et-vient (jog).
-3. Sur l'interface ESPSomfy-RTS, dans la fenêtre du volet, cliquez sur **APPAIRER LE VOLET**, puis sur le bouton **PROG** qui s'affiche à l'écran.
-4. Le volet doit refaire un va-et-vient : c'est réussi !
-
-#### 3. Liaison de télécommande (Link Remote)
-Pour que l'application sache quand vous utilisez vos vraies télécommandes :
-1. Cliquez sur **LIER TÉLÉCOMMANDE**. L'interface se met en écoute.
-2. Appuyez simplement sur le bouton **MONTER** de votre télécommande physique.
-3. L'application détecte l'adresse et ferme la fenêtre automatiquement.
-
----
+* **SAUVEGARDER VOLET** : Enregistre vos modifications.
+<img width="873" height="218" alt="Copie d&#39;écran_20260302_205047" src="https://github.com/user-attachments/assets/0a8b13fb-3ede-4865-84ac-c86fde159fa0" />
 
 ### 💡 Conseils
 
@@ -221,6 +198,50 @@ Pour que l'application sache quand vous utilisez vos vraies télécommandes :
 
 > [!NOTE]
 > **Position favorite (MY) :** Si votre moteur ne supporte pas nativement la position "MY", cochez la case **Simuler la position favorite**. L'ESPSomfy-RTS calculera lui-même le temps nécessaire pour atteindre votre position préférée.
+
+
+
+---
+---
+---
+
+
+#### 2. Appairage Volet (Pairing)
+
+L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mémoire du moteur. Cette procédure est identique à l'ajout d'une nouvelle télécommande Telis.
+
+> [!IMPORTANT]
+> **Le "Jog" est votre seul indicateur :** Les moteurs Somfy ne renvoient aucune confirmation numérique. La seule façon de savoir si l'opération a réussi est d'observer le volet faire un bref mouvement de va-et-vient (le "jog").
+
+**Procédure étape par étape :**
+
+1.  **Ouvir l'assistant** : Cliquer sur le bouton **APPAIRER VOLET** , l'assistant s'affichera
+    <img width="873" height="841" alt="Copie d&#39;écran_20260302_212014" src="https://github.com/user-attachments/assets/541cd76b-51da-4335-9af8-f8a0315333aa" />
+
+2.  **Ouvrez la mémoire du moteur** : Prenez votre télécommande d'origine (déjà fonctionnelle) et appuyez sur le bouton **PROG** au dos jusqu'à ce que le volet fasse un "jog".
+3.  **Préparez l'ESPSomfy-RTS** : Dans la liste des volets, cliquez sur l'icône d'édition (le crayon) ou restez sur la fenêtre si vous venez de cliquer sur "Ajouter".
+4.  **Lancez l'appairage** : Cliquez sur le bouton **APPAIRER LE VOLET**. Une fenêtre d'instruction s'ouvre.
+5.  **Validez l'enregistrement** : Cliquez sur le bouton **PROG** qui s'affiche sur votre écran. 
+    * Si le volet fait à nouveau un "jog", l'appairage est réussi !
+    * S'il ne bouge pas, ne validez pas. Réessayez l'étape 1.
+
+> [!WARNING]
+> **Honnêteté logicielle :** L'application vous demandera de confirmer si le volet a bougé. Ne dites pas "Oui" s'il ne l'a pas fait, sinon vous devrez passer par une procédure de désappairage pour recommencer proprement.
+
+> [!NOTE]
+> **Fonctionnement en "Bascule" (Toggle)** : L'appairage et le désappairage utilisent la même commande. Si le volet fait plus d'un va-et-vient, vous venez probablement de supprimer le lien au lieu de le créer.
+> **Portée Radio** : Comme le souligne l'auteur, la portée de l'ESPSomfy-RTS est impressionnante ("par-delà les collines et les vallons"). Si l'appairage échoue, le problème est rarement la distance, mais plutôt le mode programmation du moteur qui s'est refermé trop vite.
+
+---
+
+#### 3. Liaison de télécommande (Link Remote)
+Pour que l'application sache quand vous utilisez vos vraies télécommandes :
+1. Cliquez sur **LIER TÉLÉCOMMANDE**. L'interface se met en écoute.
+2. Appuyez simplement sur le bouton **MONTER** de votre télécommande physique.
+3. L'application détecte l'adresse et ferme la fenêtre automatiquement.
+
+---
+
 
 
 

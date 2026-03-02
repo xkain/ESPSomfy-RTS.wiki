@@ -206,45 +206,55 @@ Une fois les réglages validés et le volet ajouté via le bouton **AJOUTER VOLE
 ---
 
 
-#### 2. Appairage Volet (Pairing)
+## 2. Appairage Volet (Pairing)
 
-L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mémoire du moteur. Cette procédure est identique à l'ajout d'une nouvelle télécommande Telis.
+L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mémoire du moteur. Cette procédure est identique à l'ajout d'une nouvelle télécommande physique.
 
 > [!IMPORTANT]
 > **Le "Jog" est votre seul indicateur :** Les moteurs Somfy ne renvoient aucune confirmation numérique. La seule façon de savoir si l'opération a réussi est d'observer le volet faire un bref mouvement de va-et-vient (le "jog").
 
 **Procédure étape par étape :**
 
-1.  **Ouvir l'assistant** : Cliquer sur le bouton **APPAIRER VOLET** , l'assistant s'affichera
-    <img width="873" height="841" alt="Copie d&#39;écran_20260302_212014" src="https://github.com/user-attachments/assets/541cd76b-51da-4335-9af8-f8a0315333aa" />
-
+1.  **Ouvir l'assistant** : Cliquer sur le bouton **APPAIRER VOLET** , l'assistant s'affichera et vous indiquera toutes les étapes
 2.  **Ouvrez la mémoire du moteur** : Prenez votre télécommande d'origine (déjà fonctionnelle) et appuyez sur le bouton **PROG** au dos jusqu'à ce que le volet fasse un "jog".
-3.  **Préparez l'ESPSomfy-RTS** : Dans la liste des volets, cliquez sur l'icône d'édition (le crayon) ou restez sur la fenêtre si vous venez de cliquer sur "Ajouter".
-4.  **Lancez l'appairage** : Cliquez sur le bouton **APPAIRER LE VOLET**. Une fenêtre d'instruction s'ouvre.
-5.  **Validez l'enregistrement** : Cliquez sur le bouton **PROG** qui s'affiche sur votre écran. 
+3.  **Enregistrement** : Cliquez sur le bouton **PROG** de l'assistant. 
     * Si le volet fait à nouveau un "jog", l'appairage est réussi !
     * S'il ne bouge pas, ne validez pas. Réessayez l'étape 1.
+4.  **Valider Enregistrement** : Cliquez sur le bouton **VOLET APPAIRÉ**, l'assistant se fermera de lui-même, le bouton **APPAIRER VOLET** est devenu **DÉAPPAIRER VOLET**
+
+    <img width="873" height="841" alt="Copie d&#39;écran_20260302_212014" src="https://github.com/user-attachments/assets/541cd76b-51da-4335-9af8-f8a0315333aa" />
 
 > [!WARNING]
 > **Honnêteté logicielle :** L'application vous demandera de confirmer si le volet a bougé. Ne dites pas "Oui" s'il ne l'a pas fait, sinon vous devrez passer par une procédure de désappairage pour recommencer proprement.
 
 > [!NOTE]
+> ** *Désappairer volet** : suivre exactement le même processus que l'appairage
 > **Fonctionnement en "Bascule" (Toggle)** : L'appairage et le désappairage utilisent la même commande. Si le volet fait plus d'un va-et-vient, vous venez probablement de supprimer le lien au lieu de le créer.
 > **Portée Radio** : Comme le souligne l'auteur, la portée de l'ESPSomfy-RTS est impressionnante ("par-delà les collines et les vallons"). Si l'appairage échoue, le problème est rarement la distance, mais plutôt le mode programmation du moteur qui s'est refermé trop vite.
 
 ---
 
-#### 3. Liaison de télécommande (Link Remote)
-Pour que l'application sache quand vous utilisez vos vraies télécommandes :
-1. Cliquez sur **LIER TÉLÉCOMMANDE**. L'interface se met en écoute.
-2. Appuyez simplement sur le bouton **MONTER** de votre télécommande physique.
-3. L'application détecte l'adresse et ferme la fenêtre automatiquement.
+## 3. Liaison de télécommande (Link Remote)
+
+Pour que l'ESPSomfy-RTS puisse suivre précisément la position de vos volets, il doit "écouter" vos télécommandes physiques. Si vous ne liez pas vos télécommandes, l'interface affichera une position erronée dès que vous utiliserez un bouton réel.
+
+> [!IMPORTANT]
+> **Cas des Groupes :** Si vous avez une télécommande (ex: Telis 4 canaux) qui commande plusieurs volets en même temps, vous devez lier ce canal à **chaque volet** défini dans l'interface.
+
+**Procédure de liaison :**
+
+1.  **Ouvrez l'assistant** : Dans la fenêtre d'édition du volet, cliquez sur le bouton **LIER TÉLÉCOMMANDE**.
+2.  **Mise en écoute** : L'interface passe en mode "écoute" et attend un signal radio.
+3.  **Action physique** : Appuyez simplement sur un bouton de votre télécommande réelle (le bouton **MONTER** est le plus simple).
+4.  **Détection automatique** : Dès que l'ESPSomfy-RTS entend le signal, il capture l'adresse de la télécommande et ferme l'assistant automatiquement.
+
+  <img width="873" src="https://github.com/user-attachments/assets/4faa4a56-267b-497c-abea-b83f2558866b" />
+
+**Gestion des liaisons :**
+* **Plusieurs télécommandes** : Vous pouvez lier autant de télécommandes ou de capteurs que vous le souhaitez à un même volet.
+* **Suppression** : Si vous changez de télécommande ou si vous vous êtes trompé, cliquez simplement sur l'icône **Poubelle** dans la liste des télécommandes liées pour la supprimer.
 
 ---
-
-
-
-
 
 # GROUPES
 # RÉPÉTEUR

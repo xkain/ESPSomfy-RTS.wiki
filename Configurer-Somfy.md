@@ -4,7 +4,7 @@ Le choix du type détermine l'icône affichée ainsi que les contrôles disponib
 
 | Icône | Nom | Description | Fonctions |
 | :---: | :--- | :--- | :--- |
-| ![Roller Shade](https://github.com/user-attachments/assets/c7ec65be-8fe9-4889-9a5b-a7d58d32529b) | **Store enrouleur** | Toile pleine qui s'élève ou s'abaisse via un tube rotatif supérieur. | Haut, Bas, My |
+| ![Roller Shade](https://github.com/user-attachments/assets/cfe3c9dc-bcd2-41dd-8424-da4806c34011) | **Store enrouleur** | Toile pleine qui s'élève ou s'abaisse via un tube rotatif supérieur. | Haut, Bas, My |
 | ![Shutter](https://github.com/user-attachments/assets/b253781e-1335-45ad-ae43-dc73e4a29ec4) | **Volet roulant** | Tablier composé de lames articulées s'enroulant dans un coffre. | Haut, Bas, My, Soleil |
 | ![Blind](https://github.com/user-attachments/assets/117d8283-510d-40b4-b9b3-50d49ea603d2) | **Store Vénitien** | Lames reliées par des cordons. Inclut souvent un mécanisme d'inclinaison (Tilt). | Haut, Bas, My, Tilt, Soleil |
 | ![Drapery Left](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/d72cc04b-ba8b-4fe6-9fc1-d7e1b756d3a9) | **Rideau (Gauche)** | Tringle coulissante qui s'ouvre de la droite vers la gauche (fixé à gauche). | Haut, Bas, My, Soleil |

@@ -1,34 +1,3 @@
-### 📋 Liste des types de moteurs et fonctionnalités
-
-Le choix du type détermine l'icône affichée ainsi que les contrôles disponibles sur l'interface.
-
-| Icône | Nom | Description | Fonctions |
-| :---: | :--- | :--- | :--- |
-| ![Roller Shade](https://github.com/user-attachments/assets/cfe3c9dc-bcd2-41dd-8424-da4806c34011) | **Store enrouleur** | Toile pleine qui s'élève ou s'abaisse via un tube rotatif supérieur. | Haut, Bas, My |
-| ![Shutter](https://github.com/user-attachments/assets/b253781e-1335-45ad-ae43-dc73e4a29ec4) | **Volet roulant** | Tablier composé de lames articulées s'enroulant dans un coffre. | Haut, Bas, My, Soleil |
-| ![Blind](https://github.com/user-attachments/assets/117d8283-510d-40b4-b9b3-50d49ea603d2) | **Store Vénitien** | Lames reliées par des cordons. Inclut souvent un mécanisme d'inclinaison (Tilt). | Haut, Bas, My, Tilt, Soleil |
-| ![Drapery Left](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/d72cc04b-ba8b-4fe6-9fc1-d7e1b756d3a9) | **Rideau (Gauche)** | Tringle coulissante qui s'ouvre de la droite vers la gauche (fixé à gauche). | Haut, Bas, My, Soleil |
-| ![Drapery Right](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/3452a716-c4f8-413e-a1bc-7c37ae254a2d) | **Rideau (Droite)** | Tringle coulissante qui s'ouvre de la gauche vers la droite (fixé à droite). | Haut, Bas, My, Soleil |
-| ![Drapery Center](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/6bafd84b-fb8c-494a-8e3b-387ceafb775c) | **Rideau (Central)** | Rideau à deux panneaux s'ouvrant depuis le centre vers les côtés. | Haut, Bas, My, Soleil |
-| ![Awning](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/742aea43-6d6b-4a46-b2f3-6e159ab867a6) | **Store banne** | Mécanisme horizontal qui se déploie pour couvrir une zone (terrasse). | Haut, Bas, My, Soleil |
-| ![Garage 1](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/3205c98c-ec31-418a-b8e2-a48c2e23b54a) | **Garage (1 b.)** | Moteur avec une seule fonction cyclique (Toggle). **Note :** privilégiez la version 3 boutons si possible. | Cycle, Lumière |
-| ![Garage 3](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/461d710b-a19e-4316-8cee-dea116bcf894) | **Garage (3 b.)** | Porte de garage utilisant des commandes distinctes : Ouvrir, Fermer et Stop. | Haut, Bas, My, Lumière |
-| ![Dry Contact](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/a673d89e-fd1b-44e6-820c-41fd13923148) | **Contact Sec** | Appareils RTS pilotant des relais simples (ON/OFF alterné). | Cycle |
-| ![Dry Contact 2](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/a673d89e-fd1b-44e6-820c-41fd13923148) | **Contact Sec (2 b.)** | Micro-récepteurs utilisant un bouton pour l'ouverture et l'autre pour la fermeture. | Haut, Bas |
-| ![Gate Left](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/47bf8d7e-6451-4872-9406-f900e7af5ed1) | **Portail (Gauche)** | Contrôleur où Haut ouvre et Bas ferme. Vantail représenté à gauche. | Haut, Bas, My |
-| ![Gate Right](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/8f941b68-969b-4851-b58c-a6bd295e12a9) | **Portail (Droite)** | Contrôleur où Haut ouvre et Bas ferme. Vantail représenté à droite. | Haut, Bas, My |
-| ![Gate Center](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/eb7c7a7b-929e-4e6d-93f9-7d57daff8f5c) | **Portail (Double)** | Portail à deux battants s'ouvrant depuis le centre vers les côtés. | Haut, Bas, My |
-
----
-
-> [!TIP]
-> **Conseil pour les portes de garage :** Même si votre télécommande physique n'a qu'un bouton, essayez le type **Garage (3-button)**. La plupart des moteurs récents gèrent nativement les ordres séparés, ce qui est beaucoup plus fiable pour l'automatisation.
-
-
-
-
-
-
 # Pièces (Rooms)
 
 L'onglet **Pièces** est l'outil d'organisation principal de l'ESPSomfy-RTS. Il vous permet de segmenter vos moteurs par zones ou thématiques pour une navigation fluide.
@@ -90,7 +59,7 @@ Commencez par cliquer sur le Bouton ***AJOUTER VOLET** cela vous permettra d'acc
 <img alt="Capture d’écran 2026-03-02 à 17 24 54" src="https://github.com/user-attachments/assets/b7da6631-d9d1-4075-865f-e40767ec568e" />
 
 
-### ⚙️ Caractéristiques Techniques
+### Caractéristiques Techniques
 * **Capacité** : ESPSomfy-RTS peut gérer jusqu'à **32 moteurs**.
 * **Adresse Radio** : Un identifiant unique (24-bit). L'appareil en génère un par défaut (basé sur l'adresse MAC). **Ne le changez pas après l'appairage.**
 * **Temps de course (Timing)** : Le temps en millisecondes (1s = 1000ms) pour faire un trajet complet.
@@ -98,7 +67,7 @@ Commencez par cliquer sur le Bouton ***AJOUTER VOLET** cela vous permettra d'acc
 * **Capteurs** : Si votre appareil dispose de capteur solaire par exemple, vous pourrez l'activer ici.
 
 
-## ⚙️ Configuration d'un Volet (Détails)
+## Configuration d'un Volet (Détails)
 
 Chaque volet possède des paramètres spécifiques qui permettent d'ajuster sa précision et son comportement radio. Voici la description détaillée de chaque champ:
 
@@ -107,6 +76,30 @@ Chaque volet possède des paramètres spécifiques qui permettent d'ajuster sa p
 * **Nom** : Identifiant du volet (ex: *Salon*). Limité à **20 caractères**. Vous pouvez utiliser n'importe quel caractère imprimable.
 * **Pièce** : Permet d'assigner le volet à une zone (par défaut : **Accueil**).
 * **Type** : Définit l'icône et les boutons de contrôle. Le type identifie aussi les fonctions disponibles (ex: seuls les stores ont une gestion d'inclinaison/Tilt).
+
+
+   Le choix du type détermine l'icône affichée ainsi que les contrôles disponibles sur l'interface.
+
+   | Icône | Nom | Description | Fonctions |
+   | :---: | :--- | :--- | :--- |
+   | ![Roller Shade](https://github.com/user-attachments/assets/cfe3c9dc-bcd2-41dd-8424-da4806c34011) | **Store enrouleur** | Toile pleine qui s'élève ou s'abaisse via un tube rotatif supérieur. | Haut, Bas, My |
+   | ![Shutter](https://github.com/user-attachments/assets/d8a43f3e-0083-47ba-be9f-1329e71ac5a6) | **Volet roulant** | Tablier composé de lames articulées s'enroulant dans un coffre. | Haut, Bas, My, Soleil |
+   | ![Blind](https://github.com/user-attachments/assets/18c205d2-261b-48bd-91fe-1884e45ce93f) | **Store Vénitien** | Lames reliées par des cordons. Inclut souvent un mécanisme d'inclinaison (Tilt). | Haut, Bas, My, Tilt, Soleil |
+   | ![Drapery Left](https://github.com/user-attachments/assets/aba77bcb-0dac-448a-98fe-82035af283fd) | **Rideau (Gauche)** | Tringle coulissante qui s'ouvre de la droite vers la gauche (fixé à gauche). | Haut, Bas, My, Soleil |
+   | ![Drapery Right](https://github.com/user-attachments/assets/d13eaea2-0ca1-4a8a-b554-800fe0d887ea) | **Rideau (Droite)** | Tringle coulissante qui s'ouvre de la gauche vers la droite (fixé à droite). | Haut, Bas, My, Soleil |
+   | ![Drapery Center](https://github.com/user-attachments/assets/87567977-fd45-4cbf-a441-b8df6a6d735c) | **Rideau (Central)** | Rideau à deux panneaux s'ouvrant depuis le centre vers les côtés. | Haut, Bas, My, Soleil |
+   | ![Awning](https://github.com/user-attachments/assets/c242cc14-d57c-4d1b-87c9-948f6bbce7fe) | **Store banne** | Mécanisme horizontal qui se déploie pour couvrir une zone (terrasse). | Haut, Bas, My, Soleil |
+   | ![Garage 1](https://github.com/user-attachments/assets/c264f57a-4377-40fc-abbd-7f61b7961cc1) | **Garage (1 bouton)** | Moteur avec une seule fonction cyclique (Toggle). **Note :** privilégiez la version 3 boutons si possible. | Cycle, Lumière |
+   | ![Garage 3](https://github.com/user-attachments/assets/c264f57a-4377-40fc-abbd-7f61b7961cc1) | **Garage (3 boutons)** | Porte de garage utilisant des commandes distinctes : Ouvrir, Fermer et Stop. | Haut, Bas, My, Lumière |
+   | ![Dry Contact](https://github.com/user-attachments/assets/b6f6dc10-7a66-4c10-a734-b544cc4f2b42) | **Contact Sec** | Appareils RTS pilotant des relais simples (ON/OFF alterné). | Cycle |
+   | ![Dry Contact 2](https://github.com/user-attachments/assets/b6f6dc10-7a66-4c10-a734-b544cc4f2b42) | **Contact Sec (2 boutons)** | Micro-récepteurs utilisant un bouton pour l'ouverture et l'autre pour la fermeture. | Haut, Bas |
+   | ![Gate Left](https://github.com/user-attachments/assets/57b4b929-dcea-4e42-997c-de6f7e526441) | **Portail (Gauche)** | Contrôleur où Haut ouvre et Bas ferme. Vantail représenté à gauche. | Haut, Bas, My |
+   | ![Gate Right](https://github.com/user-attachments/assets/ff351bc2-cd2b-4ee8-988e-6f2618e4813a) | **Portail (Droite)** | Contrôleur où Haut ouvre et Bas ferme. Vantail représenté à droite. | Haut, Bas, My |
+   | ![Gate Center](https://github.com/user-attachments/assets/148a6d29-0e8f-48f9-ad72-cfbff06c2def) | **Portail (Double)** | Portail à deux battants s'ouvrant depuis le centre vers les côtés. | Haut, Bas, My |
+
+
+   > **Conseil pour les portes de garage :** Même si votre télécommande physique n'a qu'un bouton, essayez le type **Garage (3-button)**. La plupart des moteurs récents gèrent nativement les ordres séparés, ce qui est beaucoup plus fiable pour l'automatisation.
+
 
 
 * **Protocole** : Généralement **RTS** (56-bit). Vous avez néanmoins le choix d'utiliser `RTW`, `RTV`, `IO-Relay` ou `IO_Remote`.

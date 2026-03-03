@@ -22,23 +22,65 @@ Ces réglages définissent les paramètres appliqués **par défaut** lors de l'
 
 ---
 
-### Assignation des GPIO
-Depuis la version `v2.5.0`, un sélecteur de profil facilite grandement la configuration :
+### **Assignation des GPIO**
 
-1. **Par défaut** : `SCLK: GPIO18 | CSN: GPIO05 | MOSI: GPIO23 | MISO: GPIO19 | TX: GPIO13 | RX: GPIO12`
-2. **CC1101 - ESP32-D1** : `SCLK: GPIO18 | CSN: GPIO05 | MOSI: GPIO23 | MISO: GPIO19 | TX: GPIO21 | RX: GPIO22`
-3. **Définir manuellement** : Pour personnaliser intégralement le brochage selon vos besoins spécifiques.
+> Depuis la version `v2.5.0`, un sélecteur de profil vous permet de choisir rapidement votre configuration de broches (pinout). Trois options sont disponibles :
+1. **Par défaut** : (Auto-détection)
+    <details>
+    <summary>👉 Cliquez pour voir le détail selon votre puce (S2, S3, C3, Standard)</summary>
 
-<p align="center">
-  <img width="800" alt="Sélecteur GPIO" src="https://github.com/user-attachments/assets/2ce05dc2-bb73-4606-aca2-4a28db87ac4c" />
-</p>
+    * **ESP32 Standard** (WROOM, WROVER, Devkit C/V1)
+        | CC1101 | GPIO |
+        | :---: | :--- |
+        | SCLK / CSN / MOSI / MISO | 18 / 05 / 23 / 19 |
+        | TX / RX | 13 / 12 |
+ 
+    * **ESP32-S2** (Mini, Devkit)
+        | CC1101 | GPIO |
+        | :---: | :--- |
+        | SCLK / CSN / MOSI / MISO | 34 / 34 / 35 / 37 |
+        | TX / RX | 15 / 14 |
+
+    * **ESP32-S3** (4 ou 8 Mo Flash)
+        | CC1101 | GPIO |
+        | :---: | :--- |
+        | SCLK / CSN / MOSI / MISO | 12 / 10 / 11 / 13 |
+        | TX / RX | 15 / 14 |
+
+    * **ESP32-C3** (Toutes versions)
+        | CC1101 | GPIO |
+        | :---: | :--- |
+        | SCLK / CSN / MOSI / MISO | 15 / 14 / 16 / 17 |
+        | TX / RX | 13 / 12 |
+    </details>
+
+    > C'est l'option recommandée. L'application détecte votre chipset et applique automatiquement les broches standards.
+    > Vérifiez que votre modèle d'ESP32 correspond bien aux GPIO assignés avant de câbler.
+
+2. **CC1101 - ESP32-D1** :
+   _Profil spécifique pour les cartes de type D1 Mini ESP32._
+
+   | CC1101 | esp32 |
+   | :---: | :--- | 
+   | SCLK | GPIO18 |
+   | CSN | GPIO05 |
+   | MOSI | GPIO23 |
+   | MISO | GPIO19 |
+   | TX | GPIO21 |
+   | RX | GPIO22 | 
+
+
+3. **Définir manuellement** :
+   Choisissez cette option pour personnaliser intégralement le brochage selon vos besoins spécifiques ou si vous utilisez des broches non standards. 
+
+   <img width="800" alt="Sélecteur GPIO" src="https://github.com/user-attachments/assets/2ce05dc2-bb73-4606-aca2-4a28db87ac4c" />
+
 
 > [!NOTE]
-> **Interface SPI :** Les broches **SCLK, CSN, MOSI et MISO** doivent correspondre exactement au câblage physique. Si le message *"Radio not Initialized"* persiste, vérifiez ces paramètres en priorité.
-
-* **GDO0 / GDO2** : La transmission (TX) se fait obligatoirement via **GDO0**. La réception (RX) peut se faire sur GDO0 ou GDO2.
-* **Mode Multiplexé (Conseillé)** : Économisez une broche en reliant uniquement **GDO0** et en configurant RX et TX sur le même numéro de GPIO. L'appareil commutera automatiquement la fonction.
-* **Astuce diagnostic** : Si le RSSI s'agite mais qu'aucune commande n'est détectée, vos broches RX et TX sont probablement inversées.
+>* **Interface SPI :** Les broches **SCLK, CSN, MOSI et MISO** doivent correspondre exactement au câblage physique. Si le message *"Radio not Initialized"* persiste, vérifiez ces paramètres en priorité.
+>* **GDO0 / GDO2** : La transmission (TX) se fait obligatoirement via **GDO0**. La réception (RX) peut se faire sur GDO0 ou GDO2.
+>* **Mode Multiplexé (Conseillé)** : Économisez une broche en reliant uniquement **GDO0** et en configurant RX et TX sur le même numéro de GPIO. L'appareil commutera automatiquement la fonction.
+>* **Astuce diagnostic** : Si le RSSI s'agite mais qu'aucune commande n'est détectée, vos broches RX et TX sont probablement inversées.
 
 ---
 

@@ -274,17 +274,17 @@ La méthode est identique à celle d'une télécommande (**LIER TÉLÉCOMMANDE**
 
 Une fois que l'ESPSomfy-RTS entend le signal du capteur, l'assistant se ferme et le capteur apparaît dans la liste des appareils liés.
 
-### 5. Définir le Code Tournant (Setting a Rolling Code)
+### 5. Définir Code (Rolling Code)
 
 L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un volet. Cependant, cette fonctionnalité est à utiliser avec une **extrême prudence**.
 
 > [!CAUTION]
 > **Risque de désynchronisation :** Chaque commande envoyée incrémente ce code de 1 dans la mémoire du moteur. Si le code envoyé par l'ESPSomfy-RTS ne correspond pas à celui attendu par le moteur (à l'intérieur d'une petite fenêtre de tolérance), le moteur ignorera la commande par sécurité.
 
-**Ce qu'il faut savoir :**
-* **Utilité :** Cette option est principalement informative ou utile en cas de restauration d'une configuration sur un nouveau module.
-* **Conséquence d'une erreur :** Si vous désynchronisez le code, vous devrez probablement réinitialiser complètement la mémoire du moteur (procédure souvent fastidieuse).
-* **Conseil de l'auteur :** Vous pouvez cliquer sur le bouton **DÉFINIR LE CODE TOURNANT** juste pour satisfaire votre curiosité et voir la valeur actuelle, mais ne modifiez rien à moins de savoir exactement ce que vous faites. L'application veille sur vous, mais elle ne peut pas empêcher une erreur de saisie manuelle !
+> [!NOTE]
+> * **Utilité :** Cette option est principalement informative ou utile en cas de restauration d'une configuration sur un nouveau module.
+> * **Conséquence d'une erreur :** Si vous désynchronisez le code, vous devrez probablement réinitialiser complètement la mémoire du moteur (procédure souvent fastidieuse).
+> * **Conseil :** Vous pouvez cliquer sur le bouton **DÉFINIR CODE** juste pour satisfaire votre curiosité et voir la valeur actuelle, mais ne modifiez rien à moins de savoir exactement ce que vous faites. L'application veille sur vous, mais elle ne peut pas empêcher une erreur de saisie manuelle !
 
 <img width="899" height="704" alt="Copie d&#39;écran_20260303_205757" src="https://github.com/user-attachments/assets/c63aa1ed-da06-4fef-a0a7-8f49200a9720" />
 
@@ -307,7 +307,7 @@ L'auteur (un adepte de la précision technique "Type A") a conçu les groupes po
 
 
 
-## Ajouter et Éditer un Groupe
+### Ajouter et Éditer un Groupe
 
 La gestion des groupes est identique à celle des volets individuels :
 
@@ -323,15 +323,14 @@ La gestion des groupes est identique à celle des volets individuels :
 
 ### ⚙️ Paramètres du Groupe
 
-| Option | Description |
-| :--- | :--- |
-| **Name** | Nom du groupe (ex: "Tout le Rez-de-chaussée"). |
-| **Room** | Pièce assignée pour l'organisation du Dashboard. |
-| **Protocol** | Protocole radio (RTS). |
-| **Bit Length** | Généralement **56-bit**. |
-| **Remote Address** | Identifiant unique généré pour le groupe. |
-| **Reverse Direction** | Inverse le sens des commandes. |
-| **Repeat Commands** | Nombre de répétitions du signal pour garantir la réception. |
+
+ **Name :**  Nom du groupe (ex: "Tout le Rez-de-chaussée"). 
+ **Room :** | Pièce assignée pour l'organisation du Dashboard. 
+ **Protocol :**  Protocole radio (RTS). 
+ **Bit Length :**  Généralement **56-bit**. 
+ **Remote Address :**  Identifiant unique généré pour le groupe. 
+ **Reverse Direction :**  Inverse le sens des commandes. 
+ **Repeat Commands :**  Nombre de répétitions du signal pour garantir la réception. 
 
 ---
 

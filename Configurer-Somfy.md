@@ -231,7 +231,7 @@ L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mém
 
 ---
 
-## 3. Liaison de télécommande (Link Remote)
+### 3. Liaison de télécommande (Link Remote)
 
 Pour que l'ESPSomfy-RTS puisse suivre précisément la position de vos volets, il doit "écouter" vos télécommandes physiques. Si vous ne liez pas vos télécommandes, l'interface affichera une position erronée dès que vous utiliserez un bouton réel.
 
@@ -245,11 +245,36 @@ Pour que l'ESPSomfy-RTS puisse suivre précisément la position de vos volets, i
 3.  **Action physique** : Appuyez simplement sur un bouton de votre télécommande réelle (le bouton **MONTER** est le plus simple).
 4.  **Détection automatique** : Dès que l'ESPSomfy-RTS entend le signal, il capture l'adresse de la télécommande et ferme l'assistant automatiquement.
 
-  <img width="873" src="https://github.com/user-attachments/assets/4faa4a56-267b-497c-abea-b83f2558866b" />
+<img width="873" src="https://github.com/user-attachments/assets/4faa4a56-267b-497c-abea-b83f2558866b" />
 
-**Gestion des liaisons :**
-* **Plusieurs télécommandes** : Vous pouvez lier autant de télécommandes ou de capteurs que vous le souhaitez à un même volet.
-* **Suppression** : Si vous changez de télécommande ou si vous vous êtes trompé, cliquez simplement sur l'icône **Poubelle** dans la liste des télécommandes liées pour la supprimer.
+
+Une fois l'assistant fermé un bloc s'affiche indiquant l'adresse et le code de votre télécommande.
+
+> [!NOTE]
+>Pour supprimer l'apparaige de votre télécommande il suffit simplement de cliquer sur la croix rouge dans la liste des télécommandes liées pour la supprimer. 
+>Vous pouvez lier autant de télécommandes ou de capteurs que vous le souhaitez à un même volet.
+
+<img width="879" height="180" alt="Copie d&#39;écran_20260303_193240" src="https://github.com/user-attachments/assets/aef87e61-5e90-47ed-a0c1-a86883d37b9c" />
+
+### 4. Liaison des Capteurs (Linking Sensors)
+
+Si vous possédez des capteurs automatiques (comme le capteur de soleil/vent **Soliris** ou le capteur de vent **Eolis**), vous devez également les lier à vos volets ou stores, exactement comme s'il s'agissait d'une télécommande manuelle.
+
+Bien que ces capteurs n'envoient pas de commandes "bouton", l'ESPSomfy-RTS intercepte leurs signaux radio et les traduit en actions (ex: "Le vent souffle trop fort, le store remonte"). Sans cette liaison, votre interface ne saura pas que le store s'est replié par sécurité.
+
+**Procédure pour les capteurs :**
+
+La méthode est identique à celle d'une télécommande (**LIER TÉLÉCOMMANDE**), mais vous devez forcer le capteur à émettre un signal pendant que l'assistant est en écoute.
+
+* **Options pour déclencher le signal :**
+    * Faire tourner l'anémomètre (le "moulinet") rapidement (un sèche-cheveux ou un souffleur de feuilles font l'affaire).
+    * Couvrir le capteur solaire pour simuler un changement de luminosité.
+    * Appuyer brièvement sur le bouton **PROG** du capteur s'il en possède un.
+    * *L'astuce de l'auteur :* Agiter un os de poulet cru en l'air jusqu'à ce que la fenêtre disparaisse. Ça n'aide pas techniquement, mais ça fera parler vos voisins et vous donnera une idée pour le dîner.
+
+Une fois que l'ESPSomfy-RTS entend le signal du capteur, l'assistant se ferme et le capteur apparaît dans la liste des appareils liés.
+
+---
 
 ---
 

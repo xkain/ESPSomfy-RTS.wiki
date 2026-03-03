@@ -27,20 +27,17 @@ Si vous possédez de nombreux volets, l'affichage sur une seule page peut vite d
 
 1. Rendez-vous dans l'onglet **Somfy** > **Pièces**.
 
-<p align="center">
-  <img width="800" alt="Onglet Pièces" src="https://github.com/user-attachments/assets/ed6a837e-cd55-4bfc-972a-8fad8967783b" />
-</p>
+   <img width="800" alt="Onglet Pièces" src="https://github.com/user-attachments/assets/ed6a837e-cd55-4bfc-972a-8fad8967783b" />
 
 2. Cliquez sur le bouton **AJOUTER PIÈCE**, entrez le nom souhaité, puis validez en cliquant à nouveau sur **AJOUTER PIÈCE**.
 
-<p align="center">
-  <img width="800" alt="Ajout de pièce" src="https://github.com/user-attachments/assets/da46bf06-8d25-4cde-88c1-a50ad4088e1b" />
-</p>
-
-> [!NOTE]
-> Une fois la pièce créée, le bouton se transforme en **SAUVEGARDER PIÈCE**. Cela vous permet de modifier le nom à tout moment. Une fois l'édition terminée, votre nouvelle pièce apparaît dans la liste.
+   <img width="800" alt="Ajout de pièce" src="https://github.com/user-attachments/assets/da46bf06-8d25-4cde-88c1-a50ad4088e1b" />
 
 3. Une fois créées, ces pièces seront disponibles dans les menus déroulants lors de la configuration de vos **Volets** ou de vos **Groupes**.
+
+
+> [!NOTE]
+> Une fois la pièce créée, le bouton **AJOUTER PIÈCE** devient **SAUVEGARDER PIÈCE**. Cela vous permet de modifier le nom à tout moment. Une fois l'édition terminée, votre nouvelle pièce apparaît dans la liste.
 
 > [!TIP]
 > **Astuce d'organisation :** Vous pouvez réorganiser l'ordre d'affichage de vos pièces très facilement grâce à un système de **Glisser/Déposer** directement dans la liste.
@@ -54,7 +51,7 @@ Si vous possédez de nombreux volets, l'affichage sur une seule page peut vite d
 # VOLETS (Shades)
 
 
-Commencez par cliquer sur le Bouton ***AJOUTER VOLET** cela vous permettra d'accéder à la page de création d'une "identité numérique" pour votre appareil. Pour que le système fonctionne parfaitement et reste synchronisé avec vos télécommandes physiques, il a besoin de connaître les caractéristiques techniques de votre moteur (Nom, Type, temps de course, type de protocole, etc.).
+Commencez par cliquer sur le Bouton **AJOUTER VOLET** cela vous permettra d'accéder à la page de création d'une "identité numérique" pour votre appareil. Pour que le système fonctionne parfaitement et reste synchronisé avec vos télécommandes physiques, il a besoin de connaître les caractéristiques techniques de votre moteur (Nom, Type, temps de course, type de protocole, etc.).
 
 <img alt="Capture d’écran 2026-03-02 à 17 24 54" src="https://github.com/user-attachments/assets/b7da6631-d9d1-4075-865f-e40767ec568e" />
 
@@ -228,7 +225,7 @@ L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mém
 > **Honnêteté logicielle :** L'application vous demandera de confirmer si le volet a bougé. Ne dites pas "Oui" s'il ne l'a pas fait, sinon vous devrez passer par une procédure de désappairage pour recommencer proprement.
 
 > [!NOTE]
-> ** *Désappairer volet** : suivre exactement le même processus que l'appairage
+> ** **Désappairer volet** : suivre exactement le même processus que l'appairage
 > **Fonctionnement en "Bascule" (Toggle)** : L'appairage et le désappairage utilisent la même commande. Si le volet fait plus d'un va-et-vient, vous venez probablement de supprimer le lien au lieu de le créer.
 > **Portée Radio** : Comme le souligne l'auteur, la portée de l'ESPSomfy-RTS est impressionnante ("par-delà les collines et les vallons"). Si l'appairage échoue, le problème est rarement la distance, mais plutôt le mode programmation du moteur qui s'est refermé trop vite.
 

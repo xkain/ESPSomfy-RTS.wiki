@@ -274,10 +274,90 @@ La méthode est identique à celle d'une télécommande (**LIER TÉLÉCOMMANDE**
 
 Une fois que l'ESPSomfy-RTS entend le signal du capteur, l'assistant se ferme et le capteur apparaît dans la liste des appareils liés.
 
----
+### 5. Définir le Code Tournant (Setting a Rolling Code)
+
+L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un volet. Cependant, cette fonctionnalité est à utiliser avec une **extrême prudence**.
+
+> [!CAUTION]
+> **Risque de désynchronisation :** Chaque commande envoyée incrémente ce code de 1 dans la mémoire du moteur. Si le code envoyé par l'ESPSomfy-RTS ne correspond pas à celui attendu par le moteur (à l'intérieur d'une petite fenêtre de tolérance), le moteur ignorera la commande par sécurité.
+
+**Ce qu'il faut savoir :**
+* **Utilité :** Cette option est principalement informative ou utile en cas de restauration d'une configuration sur un nouveau module.
+* **Conséquence d'une erreur :** Si vous désynchronisez le code, vous devrez probablement réinitialiser complètement la mémoire du moteur (procédure souvent fastidieuse).
+* **Conseil de l'auteur :** Vous pouvez cliquer sur le bouton **DÉFINIR LE CODE TOURNANT** juste pour satisfaire votre curiosité et voir la valeur actuelle, mais ne modifiez rien à moins de savoir exactement ce que vous faites. L'application veille sur vous, mais elle ne peut pas empêcher une erreur de saisie manuelle !
+
+<img width="899" height="704" alt="Copie d&#39;écran_20260303_205757" src="https://github.com/user-attachments/assets/c63aa1ed-da06-4fef-a0a7-8f49200a9720" />
+
 
 ---
+
 
 # GROUPES
+
+Depuis la version `v2.0.0`, l'ESPSomfy-RTS permet de créer des groupes de volets. Contrairement à une exécution séquentielle (un volet après l'autre), cette fonctionnalité utilise une **adresse radio unique** partagée pour une synchronisation parfaite.
+
+<img alt="Capture d’écran 2026-03-03 à 21 20 29" src="https://github.com/user-attachments/assets/04b82b16-b7ce-4605-bd07-3ea96f36a40e" />
+
+### Pourquoi utiliser les Groupes ?
+L'auteur (un adepte de la précision technique "Type A") a conçu les groupes pour éviter l'effet de vague lors de l'envoi de commandes à plusieurs moteurs.
+
+* **Synchronisation native** : Une seule commande est diffusée. Tous les moteurs reçoivent l'ordre simultanément et démarrent en même temps.
+* **Performance radio** : Réduit considérablement le trafic sur la fréquence 433.42MHz, évitant les collisions de signaux.
+* **Limitation technique** : Les groupes ne supportent pas le positionnement en pourcentage (%). En raison des différences de timing entre chaque moteur, les commandes sont limitées à **MONTER**, **DESCENDRE** et **STOP (MY)**.
+
+
+
+## Ajouter et Éditer un Groupe
+
+La gestion des groupes est identique à celle des volets individuels :
+
+1.  **Accès** : `Configuration (engrenages)` > `Somfy` > `Groups`.
+2.  **Ajout** : Cliquez sur **Add Group**. 
+    * *Note : Vous devez enregistrer le groupe avec un nom avant de pouvoir l'appairer.*
+3.  **Édition** : Cliquez sur l'icône **Crayon** à côté du groupe souhaité.
+
+
+
+
+---
+
+### ⚙️ Paramètres du Groupe
+
+| Option | Description |
+| :--- | :--- |
+| **Name** | Nom du groupe (ex: "Tout le Rez-de-chaussée"). |
+| **Room** | Pièce assignée pour l'organisation du Dashboard. |
+| **Protocol** | Protocole radio (RTS). |
+| **Bit Length** | Généralement **56-bit**. |
+| **Remote Address** | Identifiant unique généré pour le groupe. |
+| **Reverse Direction** | Inverse le sens des commandes. |
+| **Repeat Commands** | Nombre de répétitions du signal pour garantir la réception. |
+
+---
+
+### 🔗 Appairage du Groupe aux Moteurs
+
+Pour qu'un moteur réponde au groupe, il doit enregistrer l'adresse du groupe dans sa mémoire. Répétez ces étapes pour chaque moteur membre :
+
+1.  **Mode Programmation** : Prenez la télécommande individuelle du volet et appuyez sur **PROG** jusqu'au va-et-vient (jog) du volet.
+2.  **Liaison radio** : Dans la fenêtre d'édition du groupe sur l'interface ESPSomfy-RTS, cliquez sur le bouton **Pair**.
+3.  **Validation** : Le volet effectue un second "jog" pour confirmer l'enregistrement du groupe.
+
+
+
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
 # RÉPÉTEUR
 # TÉLÉCOMMANDE VIRTUELLE

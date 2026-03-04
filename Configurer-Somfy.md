@@ -322,7 +322,7 @@ La gestion des groupes est identique à celle des volets individuels :
 
 * **Nom** : Identifiant du Groupe (ex: *Groupe Salon*). Limité à **20 caractères**. Vous pouvez utiliser n'importe quel caractère imprimable.
 * **Pièce** : Permet d'assigner le Groupe à une zone (par défaut : **Accueil**).
-* **Protocole** : Généralement **RTS** (56-bit). Vous avez néanmoins le choix d'utiliser `RTW`, `RTV`, `IO-Relay` ou `IO_Remote`.
+* **Protocole** : Généralement **RTS** (56-bit). Vous avez néanmoins le choix d'utiliser `RTW`, `RTV`.
     * **RTS** : Protocole standard.
     * **RTW** : Ce protocole est apparu en Europe sous la marque ASA Motors.
     * **RTV** : Variante du protocole où les moteurs sont marqués pour fonctionner à **433.92 MHz**.
@@ -347,34 +347,88 @@ La gestion des groupes est identique à celle des volets individuels :
 > * Le bouton **ASSORCIER VOLET** apparait, nous allons donc pouvoir associer un volet dans le groupe
 
 
----
-
-###  Assorcier Volet au Groupe
+### Associer Volet au Groupe
 
 Pour qu'un moteur réponde au groupe, il doit enregistrer l'adresse du groupe dans sa mémoire. Répétez ces étapes pour chaque moteur membre :
 
-1.  **ASSOCIER VOLET :** Cliquer sur le bouton, l'assistant s'affichera et vous aidera étape par étape.
-2.  **Sélectionner Volet :**  choisisser le volet que vous voulez associer au groupe puis cliquer sur **SUIVANT**
-3.  **Ouvrir la mémoire : ** Prenez la télécommande individuelle du volet et appuyez sur **PROG** jusqu'au va-et-vient (jog) du volet.
-3.  **Confirmation de réponse** : un popup apparait vous demandant la confirmation pour **OUI** ou par **NON** si le volet a bien fait le va-et-vient (jog) , une fois confirmé le popup se fermera de lui-même.
-4.  **Validation** : Cliquer sur le bouton **APPARIRER AU GROUPE** Le volet effectue un second "jog" pour confirmer l'enregistrement du groupe. Un dernier popup apparaitra pour que vous confirmiez que le volet a bien effectué le second va-et-vient (jog).
+1.  **Lancer l'assistant** : Cliquez sur **ASSOCIER VOLET**.
+    <img width="878" alt="Copie d&#39;écran_20260304_195634" src="https://github.com/user-attachments/assets/c390020c-3460-45ff-b884-92e3eba1b4b0" />
+
+2.  **Sélection** : Choisissez le volet à intégrer au groupe puis cliquez sur **SUIVANT**.
+    <img width="878" height="687" alt="Copie d&#39;écran_20260304_195727" src="https://github.com/user-attachments/assets/33db879c-a6ba-49c3-b7b6-2c0d556cf6fa" />
+on** : Choisissez le volet à intégrer au groupe puis cliquez sur **SUIVANT**.
+
+3.  **Ouvrir la mémoire** : Prenez la télécommande individuelle du volet et appuyez sur le bouton **PROG** (au dos) jusqu'au va-et-vient (jog) du volet.
+4.  **Confirmation** : Un popup vous demande de confirmer si le volet a bien effectué son mouvement.
+    <img width="881" height="787" alt="Copie d&#39;écran_20260304_195752" src="https://github.com/user-attachments/assets/c1cd152a-18b4-448d-a52f-a09223826370" />
+
+5.  **Validation** : Cliquez sur **APPAIRER AU GROUPE**. Le volet effectue un second "jog" pour confirmer l'enregistrement.
+
+    <img  alt="Copie d&#39;écran_20260304_195819" src="https://github.com/user-attachments/assets/f3c71b43-9c32-447e-ae4b-5d1b4a4885f5" />
+
+6.  **Finalisation** : Confirmez une dernière fois dans le popup final.
+
+    <img alt="Copie d&#39;écran_20260304_195826" src="https://github.com/user-attachments/assets/f39cdfbd-07ab-44f6-96b2-5f14241803dd" />
 
 
+
+Félicitations ! Vous avez un volet dans votre groupe et les boutons de commande sont désormais actifs.
+
+<img width="881" height="397" alt="Copie d&#39;écran_20260304_195835" src="https://github.com/user-attachments/assets/d49af573-dd06-424b-af71-c9d073667bb8" />
+
+
+> [!TIP]  
+> * Puisque l'adresse du groupe est physiquement enregistrée dans la mémoire du moteur, sa suppression nécessite une procédure de "désassociation" radio.
+> * Pour retirer un volet du groupe, cliquez sur la **croix rouge** dans la liste des volets associés et suivez le même processus.
+> * Cette étape est indispensable pour que le moteur "oublie" l'adresse du groupe et ne réponde plus aux commandes collectives.
+
+---
+
+
+# Répéteur (Repeaters)
+
+L'ESPSomfy-RTS inclut une fonction de répétition de signal. L'appareil "écoute" les trames radio de vos télécommandes physiques et les réémet instantan
+
+<img width="1400" height="1050" alt="Capture d’écran 2026-03-04 à 21 16 56" src="https://github.com/user-attachments/assets/e8f992dd-3ed7-49c0-b7f2-14dd142b8a12" />
+ément pour étendre leur portée.
+
+
+### Pourquoi utiliser le Répéteur ?
+Cette fonction est utile lorsqu'une télécommande physique est située trop loin d'un volet pour l'actionner directement. L'ESPSomfy-RTS capte le signal et le renvoie avec la puissance de sa propre radio, servant ainsi de "pont" entre la télécommande et le moteur.
+
+### ⚙️ Fonctionnement technique
+* **Analyse de trame** : À chaque réception, l'ESPSomfy-RTS vérifie si l'adresse source figure dans sa liste de répéteurs.
+* **Moment de silence** : Pour éviter les collisions radio (deux émetteurs parlant en même temps), le système attend un bref instant de silence radio après la fin de l'émission originale avant de répéter la trame.
+* **Portée** : La portée de l'ESPSomfy-RTS étant généralement supérieure à celle d'une petite télécommande, le signal répété atteint plus facilement les moteurs cibles.
+
+
+### ⚠️ Précautions et Limitations
+L'utilisation de répéteurs augmente le trafic radio. Un usage excessif peut saturer la bande de fréquence 433 MHz.
+
+> [!CAUTION]
+> **Risque de boucle infinie (Infinite Loop) :**
+> Si vous possédez plusieurs appareils ESPSomfy-RTS, **ne configurez jamais la même télécommande comme répéteur sur plus d'un appareil**. 
+> Les appareils se renverraient le signal mutuellement à l'infini (A répète vers B, B répète vers A, etc.), paralysant totalement votre installation radio. **Une télécommande = Un seul appareil répéteur.**
+
+
+###  Configurer un Répéteur
+
+La procédure est automatisée grâce à la fonction de scan :
+
+1.  **Accès** : Allez dans la section `Somfy` > Onglet `Repeaters`.
+2.  **Lancer le scan** : Cliquez sur le bouton **CHERCHER TÉLÉCOMMANDE** (*Scan Remote*).
+3.  **Capture** : L'assistant s'affiche. Appuyez sur n'importe quel bouton de votre télécommande physique.
+
+    <img width="1053" height="809" alt="Copie d&#39;écran_20260304_211703" src="https://github.com/user-attachments/assets/069700fd-e024-4b96-b043-9e353e19e055" />
+
+4.  **Confirmation** : Dès que le signal est entendu, l'assistant se ferme et l'adresse de la télécommande est ajoutée à la liste des répéteurs actifs.
+
+    <img width="1053" height="455" alt="Copie d&#39;écran_20260304_211624" src="https://github.com/user-attachments/assets/67547532-da60-476f-998c-8dac11aa8dd1" />
 
 
 
 ---
 
 
-
-
-
-
-
-
-
-
-
-
-# RÉPÉTEUR
+---
 # TÉLÉCOMMANDE VIRTUELLE

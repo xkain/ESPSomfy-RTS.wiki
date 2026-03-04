@@ -61,7 +61,7 @@ Commencez par cliquer sur le Bouton **AJOUTER VOLET** cela vous permettra d'acc�
 * **Adresse Radio** : Un identifiant unique (24-bit). L'appareil en génère un par défaut (basé sur l'adresse MAC). **Ne le changez pas après l'appairage.**
 * **Temps de course (Timing)** : Le temps en millisecondes (1s = 1000ms) pour faire un trajet complet.
 * **Télécommande liée (Linke Remote)** : Télécommande physique déjà existante que l'ESPSomfy-RTS doit surveiller pour rester synchronisé.
-* **Type** : Si votre appareil dispose de capteur solaire par exemple, vous pourrez l'activer ici.
+* **Capteur** : Si votre appareil dispose de capteur solaire par exemple, vous pourrez l'activer ici.
 
 
 ## Configuration d'un Volet (Détails)
@@ -104,6 +104,7 @@ Chaque volet possède des paramètres spécifiques qui permettent d'ajuster sa p
     * **RTW** : Ce protocole est apparu en Europe sous la marque ASA Motors.
     * **RTV** : Variante du protocole où les moteurs sont marqués pour fonctionner à **433.92 MHz**.
     * _Pour **IO-Relay** et **IO_Remote** : Veuillez vous référer à la page [Contrôle des moteurs avec GPIO](url)._
+      > _Si vous avez par exemple défini **RTW** lors que la configuration de la Radio alors **RTW** sera proposé par defaut._
 * **Bits** : Vous pouvez choisir entre **56-bit** et **80-bit**. Les modèles à molette d'orientation (Tilt) utilisent souvent le **80-bit**, si vous avez défini **80-bit** lors que la configuration de la Radio alors **80-bit** sera proposé par defaut et vice-versa.
 * **ID Télécommande (Adresse)** : Un identifiant unique de 24 bits. 
   * Par défaut, il est généré à partir de l'adresse MAC de votre ESP32.
@@ -165,12 +166,12 @@ Ces valeurs s'expriment en **millisecondes** (1s = 1000ms). C'est le secret d'un
    _Note : Pour que cela fonctionne, un capteur physique doit être lié au moteur._
 
 * **Commandes (Inverser)** : À utiliser si le volet descend quand vous appuyez sur "Monter". 
-  * *L'avis de l'auteur :* "Honnêtement, monter n'est pas descendre. Si c'est inversé, votre moteur est mal configuré et vous devriez normalement inverser le sens sur le moteur lui-même. Cette case vous permet toutefois de vivre dans ce 'monde à l'envers' tout en ayant les bons boutons dans l'application."
+  > *Note :* Monter n'est pas descendre. Si c'est inversé, votre moteur est mal configuré et vous devriez normalement inverser le sens sur le moteur lui-même. Cette case vous permet toutefois d'enverser le comportement dans l'application.
 * **Position (Inverser %)** : Par défaut, **100% = Fermé** (logique Somfy). Cochez cette case si vous tenez absolument à ce que 100% signifie "Ouvert".
 
 #### Fiabilité et Fonctions Spéciales
 * **Répéter commandes** : Par défaut, l'ordre est envoyé une fois, puis répété une fois. 
-  * *Conseil :* Augmentez cette valeur (jusqu'à 4 max) pour les moteurs à batterie qui "s'endorment" et sont lents à se réveiller. Ne l'augmentez pas inutilement : l'ESP ne peut rien entendre quand il parle !
+  > *Conseil :* Augmentez cette valeur (jusqu'à 4 max) pour les moteurs à batterie qui "s'endorment" et sont lents à se réveiller. Ne l'augmentez pas inutilement : l'ESP ne peut rien entendre quand il parle !
 * **Favoris (Simuler)** : Si votre moteur ne supporte pas nativement l'enregistrement d'une position "MY", l'application simulera cet arrêt en calculant le temps de trajet nécessaire depuis n'importe quel point.
 
 ---
@@ -294,15 +295,15 @@ L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un volet
 
 # GROUPES
 
-Depuis la version `v2.0.0`, l'ESPSomfy-RTS permet de créer des groupes de volets. Contrairement à une exécution séquentielle (un volet après l'autre), cette fonctionnalité utilise une **adresse radio unique** partagée pour une synchronisation parfaite.
+ESPSomfy-RTS permet de créer des groupes de volets. Contrairement à une exécution séquentielle (un volet après l'autre), cette fonctionnalité utilise une **adresse radio unique** partagée pour une synchronisation parfaite.
 
 <img alt="Capture d’écran 2026-03-03 à 21 20 29" src="https://github.com/user-attachments/assets/04b82b16-b7ce-4605-bd07-3ea96f36a40e" />
 
 ### Pourquoi utiliser les Groupes ?
-L'auteur (un adepte de la précision technique "Type A") a conçu les groupes pour éviter l'effet de vague lors de l'envoi de commandes à plusieurs moteurs.
+Les groupes évitent l'effet de vague lors de l'envoi de commandes à plusieurs moteurs.
 
 * **Synchronisation native** : Une seule commande est diffusée. Tous les moteurs reçoivent l'ordre simultanément et démarrent en même temps.
-* **Performance radio** : Réduit considérablement le trafic sur la fréquence 433.42MHz, évitant les collisions de signaux.
+* **Performance radio** : Réduit considérablement le trafic sur la fréquence 433.xxMHz, évitant les collisions de signaux.
 * **Limitation technique** : Les groupes ne supportent pas le positionnement en pourcentage (%). En raison des différences de timing entre chaque moteur, les commandes sont limitées à **MONTER**, **DESCENDRE** et **STOP (MY)**.
 
 
@@ -311,36 +312,53 @@ L'auteur (un adepte de la précision technique "Type A") a conçu les groupes po
 
 La gestion des groupes est identique à celle des volets individuels :
 
-1.  **Accès** : `Configuration (engrenages)` > `Somfy` > `Groups`.
-2.  **Ajout** : Cliquez sur **Add Group**. 
-    * *Note : Vous devez enregistrer le groupe avec un nom avant de pouvoir l'appairer.*
-3.  **Édition** : Cliquez sur l'icône **Crayon** à côté du groupe souhaité.
+1.  **Accès** : `Somfy` > `Groupes`.
+2.  **Ajout** : Cliquez sur le bouton **Ajouter Groupe**. 
+    > * *Note : Vous devez enregistrer le groupe avec un nom avant de pouvoir l'appairer.*
+    > * Les boutons `haut`, `my` et `bas` sont grisé et inactifs tant qu'au moins un volet n'a pas été ajouté au groupe.
 
 
+###  Paramètres du Groupe
+
+* **Nom** : Identifiant du Groupe (ex: *Groupe Salon*). Limité à **20 caractères**. Vous pouvez utiliser n'importe quel caractère imprimable.
+* **Pièce** : Permet d'assigner le Groupe à une zone (par défaut : **Accueil**).
+* **Protocole** : Généralement **RTS** (56-bit). Vous avez néanmoins le choix d'utiliser `RTW`, `RTV`, `IO-Relay` ou `IO_Remote`.
+    * **RTS** : Protocole standard.
+    * **RTW** : Ce protocole est apparu en Europe sous la marque ASA Motors.
+    * **RTV** : Variante du protocole où les moteurs sont marqués pour fonctionner à **433.92 MHz**.
+      > _Si vous avez par exemple défini **RTW** lors que la configuration de la Radio alors **RTW** sera proposé par defaut._
+* **Bits** : Vous pouvez choisir entre **56-bit** et **80-bit**. Les modèles à molette d'orientation (Tilt) utilisent souvent le **80-bit**.
+  > Si vous avez défini **80-bit** lors que la configuration de la Radio alors **80-bit** sera proposé par defaut et vice-versa.
+* **ID Télécommande (Adresse)** : Un identifiant unique de 24 bits. 
+
+*  **Visualisation :** Cette partie vous permet d'observer le comportement des volets dans votre groupes directement pendant la configuration. Cela vous évite de multiplier les allers-retours avec la page d'accueil pour tester vos réglages.
+   > * Comme dit quelques lignes plus haut, les boutons `haut`, `my` et `bas` sont grisé et inactifs tant qu'au moins un volet n'a pas été ajouté au groupe.
+   <img width="878" height="102" alt="Copie d&#39;écran_20260304_183851" src="https://github.com/user-attachments/assets/9da61612-2044-4ce3-8b33-29a70ffcfd38" />
+ 
+
+* **Commandes (Inverser)** : À utiliser si les volets descendent quand vous appuyez sur "Monter". 
+  > *Note :* Monter n'est pas descendre. Si c'est inversé, votre moteur est mal configuré et vous devriez normalement inverser le sens sur le moteur lui-même. Cette case vous permet toutefois d'enverser le comportement dans l'application.
+* **Répéter commandes** : Par défaut, l'ordre est envoyé une fois, puis répété une fois. 
+  > *Conseil :* Augmentez cette valeur (jusqu'à 4 max) pour les moteurs à batterie qui "s'endorment" et sont lents à se réveiller. Ne l'augmentez pas inutilement : l'ESP ne peut rien entendre quand il parle !
+
+> [!NOTE]
+> Une fois que vous avez cliqué sur le bouton **AJOUTER GROUPE** :  
+> * le bouton est remplacé par **SAUVEGARDER GROUPE**, ce qui vous permettra de modifier les paramettres de votre groupe si vous faites des changements à l'avenir
+> * Le bouton **ASSORCIER VOLET** apparait, nous allons donc pouvoir associer un volet dans le groupe
 
 
 ---
 
-### ⚙️ Paramètres du Groupe
-
-
- **Name :**  Nom du groupe (ex: "Tout le Rez-de-chaussée"). 
- **Room :** | Pièce assignée pour l'organisation du Dashboard. 
- **Protocol :**  Protocole radio (RTS). 
- **Bit Length :**  Généralement **56-bit**. 
- **Remote Address :**  Identifiant unique généré pour le groupe. 
- **Reverse Direction :**  Inverse le sens des commandes. 
- **Repeat Commands :**  Nombre de répétitions du signal pour garantir la réception. 
-
----
-
-### 🔗 Appairage du Groupe aux Moteurs
+###  Assorcier Volet au Groupe
 
 Pour qu'un moteur réponde au groupe, il doit enregistrer l'adresse du groupe dans sa mémoire. Répétez ces étapes pour chaque moteur membre :
 
-1.  **Mode Programmation** : Prenez la télécommande individuelle du volet et appuyez sur **PROG** jusqu'au va-et-vient (jog) du volet.
-2.  **Liaison radio** : Dans la fenêtre d'édition du groupe sur l'interface ESPSomfy-RTS, cliquez sur le bouton **Pair**.
-3.  **Validation** : Le volet effectue un second "jog" pour confirmer l'enregistrement du groupe.
+1.  **ASSOCIER VOLET :** Cliquer sur le bouton, l'assistant s'affichera et vous aidera étape par étape.
+2.  **Sélectionner Volet :**  choisisser le volet que vous voulez associer au groupe puis cliquer sur **SUIVANT**
+3.  **Ouvrir la mémoire : ** Prenez la télécommande individuelle du volet et appuyez sur **PROG** jusqu'au va-et-vient (jog) du volet.
+3.  **Confirmation de réponse** : un popup apparait vous demandant la confirmation pour **OUI** ou par **NON** si le volet a bien fait le va-et-vient (jog) , une fois confirmé le popup se fermera de lui-même.
+4.  **Validation** : Cliquer sur le bouton **APPARIRER AU GROUPE** Le volet effectue un second "jog" pour confirmer l'enregistrement du groupe. Un dernier popup apparaitra pour que vous confirmiez que le volet a bien effectué le second va-et-vient (jog).
+
 
 
 

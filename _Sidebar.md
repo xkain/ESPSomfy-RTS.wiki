@@ -7,3 +7,5 @@
 * [[Configurer Somfy]]
   * [PIÈCES](Configurer-Somfy#pièces)
 * [[Configurer la Radio]]
+  * [RADIO](Configurer-la-Radio#radio)
+  * [Journaux (Logs)](Configurer-la-Radio#journaux-Logs)

@@ -1,6 +1,6 @@
 # OPTIONS
 
-Cette page détaille chaque option présente dans le premier onglet de configuration. Pour garantir la prise en compte de vos réglages, suivez l'ordre d'affichage de l'interface.
+Cet onglet détail par ordre d'affichage chaque option présente dans le premier onglet de configuration.
 
 ---
 
@@ -33,9 +33,8 @@ Cette page détaille chaque option présente dans le premier onglet de configura
 ---
 # SÉCURITÉ
 
-Cette section vous permet de protéger l'accès à votre interface ESPSomfy-RTS afin d'éviter toute manipulation non autorisée de vos volets ou de la configuration.
+Cet onglet vous permet de protéger l'accès à votre interface ESPSomfy-RTS afin d'éviter toute manipulation non autorisée de vos volets ou de la configuration.
 
----
 
 ### Méthodes d'authentification
 * **Type de sécurité** : 
@@ -59,7 +58,7 @@ Cette section vous permet de protéger l'accès à votre interface ESPSomfy-RTS 
 
 # FIRMWARE
 
-Cet onglet vous permet de surveiller l'état de santé de votre ESP32, de gérer les mises à jour et de consulter les crédits du projet.
+Cet onglet vous permet de surveiller l'état de santé de votre ESP32, de gérer les mises à jour, de consulter les crédits du projet et de sauvegarder & restaurer vos configurations.
 
 
 ### État du Matériel (Hardware)
@@ -67,7 +66,7 @@ Cette section affiche les ressources en temps réel de votre microcontrôleur :
 * **Puce & Processeur** : Modèle d'ESP32 et fréquence de fonctionnement (généralement Dual-Core @ 240 MHz).
 * **Mémoire Vive (RAM)** : Affiche la mémoire disponible. 
     * *Niveau Min / Bloc Max* : Informations techniques sur la fragmentation pour diagnostiquer la stabilité.
-* **Stockage Fichiers** : Espace occupé par le système de fichiers interne (interface web, icônes, configs).
+* **Mémoire Flash** : Affiche l'espace total, disponible et utilisé du stockage de votre appareil ainsi que la vitesse d'horloge du système en MHz.
 
 ---
 
@@ -93,7 +92,7 @@ Permet de mettre à jour uniquement l'interface web (UI) sans toucher au microlo
 
 ---
 
-### Informations & Crédits
+#### Informations & Crédits
 * **Mainteneur du projet** : Lien vers le profil de **xkain**, développeur de cette version.
 * **Documentation** : Lien direct vers ce guide de configuration.
 * **Crédits Spéciaux** : Hommage à **rstrouse**, créateur du moteur original ESPSomfy-RTS.
@@ -102,8 +101,9 @@ Permet de mettre à jour uniquement l'interface web (UI) sans toucher au microlo
   <img alt="Interface complète de l'onglet Firmware" src="https://github.com/user-attachments/assets/71c5ec20-4286-4e58-941d-d2e85086d133" width="800" />
 </p>
 
+### Sauvegarde et restauration
+
 > [!IMPORTANT]
-> **Outils de sauvegarde et restauration :**
 > * **Sauvegarder** : Ce bouton génère un fichier contenant l'intégralité de votre configuration actuelle. Conservez précieusement ce fichier sur votre ordinateur.
 > * **Restaurer** : En cliquant sur ce bouton, une fenêtre (popup) s'affichera pour vous permettre de sélectionner votre fichier de sauvegarde. Vous pourrez alors choisir précisément quels éléments vous souhaitez restaurer (réseau, MQTT, Volets, etc.).
 

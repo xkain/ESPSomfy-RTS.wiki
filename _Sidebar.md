@@ -3,6 +3,7 @@
   * [OPTIONS](Configurer-le-Système#options)
   * [SÉCURITÉ](Configurer-le-Système#sécurité)
   * [FIRMWARE](Configurer-le-Système#firmware)
+    * [Sauvegarde et restauration](Configurer-le-Syst%C3%A8me/_edit#sauvegarde-et-restauration)
 * [[Configurer le Réseau]]
 * [[Configurer Somfy]]
   * [PIÈCES](Configurer-Somfy#pièces)

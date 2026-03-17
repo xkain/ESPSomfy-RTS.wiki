@@ -6,6 +6,17 @@ Ce guide explique comment fabriquer un appareil ESPSomfy RTS. Aucun fer à soude
 * 1 - Module Transmetteur CC1101
 * 8 - Câbles connecteurs Dupont (femelle/femelle)
 
+pourquoi j'ai un espacement aussi important entre la ligne : 
+Les cartes supportées:
+et:
+* ESP-WROOM-32 
+
+
+
+
+
+
+
 ## Choisir son ESP32
 Vous devez d'abord choisir entre une connexion Wi-Fi ou Ethernet.
 
@@ -15,19 +26,24 @@ Vous devez d'abord choisir entre une connexion Wi-Fi ou Ethernet.
 ### Wifi
 La plupart répondent aux spécifications mentionnées ci-dessus.
 
-Les cartes supportées:
+### Wifi
+La plupart répondent aux spécifications mentionnées ci-dessus.
+
+Les cartes supportées :
+
 * ESP-WROOM-32 
 * ESP32s2 
 * ESP32s3 
 * ESP32c3.
 
 ### Ethernet
-Les cartes Ethernet supportées (PoE ou filaire):
+Les cartes Ethernet supportées (PoE ou filaire) :
+
 * Wireless Tag WT32-ETH01
 * Olimex ESP32-POE
 * Olimex ESP32-EVB
 * LILYGO T-Internet POE
-* Silicognition wESP32 (toutes les version)
+* Silicognition wESP32 (toutes les versions)
 * Everything Smart EST-PoE-32
 
 

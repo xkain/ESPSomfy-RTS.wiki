@@ -1,9 +1,9 @@
-### 🏠 [[Home]]
+### [[Home]]
 
 ---
 
-### 📦 Matériel
-* [[Matériels]]
+### Matériel
+* [[Composants]]
 * [[Contrôle-des-moteurs-avec-GPIO]]
 
 ---

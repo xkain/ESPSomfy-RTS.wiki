@@ -24,7 +24,6 @@ Sélectionnez le protocole IO-Relay pour le volet (Shade). Deux menus déroulant
 * **Contact Sec (Dry Contact)** : Si le type est "Dry Contact", ESPSomfy RTS basculera simplement le relais (On/Off). Utile pour ajouter des interrupteurs simples (une seule broche utilisée).
 
 <img alt="Capture d’écran 2026-03-18 à 11 01 38" src="https://github.com/user-attachments/assets/373a3f69-18ce-452e-b4f6-da3293c6d534" />
-ples (une seule broche utilisée).
    
 
 

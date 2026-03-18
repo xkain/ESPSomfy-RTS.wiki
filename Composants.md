@@ -1,5 +1,5 @@
 
-Ce guide explique comment fabriquer un appareil ESPSomfy RTS. Aucun fer à souder ni connaissances avancées en développement ne sont requis : il suffit de quelques composants et de connecteurs Dupont.
+Ce guide explique comment fabriquer un appareil ESPSomfy-RTS. Aucun fer à souder ni connaissances avancées en développement ne sont requis : il suffit de quelques composants et de connecteurs Dupont.
 
 ### Composants Requis
 * 1 - ESP32 Module

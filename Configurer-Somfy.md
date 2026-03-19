@@ -18,7 +18,7 @@ Si vous possédez de nombreux volets, l'affichage sur une seule page peut vite d
 
 ### Caractéristiques techniques
 
-* **Capacité** : Vous pouvez créer jusqu'à **16 pièces**.
+* **Capacité** : Vous pouvez créer jusqu'à **14 pièces**.
 * **Gestion de l'accueil** : Tous les volets non assignés à une pièce spécifique sont regroupés par défaut dans la pièce principale nommée **Accueil**.
 * **Flexibilité** : Chaque nom de pièce dispose de son propre quota de **20 caractères**.
 
@@ -44,9 +44,7 @@ Si vous possédez de nombreux volets, l'affichage sur une seule page peut vite d
 
 
 ---
----
----
----
+
 
 # VOLETS (Shades)
 
@@ -57,7 +55,7 @@ Commencez par cliquer sur le Bouton **AJOUTER VOLET** cela vous permettra d'acc�
 
 
 ### Caractéristiques Techniques
-* **Capacité** : ESPSomfy-RTS peut gérer jusqu'à **32 moteurs**.
+* **Capacité** : ESPSomfy-RTS peut gérer jusqu'à **30 moteurs**.
 * **Adresse Radio** : Un identifiant unique (24-bit). L'appareil en génère un par défaut (basé sur l'adresse MAC). **Ne le changez pas après l'appairage.**
 * **Temps de course (Timing)** : Le temps en millisecondes (1s = 1000ms) pour faire un trajet complet.
 * **Télécommande liée (Linke Remote)** : Télécommande physique déjà existante que l'ESPSomfy-RTS doit surveiller pour rester synchronisé.
@@ -103,7 +101,7 @@ Chaque volet possède des paramètres spécifiques qui permettent d'ajuster sa p
     * **RTS** : Protocole standard.
     * **RTW** : Ce protocole est apparu en Europe sous la marque ASA Motors.
     * **RTV** : Variante du protocole où les moteurs sont marqués pour fonctionner à **433.92 MHz**.
-    * _Pour **IO-Relay** et **IO_Remote** : Veuillez vous référer à la page [Contrôle des moteurs avec GPIO](url)._
+    * _Pour **IO-Relay** et **IO_Remote** : Veuillez vous référer à la page [Contrôle des moteurs avec GPIO](https://github.com/xkain/ESPSomfy-RTS/wiki/Contr%C3%B4le-des-moteurs-avec-GPIO)._
       > _Si vous avez par exemple défini **RTW** lors que la configuration de la Radio alors **RTW** sera proposé par defaut._
 * **Bits** : Vous pouvez choisir entre **56-bit** et **80-bit**. Les modèles à molette d'orientation (Tilt) utilisent souvent le **80-bit**, si vous avez défini **80-bit** lors que la configuration de la Radio alors **80-bit** sera proposé par defaut et vice-versa.
 * **ID Télécommande (Adresse)** : Un identifiant unique de 24 bits. 
@@ -198,9 +196,6 @@ Une fois les réglages validés et le volet ajouté via le bouton **AJOUTER VOLE
 > **Position favorite (MY) :** Si votre moteur ne supporte pas nativement la position "MY", cochez la case **Simuler la position favorite**. L'ESPSomfy-RTS calculera lui-même le temps nécessaire pour atteindre votre position préférée.
 
 
-
----
----
 ---
 
 
@@ -299,9 +294,9 @@ ESPSomfy-RTS permet de créer des groupes de volets. Contrairement à une exécu
 
 <img alt="Capture d’écran 2026-03-03 à 21 20 29" src="https://github.com/user-attachments/assets/04b82b16-b7ce-4605-bd07-3ea96f36a40e" />
 
-### Pourquoi utiliser les Groupes ?
-Les groupes évitent l'effet de vague lors de l'envoi de commandes à plusieurs moteurs.
+### Caractéristiques techniques
 
+* **Capacité** : Vous pouvez créer jusqu'à **14 Groupes**.
 * **Synchronisation native** : Une seule commande est diffusée. Tous les moteurs reçoivent l'ordre simultanément et démarrent en même temps.
 * **Performance radio** : Réduit considérablement le trafic sur la fréquence 433.xxMHz, évitant les collisions de signaux.
 * **Limitation technique** : Les groupes ne supportent pas le positionnement en pourcentage (%). En raison des différences de timing entre chaque moteur, les commandes sont limitées à **MONTER**, **DESCENDRE** et **STOP (MY)**.

@@ -12,8 +12,6 @@ Vous devez d'abord choisir entre une connexion Wi-Fi ou Ethernet.
 **Spécifications minimales** : La carte doit impérativement avoir au moins 4 Mo de mémoire Flash.<br>
 **Mise à jour** : Une fois le premier flashage effectué, les mises à jour logicielles se font à distance (OTA) sans toucher au module.
 
-### Wifi
-La plupart répondent aux spécifications mentionnées ci-dessus.
 
 ### Wifi
 La plupart répondent aux spécifications mentionnées ci-dessus.

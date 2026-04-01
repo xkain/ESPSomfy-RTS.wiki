@@ -56,52 +56,52 @@ Cet onglet vous permet de protéger l'accès à votre interface ESPSomfy-RTS afi
 
 Cet onglet vous permet de surveiller l'état de santé de votre ESP32, de gérer les mises à jour, de consulter les crédits du projet et de sauvegarder & restaurer vos configurations.
 
+<img alt="Capture d’écran 2026-04-01 à 11 37 30" src="https://github.com/user-attachments/assets/b4ac1ac1-6665-45d1-b081-747bb94ebd2e" />
 
-### État du Matériel (Hardware)
-Cette section affiche les ressources en temps réel de votre microcontrôleur :
+
 * **Puce & Processeur** : Modèle d'ESP32 et fréquence de fonctionnement (généralement Dual-Core @ 240 MHz).
 * **Mémoire Vive (RAM)** : Affiche la mémoire disponible. 
     * *Niveau Min / Bloc Max* : Informations techniques sur la fragmentation pour diagnostiquer la stabilité.
 * **Mémoire Flash** : Affiche l'espace total, disponible et utilisé du stockage de votre appareil ainsi que la vitesse d'horloge du système en MHz.
 
----
+* **État de mise à jour** : L'interface vous informe de l'état du système via un bandeau de statut coloré, lorsque une mise à jour est disponible, le bandeau prend une couleur rouge et vous indiquera quelle version est disponible
+ 
+   <img width="850" height="57" alt="Capture d’écran 2026-04-01 à 11 37 31" src="https://github.com/user-attachments/assets/63f7ae77-81e8-4602-85db-137e7e4b3c03" />
 
-### Gestion des Mises à jour
-L'interface vous informe en temps réel de l'état du système via un bandeau de statut coloré.
 
-#### Mise à jour via GitHub
-Permet de lancer la mise à jour automatique (Firmware + Application) directement depuis le dépôt **xkain**. Un popup s'affichera pour vous permettre de choisir la version souhaitée.
-<p align="center">
-  <img width="500" alt="Interface mise à jour GitHub" src="https://github.com/user-attachments/assets/829cf447-71cf-49fe-b403-20e76fb86c83" />
-</p>
+* **GitHub Mise à jour** : Permet de lancer la mise à jour automatique (Firmware + Application) directement depuis le dépôt **xkain**. Un popup s'affichera pour vous permettre de choisir la version souhaitée.
 
-#### Mise à jour locale (Firmware)
-Permet de flasher manuellement le fichier cœur du système (`.bin`). Affiche votre version actuelle. Un popup vous invitera à sélectionner le fichier sur votre ordinateur.
-<p align="center">
-  <img width="500" alt="Interface mise à jour locale" src="https://github.com/user-attachments/assets/4deacffb-b701-4f2f-972c-8ad5a6e1225b" />
-</p>
+    <img width="500" alt="Copie d&#39;écran_20260401_114124" src="https://github.com/user-attachments/assets/936f52d5-5e60-4507-8410-de9e598866de" />
+  
+  | Type | Tag / Nom | État | Utilisation recommandée |
+  | :--- | :--- | :--- | :--- |
+  | **Stable** | `vX.Y.Z` | 🟢 **Release** | **Officielle.** Testée et validée pour un usage quotidien. |
+  | **Bêta** | `vX.Y.Z-PRE` | 🟡 **Pre-release** | **Test.** Pour essayer les correctifs avant la sortie officielle. |
+  | **Alpha** | `Main-Experimental` | 🔴 **Experimental** | **Développement.** Code en cours d'écriture, potentiellement instable. | 
 
-#### Mise à jour Application
-Permet de mettre à jour uniquement l'interface web (UI) sans toucher au micrologiciel. Idéal pour les corrections graphiques rapides. Un popup s'affichera pour choisir le fichier.
 
-**Vider le cache** : Action indispensable après une mise à jour pour (par exemple) forcer le navigateur à charger la nouvelle interface et éviter les bugs d'affichage, si par cas ça persiste... vider le cache du navigateur
+  > **ATTENTION** :
+  > La version `Main-Experimental` reflète le code en cours de modification. Elle peut contenir des bugs critiques. N'est proposé que pour les ESP32 et ESP32-S3
 
----
 
-#### Informations & Crédits
+* **Mise à jour Firmware** : Permet de sélectionner et flasher manuellement le fichier cœur du système (`.bin`) en local.
+   <img height="500" alt="Copie d&#39;écran_20260401_122238" src="https://github.com/user-attachments/assets/015880d4-e6fd-4019-9fa3-03cfd92a5be9" />
+
+* **Mise à jour Application** : Permet de sélectionner et mettre à jour uniquement la partition `LittleFs` utilisé principalement pour l'interface web (UI). Idéal pour les corrections graphiques rapides.
+
+  <img height="500" alt="Copie d&#39;écran_20260401_122245" src="https://github.com/user-attachments/assets/60b640d0-163a-4135-ab35-35caeb84bae9" />
+
+* **Vider le cache** : Action indispensable après une mise à jour pour (par exemple) forcer le navigateur à charger la nouvelle interface et éviter les bugs d'affichage, si par cas ça persiste... vider le cache du navigateur
 * **Mainteneur du projet** : Lien vers le profil de **xkain**, développeur de cette version.
 * **Documentation** : Lien direct vers ce guide de configuration.
 * **Crédits Spéciaux** : Hommage à **rstrouse**, créateur du moteur original ESPSomfy-RTS.
 
-<p align="center">
-  <img alt="Interface complète de l'onglet Firmware" src="https://github.com/user-attachments/assets/71c5ec20-4286-4e58-941d-d2e85086d133" width="800" />
-</p>
 
-### Sauvegarde et restauration
+
+## Sauvegarde et restauration
+<img  height="720" alt="Copie d&#39;écran_20260401_122249" src="https://github.com/user-attachments/assets/7d4dbec5-94a1-4f5e-bb8f-002ffaa2fecd" />
+
 
 > [!IMPORTANT]
 > * **Sauvegarder** : Ce bouton génère un fichier contenant l'intégralité de votre configuration actuelle. Conservez précieusement ce fichier sur votre ordinateur.
-> * **Restaurer** : En cliquant sur ce bouton, une fenêtre (popup) s'affichera pour vous permettre de sélectionner votre fichier de sauvegarde. Vous pourrez alors choisir précisément quels éléments vous souhaitez restaurer (réseau, MQTT, Volets, etc.).
-
-<img width="500"  alt="Copie d&#39;écran_20260301_003545" src="https://github.com/user-attachments/assets/3efdb926-e488-4f61-baa8-4f71de456f61" />
-
+> * **Restaurer** : En cliquant sur ce bouton, une fenêtre popup s'affichera ( image ci-dessus) pour vous permettre de sélectionner votre fichier de sauvegarde. Vous pourrez alors choisir précisément quels éléments vous souhaitez restaurer (réseau, MQTT, Volets, etc.).

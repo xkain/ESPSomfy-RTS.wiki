@@ -4,55 +4,51 @@ Cet onglet détail par ordre d'affichage chaque option présente dans le premier
 
 ---
 
-### Paramètres globaux
-* **Nom d'hôte** : Donnez un nom unique à votre appareil (ex: `espsomfy-salon`). Si vous possédez plusieurs boîtiers sur le même réseau, chaque nom doit être différent pour éviter les conflits DNS.
-* **Fuseau horaire** : Configurez votre zone géographique. C'est ce paramètre qui détermine l'heure locale pour vos automatisations.
-* **Langue** : (Depuis la v2.5.0) Choisissez votre langue d'interface parmi le **Français**, l'Anglais ou l'Allemand.
-* **Serveur NTP** : Permet la synchronisation automatique de l'heure via Internet. Par défaut, l'appareil utilise `pool.ntp.org`, mais vous pouvez spécifier votre propre serveur local si nécessaire.
-
-### Connectivité et Mises à jour
-* **uPnP (SSDP)** : Si cette option est activée, votre appareil apparaîtra automatiquement dans les périphériques réseau de systèmes comme Microsoft Windows (Explorateur de fichiers > Réseau).
-* **Mises à jour logicielles** : ESPSomfy-RTS vérifie périodiquement sur GitHub si une nouvelle version est disponible. Une alerte s'affichera dans l'interface web et dans Home Assistant.
-
-### Personnalisation graphique (v2.5.0+)
-* **Mode d'affichage** : 
-    * **Mode Sombre / Mode Clair** : Force l'apparence de l'interface.
-    * **Auto** : Laisse votre navigateur ou système d'exploitation choisir suivant vos préférences globales.
-* **Couleur d'accentuation** : Personnalisez la couleur des boutons et des menus. 
-
-> [!IMPORTANT]
-> **Sauvegarde de la couleur :** N'oubliez pas de cliquer sur le bouton **Sauvegarder** en bas de page, sinon la couleur reviendra à celle par défaut lors du prochain chargement.
-
 <p align="center">
   <img alt="Capture d'écran de l'interface des options" src="https://github.com/user-attachments/assets/0454bdc0-f4b1-4a99-a651-57782c399789" />
 </p>
 
+
+* **Nom d'hôte** : Donnez un nom unique à votre appareil (ex: `espsomfy-salon`). Si vous possédez plusieurs boîtiers sur le même réseau, chaque nom doit être différent pour éviter les conflits DNS.
+* **Fuseau horaire** : Configurez votre zone géographique. C'est ce paramètre qui détermine l'heure locale pour vos automatisations.
+* **Langue** : (Depuis la v2.5.0) Choisissez votre langue d'interface parmi le **français**, l'anglais ou l'allemand.
+    > note: La page se rechargera automatiquement pour appliquer correectement le changement de langue
+* **Serveur NTP** : Permet la synchronisation automatique de l'heure via Internet. Par défaut, l'appareil utilise `pool.ntp.org`, mais vous pouvez spécifier votre propre serveur local si nécessaire.
+
+
+* **uPnP (SSDP)** : Si cette option est activée, votre appareil apparaîtra automatiquement dans les périphériques réseau de systèmes comme Microsoft Windows (Explorateur de fichiers > Réseau).
+* **Mises à jour logicielles** : ESPSomfy-RTS vérifie périodiquement sur GitHub si une nouvelle version est disponible. Une alerte s'affichera dans l'interface web et dans Home Assistant.
+
+* **Mode d'affichage** : 
+    * **Mode Sombre / Mode Clair** : Force l'apparence de l'interface.
+    * **Auto** : Laisse votre navigateur ou système d'exploitation choisir suivant vos préférences globales.
+* **Couleur d'accentuation** : Personnalisez la couleur des boutons et des menus. 
+  > note: Ne pas oublier de cliquer sur le bouton **SAUVEGARDE** sinon la couleur reviendra à celle par défaut lors du prochain chargement.
+  
+
 > [!IMPORTANT]
-> **Sauvegarde :** Une fois que vous avez passé en revue toutes les options de haut en bas, cliquez sur le bouton **Sauvegarder** pour enregistrer définitivement vos modifications en mémoire.
+>**Sauvegarde :** Une fois que vous avez passé en revue toutes les options de haut en bas, cliquez sur le bouton **Sauvegarder** pour enregistrer définitivement vos modifications en mémoire.
 
 ---
 # SÉCURITÉ
 
 Cet onglet vous permet de protéger l'accès à votre interface ESPSomfy-RTS afin d'éviter toute manipulation non autorisée de vos volets ou de la configuration.
 
-
-### Méthodes d'authentification
-* **Type de sécurité** : 
-    * **Aucun** : L'interface est libre d'accès pour toute personne connectée à votre réseau local.
-    * **Code PIN** : Un code à 4 chiffres vous sera demandé à chaque ouverture de l'interface.
-    * **Mot de passe** : Une authentification complète (Nom d'utilisateur + Mot de passe) sera requise pour accéder au système.
-
-### Restriction d'accès
-* **Configuration sécurisée uniquement** : Si cette option est activée, l'accès aux commandes de vos volets reste libre, mais toute modification des paramètres (réseau, radio, GPIO) nécessitera une authentification selon la méthode choisie ci-dessus.
-
-
 <p align="center">
   <img alt="Interface des options de sécurité" src="https://github.com/user-attachments/assets/766e138d-0228-48a1-8975-54a9028f6904" />
 </p>
 
 
+* **Type de sécurité** : 
+    * **Aucun** : L'interface est libre d'accès pour toute personne connectée à votre réseau local.
+    * **Code PIN** : Un code à 4 chiffres vous sera demandé à chaque ouverture de l'interface.
+    * **Mot de passe** : Une authentification complète (Nom d'utilisateur + Mot de passe) sera requise pour accéder au système.
+
+* **Configuration sécurisée uniquement** : Si cette option est activée, l'accès aux commandes de vos volets reste libre, mais toute modification des paramètres (réseau, radio, GPIO) nécessitera une authentification selon la méthode choisie ci-dessus.
+
+
 > [!IMPORTANT]
-> **Validation :** Cliquez sur le bouton **Sauvegarder sécurité** pour enregistrer vos modifications. Un message de confirmation (popup) s'affichera pour valider la mise en place de la protection.
+> **Validation :** Cliquez sur le bouton **SAUVEGARDER SECURITÉ** pour enregistrer vos modifications. Un message de confirmation (popup) s'affichera pour valider la mise en place de la protection.
 
 ---
 

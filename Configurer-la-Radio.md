@@ -24,34 +24,54 @@ Ces réglages définissent les paramètres appliqués **par défaut** lors de l'
 
 ### **Assignation des GPIO**
 
-> Depuis la version `v2.5.0`, un sélecteur de profil vous permet de choisir rapidement votre configuration de broches (pinout). Trois options sont disponibles :
+> Depuis la version `v2.5.0`, un sélecteur de profil vous permet de choisir rapidement votre configuration de broches (pinout) vous permettant aisi de ne plus vous poser de question sur le  ". Trois options sont disponibles :
 1. **Par défaut** : (Auto-détection)
     <details>
     <summary>👉 Cliquez pour voir le détail selon votre puce (S2, S3, C3, Standard)</summary>
 
     * **ESP32 Standard** (WROOM, WROVER, Devkit C/V1)
-        | CC1101 | GPIO |
-        | :---: | :--- |
-        | SCLK / CSN / MOSI / MISO | 18 / 05 / 23 / 19 |
-        | TX / RX | 13 / 12 |
+        | **CC1101** | **ESP32** |
+        | :--- | :--- |
+        | SCLK | GPIO18 |
+        | CSN | GPIO05 |
+        | MOSI | GPIO23 |
+        | MISO | GPIO19 |
+        | GDO0 (TX) | GPIO13 |
+        | GDO2 (RX) | GPIO12 |
+
  
     * **ESP32-S2** (Mini, Devkit)
-        | CC1101 | GPIO |
-        | :---: | :--- |
-        | SCLK / CSN / MOSI / MISO | 34 / 34 / 35 / 37 |
-        | TX / RX | 15 / 14 |
+        | **CC1101** | **ESP32** |
+        | :--- | :--- |
+        | SCLK | GPIO36 |
+        | CSN | GPIO34 |
+        | MOSI | GPIO35 |
+        | MISO | GPIO37 |
+        | GDO0 (TX) | GPIO15 |
+        | GDO2 (RX) | GPIO14 |
 
     * **ESP32-S3** (4 ou 8 Mo Flash)
-        | CC1101 | GPIO |
-        | :---: | :--- |
-        | SCLK / CSN / MOSI / MISO | 12 / 10 / 11 / 13 |
-        | TX / RX | 15 / 14 |
+        | **CC1101** | **ESP32** |
+        | :--- | :--- |
+        | SCLK | GPIO12 |
+        | CSN | GPIO10 |
+        | MOSI | GPIO11 |
+        | MISO | GPIO13 |
+        | GDO0 (TX) | GPIO15 |
+        | GDO2 (RX) | GPIO14 |
+
+
+
 
     * **ESP32-C3** (Toutes versions)
-        | CC1101 | GPIO |
-        | :---: | :--- |
-        | SCLK / CSN / MOSI / MISO | 15 / 14 / 16 / 17 |
-        | TX / RX | 13 / 12 |
+        | **CC1101** | **ESP32** |
+        | :--- | :--- |
+        | SCLK | GPIO15 |
+        | CSN | GPIO14 |
+        | MOSI | GPIO16 |
+        | MISO | GPIO17 |
+        | GDO0 (TX) | GPIO13 |
+        | GDO2 (RX) | GPIO12 |
     </details>
 
     > C'est l'option recommandée. L'application détecte votre chipset et applique automatiquement les broches standards.

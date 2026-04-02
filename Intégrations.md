@@ -20,7 +20,7 @@ Informations individuelles publiées automatiquement lors d'un changement d'éta
 ### Identification et Config
 | Sujet MQTT (Topic) | Description |
 | :--- | :--- |
-| `[root topic]/shades/[shadeId]/shadeId` | ID numérique du volet (1-32). |
+| `[root topic]/shades/[shadeId]/shadeId` | ID numérique du volet (1-30). |
 | `[root topic]/shades/[shadeId]/name` | Nom personnalisé du volet. |
 | `[root topic]/shades/[shadeId]/remoteAddress` | Adresse radio (RTS) du volet. |
 | `[root topic]/shades/[shadeId]/proto` | Protocole utilisé : `0`: RTS, `1`: RTW, `2`: RTV. |
@@ -54,11 +54,11 @@ Informations agrégées pour les commandes groupées.
 
 | Sujet MQTT (Topic) | Description |
 | :--- | :--- |
-| `[root topic]/groups/[groupId]/groupId` | ID numérique du groupe (1-16). |
+| `[root topic]/groups/[groupId]/groupId` | ID numérique du groupe (1-14) |
 | `[root topic]/groups/[groupId]/name` | Nom du groupe. |
-| `[root topic]/groups/[groupId]/direction` | Mouvement collectif : `-1` (Monte), `0` (Arrêt), `1` (Descend). |
-| `[root topic]/groups/[groupId]/sunny` | État soleil pour le groupe (`0`/`1`). |
-| `[root topic]/groups/[groupId]/windy` | État vent pour le groupe (`0`/`1`). |
+| `[root topic]/groups/[groupId]/direction` | Mouvement collectif : `-1` (Monte), `0` (Arrêt), `1` (Descend) |
+| `[root topic]/groups/[groupId]/sunny` | État soleil pour le groupe (`0`/`1`) |
+| `[root topic]/groups/[groupId]/windy` | État vent pour le groupe (`0`/`1`) |
 
 ---
 
@@ -67,46 +67,68 @@ Envoyez des messages vers ces sujets pour piloter l'installation.
 *Note : QoS 0 et Retain OFF recommandés.*
 
 ### Contrôle des Volets
-| Sujet MQTT (Topic) | Payload | Action |
-| :--- | :--- | :--- |
-| `[root topic]/shades/[shadeId]/direction/set` | `-1`, `0`, `1` | Monte, Stop, Descend. |
-| `[root topic]/shades/[shadeId]/target/set` | `0-100` | Déplace à la position X %. |
-| `[root topic]/shades/[shadeId]/tiltTarget/set` | `0-100` | Incline à la position X %. |
-| `[root topic]/shades/[shadeId]/mypos/set` | `0-100` | Définit (ou efface) la position favorite. |
-| `[root topic]/shades/[shadeId]/position/set` | `0-100` | **Synchro** position (sans mouvement). |
+| Sujet MQTT (Topic) | Action |
+| :--- | :--- |
+| `[root topic]/shades/[shadeId]/direction/set` | Monte, Stop, Descend (`-1`/`0`/`1`) |
+| `[root topic]/shades/[shadeId]/target/set` | Déplace à la position X % (`0`/`100`) |
+| `[root topic]/shades/[shadeId]/tiltTarget/set` | Incline à la position X % (`0`/`100`) |
+| `[root topic]/shades/[shadeId]/mypos/set` | Définit (ou efface) la position favorite (`0`/`100`) |
+| `[root topic]/shades/[shadeId]/position/set` | **Synchro** position (sans mouvement) (`0`/`100`) |
 
 ### Contrôle des Groupes
-| Sujet MQTT (Topic) | Payload | Action |
-| :--- | :--- | :--- |
-| `[root topic]/groups/[groupId]/direction/set` | `-1`, `0`, `1` | Commande tout le groupe. |
-| `[root topic]/groups/[groupId]/sunny/set` | `0`, `1` | Simule soleil pour le groupe. |
-| `[root topic]/groups/[groupId]/windy/set` | `0`, `1` | Simule vent pour le groupe. |
+| Sujet MQTT (Topic) | Action |
+| :--- | :--- |
+| `[root topic]/groups/[groupId]/direction/set` | Commande tout le groupe (`-1`/`0`/`1`) |
+| `[root topic]/groups/[groupId]/sunny/set` | Simule soleil pour le groupe (`0`/`1`) |
+| `[root topic]/groups/[groupId]/windy/set` | Simule vent pour le groupe (`0`/`1`) |
 
 ### Simulation Capteurs (Individuel)
-| Sujet MQTT (Topic) | Payload | Action |
-| :--- | :--- | :--- |
-| `[root topic]/shades/[shadeId]/sunFlag/set` | `0`, `1` | Active/Désactive la fonction soleil. |
-| `[root topic]/shades/[shadeId]/sunny/set` | `0`, `1` | Simule le capteur soleil. |
-| `[root topic]/shades/[shadeId]/windy/set` | `0`, `1` | Simule le capteur vent. |
+| Sujet MQTT (Topic) | Action |
+| :--- | :--- |
+| `[root topic]/shades/[shadeId]/sunFlag/set` | Active/Désactive la fonction soleil (`0`/`1`) |
+| `[root topic]/shades/[shadeId]/sunny/set` | Simule le capteur soleil (`0`/`1`) |
+| `[root topic]/shades/[shadeId]/windy/set` | Simule le capteur vent (`0`/`1`) |
 
 # Auto-Découverte MQTT (Auto Discovery)
-ESPSomfy RTS prend en charge l'auto-découverte MQTT. Cependant, si vous utilisez **Home Assistant**, il est fortement recommandé d'utiliser l'intégration dédiée (plugin). Le plugin offre bien plus de fonctionnalités, notamment une meilleure gestion des capteurs. Pour les autres plateformes supportant l'auto-découverte MQTT, cette option permet une mise en route très rapide.
+ESPSomfy RTS prend en charge l'auto-découverte MQTT. Cependant, si vous utilisez **Home Assistant**, il est fortement recommandé d'utiliser l'intégration dédiée [ESPSomfy-RTS-HA](https://github.com/rstrouse/ESPSomfy-RTS-HA). Le plugin offre bien plus de fonctionnalités, notamment une meilleure gestion des capteurs. Pour les autres plateformes supportant l'auto-découverte MQTT, cette option permet une mise en route très rapide.
 
 ### Configuration
-1. Accédez à la section **Network** de l'interface de configuration.
-2. Cochez l'option **Publish Discovery**.
+1. Accédez à la section **Réseau** de l'interface de configuration.
+2. Cochez l'option **Publier découverte**.
 3. Renseignez le **sujet racine de découverte** (root discovery topic) dans le champ prévu à cet effet.
 
-![image](https://github.com/rstrouse/ESPSomfy-RTS/assets/47839015/d7493eb9-db0a-4504-a4b6-db9f4a794030)
+<img height="610" alt="Copie d&#39;écran_20260402_092536" src="https://github.com/user-attachments/assets/8b2ea14c-e305-43e5-84ad-e7574e810883" />
 
 ---
+# Home Assistant : Le Graal de l'Automatisation
 
-# 🏠 Home Assistant
-Nous y voilà : la raison principale de tout ce projet ! Intégrer vos volets roulants dans Home Assistant. Si vous êtes un utilisateur de Home Assistant, rendez-vous sur le dépôt officiel pour l'installer via **HACS**.
+L'intégration de **ESPSomfy-RTS** dans **Home Assistant** n'est pas seulement une option, c'est l'aboutissement logique de votre installation. Si ESPSomfy-RTS est le "cerveau" qui parle à vos moteurs, Home Assistant est le "chef d'orchestre" qui donne vie à votre maison.
 
-| Ressource | Lien |
+## Pourquoi est-ce une combinaison gagnante ?
+
+L'utilisation de l'intégration dédiée (via **HACS**) transforme radicalement votre expérience utilisateur :
+
+* **Gestion Native des "Covers" :** Vos volets sont reconnus comme des entités standards (objets "Cover"). Cela vous permet de les piloter à la voix via **Alexa, Google Assistant ou Siri**, de les intégrer à des interfaces tactiles élégantes ou de les commander depuis l'application mobile, que vous soyez dans votre salon ou à l'autre bout du monde.
+* **Automatisations Avancées :** Ne vous contentez plus d'un simple bouton. Créez une maison qui anticipe vos besoins :
+    * *Arrivée à la maison :* Le portail et le garage s'ouvrent automatiquement dès que votre smartphone est détecté à 100 mètres de la maison.
+    * *Simulation de Présence :* Durant vos vacances, Home Assistant anime vos volets de façon aléatoire pour simuler une activité réelle et dissuader toute intrusion.
+    * *Rythme Circadien :* Programmez un réveil doux avec une ouverture progressive 10 minutes avant votre lever, et une fermeture automatique précise au coucher du soleil.
+* **Synchronisation Parfaite :** Contrairement à une télécommande classique qui envoie un signal "dans le vide", cette intégration remonte l'état des volets en temps réel. De plus, chaque groupe créé dans ESPSomfy-RTS est instantanément importé dans Home Assistant avec toutes ses commandes associées.
+* **Indépendance Totale du Cloud :** Tout le système fonctionne en réseau local (Local Control). Pas de dépendance aux serveurs Somfy, pas de coupure en cas de panne internet et une latence quasi nulle. Vos volets répondent au doigt et à l'œil, instantanément.
+
+Une fois vos automatisations configurées pour répondre à vos scénarios de vie, vous n'aurez plus jamais besoin de chercher une télécommande. C'est un véritable **"game changer"** pour le confort de votre foyer, la technologie s'efface pour laisser place à un quotidien parfaitement fluide.
+
+
+
+## 🛠️ Installation via HACS
+
+Si vous êtes un utilisateur de Home Assistant, oubliez les configurations manuelles fastidieuses. Rendez-vous sur le dépôt officiel pour une installation simplifiée en quelques clics :
+
+| Ressource | Lien de téléchargement |
 | :--- | :--- |
-| **Dépôt de l'intégration** | [Interface Home Assistant ESPSomfy-RTS](https://github.com/rstrouse/ESPSomfy-RTS-HA) |
+| **Dépôt Intégration** | [ESPSomfy-RTS pour Home Assistant](https://github.com/rstrouse/ESPSomfy-RTS-HA) |
+
+
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration) 
 

@@ -25,9 +25,11 @@
 * **[[Configurer la Radio]]**
   * [Radio](Configurer-la-Radio#radio) | [Logs](Configurer-la-Radio#journaux-logs)
 
+---
+
 ### Intégration
-* **[[Intégrations]]
-  *[Options d'intégrations](Intégrations#options-dintégrations-disponibles) | [MQTT](Intégrations#mqtt) | [Home Assistant](Intégrations#home-assistant)
+* **[[Intégrations]]**
+  * [Options d'intégrations](Intégrations#options-dintégrations-disponibles) | [MQTT](Intégrations#mqtt) | [Home Assistant](Intégrations#home-assistant)
 
 ---
 

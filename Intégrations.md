@@ -1,4 +1,4 @@
-# Options de connectivité disponibles
+# Options d'Intégrations disponibles
 
 Le but premier d'ESPSomfy-RTS n'est pas seulement de proposer une interface utilisateur, mais de servir de plateforme d'intégration pour vos volets vers d'autres systèmes.
 

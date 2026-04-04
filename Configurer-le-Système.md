@@ -85,7 +85,8 @@ Cet onglet vous permet de surveiller l'état de santé de votre ESP32, de gérer
 
 
 * **Mise à jour Firmware** : Permet de sélectionner et flasher manuellement le fichier cœur du système (`.bin`) en local.
-   <img height="500" alt="Copie d&#39;écran_20260401_122238" src="https://github.com/user-attachments/assets/015880d4-e6fd-4019-9fa3-03cfd92a5be9" />
+
+  <img height="500" alt="Copie d&#39;écran_20260401_122238" src="https://github.com/user-attachments/assets/015880d4-e6fd-4019-9fa3-03cfd92a5be9" />
 
 * **Mise à jour Application** : Permet de sélectionner et mettre à jour uniquement la partition `LittleFs` utilisé principalement pour l'interface web (UI). Idéal pour les corrections graphiques rapides.
 

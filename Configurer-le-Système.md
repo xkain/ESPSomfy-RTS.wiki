@@ -12,7 +12,7 @@ Cet onglet détail par ordre d'affichage chaque option présente dans le premier
 * **Nom d'hôte** : Donnez un nom unique à votre appareil (ex: `espsomfy-salon`). Si vous possédez plusieurs boîtiers sur le même réseau, chaque nom doit être différent pour éviter les conflits DNS.
 * **Fuseau horaire** : Configurez votre zone géographique. C'est ce paramètre qui détermine l'heure locale pour vos automatisations.
 * **Langue** : (Depuis la v2.5.0) Choisissez votre langue d'interface parmi le **français**, l'anglais ou l'allemand.
-    > note: La page se rechargera automatiquement pour appliquer correectement le changement de langue
+    > note: La page se rechargera automatiquement pour appliquer correctement le changement de langue
 * **Serveur NTP** : Permet la synchronisation automatique de l'heure via Internet. Par défaut, l'appareil utilise `pool.ntp.org`, mais vous pouvez spécifier votre propre serveur local si nécessaire.
 
 

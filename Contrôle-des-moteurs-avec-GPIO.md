@@ -18,12 +18,6 @@ Sélectionnez le protocole IO-Relay pour le volet (Shade). Deux menus déroulant
 
 * **Timing** : N'oubliez pas de régler vos temps de course afin que le moteur sache quand s'arrêter, surtout si vous n'avez pas de commutateurs de fin de course.
 * **Contact Sec (Dry Contact)** : Si le type est "Dry Contact", ESPSomfy RTS basculera simplement le relais (On/Off). Utile pour ajouter des interrupteurs simples (une seule broche utilisée).
-## Configuration
-
-Sélectionnez le protocole IO-Relay pour le volet (Shade). Deux menus déroulants apparaîtront pour choisir les broches des relais Haut et Bas.
-
-* **Timing** : N'oubliez pas de régler vos temps de course afin que le moteur sache quand s'arrêter, surtout si vous n'avez pas de commutateurs de fin de course.
-* **Contact Sec (Dry Contact)** : Si le type est "Dry Contact", ESPSomfy RTS basculera simplement le relais (On/Off). Utile pour ajouter des interrupteurs simples (une seule broche utilisée).
 
 <img alt="Capture d’écran 2026-03-18 à 11 01 38" src="https://github.com/user-attachments/assets/373a3f69-18ce-452e-b4f6-da3293c6d534" />
    

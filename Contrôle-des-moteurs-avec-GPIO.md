@@ -48,4 +48,7 @@ Sélectionnez IO-Remote. Selon le nombre de boutons de la télécommande que vou
 <img alt="Capture d’écran 2026-03-18 à 10 58 39" src="https://github.com/user-attachments/assets/47fbb1df-1a67-400e-90c4-0e71d03af875" />
 
 >[!NOTE]
->Il est recommandé de faire quelques recherches sur le web pour le câblage. Beaucoup de télécommandes fonctionnent parfaitement si elles sont alimentées par les broches 3.3V de l'ESP32. La broche centrale du bouton de la
+>Il est recommandé de faire quelques recherches sur le web pour le câblage. Beaucoup de télécommandes fonctionnent parfaitement si elles sont alimentées par les broches 3.3V de l'ESP32. La broche centrale du bouton est ensuite connectée à la broche fournie pour les boutons `haut`, `bas` et/ou `my` boutons.
+
+
+

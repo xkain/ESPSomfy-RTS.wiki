@@ -2,6 +2,8 @@ ESPSomfy-RTS permet de piloter des moteurs via les broches GPIO, que ce soit en 
 
 # Protocole IO-Relay
 En plus des protocoles radio, ESPSomfy-RTS supporte deux protocoles GPIO distincts. Si vous avez acheté des moteurs "nus" sans contrôleur, vous pouvez simplement les déclencher à l'aide d'une paire de relais.
+>[!IMPORTANT]
+>Ne pas confondre `Protocole IO-Relay` avec le `Protocole IO` ce sont deux choses complètement différentes
 
 ## Fonctionnement
 En sélectionnant IO-Relay comme protocole de moteur, ESPSomfy RTS alimentera la broche sélectionnée pour le haut ou le bas selon la direction souhaitée. Lorsque la position cible est atteinte, la broche est automatiquement mise hors tension.

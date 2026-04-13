@@ -36,6 +36,9 @@ Sélectionnez le protocole IO-Relay pour le volet (Shade). Deux menus déroulant
 # Protocole IO-Remote
 Si vous possédez un protocole radio non supporté, vous pouvez ajouter votre propre support en disséquant une télécommande d'origine. ESPSomfy-RTS simulera alors les pressions sur les boutons Haut, Bas et My.
 
+>[!IMPORTANT]
+>Ne pas confondre `Protocole IO-Remote` avec le `Protocole IO` ce sont deux choses complètement différentes
+
 ## Fonctionnement
 Comme pour le protocole IO-Relay, toutes les fonctions restent disponibles. Cependant, comme vous ne recevez pas de retour d'état du moteur pendant son fonctionnement, vous ne pouvez contrôler le moteur que via l'interface ESPSomfy-RTS pour garantir la précision.
 

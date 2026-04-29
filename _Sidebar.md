@@ -12,7 +12,7 @@
 * **[[Configurer le Système]]**
   * [Options](Configurer-le-Système#options) | [Sécurité](Configurer-le-Système#sécurité) | [Firmware](Configurer-le-Système#firmware)
 * **[[Configurer le Réseau]]**
-* **[[Configurer Somfy]]**
+* **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[VOLETS (Shades)]]
     * [Appairage (Pairing)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#2-appairage-volet-pairing)

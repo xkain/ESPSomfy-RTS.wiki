@@ -21,7 +21,7 @@
     * [Définir Code (Rolling Code)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#5-définir-code-rolling-code)
   * [[GROUPES (Groups)]] 
   * [[RÉPÉTEUR (Repeaters)]]
-  * [TÉLÉCOMMANDE VIRTUELLE](Configurer-Somfy#télécommande-virtuelle-virtual-remote) 
+  * [[TÉLÉCOMMANDE VIRTUELLE  (Virtual Remote)]]
 * **[[Configurer la Radio]]**
   * [Radio](Configurer-la-Radio#radio) | [Logs](Configurer-la-Radio#journaux-logs)
 

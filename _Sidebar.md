@@ -19,7 +19,7 @@
     * [Liaison télécommande](Configurer-Somfy#3-liaison-de-télécommande-link-remote) 
     * [Liaison des Capteurs (Linking Sensors)](Configurer-Somfy#4-liaison-des-capteurs-linking-sensors) 
     * [Définir Code (Rolling Code)](Configurer-Somfy#5-définir-code-rolling-code) 
-  * [GROUPES](Configurer-Somfy#groupes) 
+  * [[GROUPES (Groups)]] 
   * [RÉPÉTEUR](Configurer-Somfy#répéteur-repeaters) 
   * [TÉLÉCOMMANDE VIRTUELLE](Configurer-Somfy#télécommande-virtuelle-virtual-remote) 
 * **[[Configurer la Radio]]**

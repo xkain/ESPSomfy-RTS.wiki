@@ -1,5 +1,3 @@
-# GROUPES
-
 ESPSomfy-RTS permet de créer des groupes de volets. Contrairement à une exécution séquentielle (un volet après l'autre), cette fonctionnalité utilise une **adresse radio unique** partagée pour une synchronisation parfaite.
 
 <img alt="Capture d’écran 2026-03-03 à 21 20 29" src="https://github.com/user-attachments/assets/04b82b16-b7ce-4605-bd07-3ea96f36a40e" />

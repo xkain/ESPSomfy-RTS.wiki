@@ -13,7 +13,7 @@
   * [Options](Configurer-le-Système#options) | [Sécurité](Configurer-le-Système#sécurité) | [Firmware](Configurer-le-Système#firmware)
 * **[[Configurer le Réseau]]**
 * **[[Configurer Somfy]]**
-  * [Pièces](Configurer-Somfy#pièces) 
+  * [[Pièces]]
   * [Volets](Configurer-Somfy#volets_shades) 
     * [Appairage](Configurer-Somfy#2-appairage-volet-pairing) 
     * [Liaison télécommande](Configurer-Somfy#3-liaison-de-télécommande-link-remote) 

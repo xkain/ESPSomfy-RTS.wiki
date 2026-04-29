@@ -14,7 +14,7 @@
 * **[[Configurer le Réseau]]**
 * **[[Configurer Somfy]]**
   * [[Pièces]]
-  * [Volets](Configurer-Somfy#volets_shades) 
+  * [[VOLETS-(Shades)]]
     * [Appairage](Configurer-Somfy#2-appairage-volet-pairing) 
     * [Liaison télécommande](Configurer-Somfy#3-liaison-de-télécommande-link-remote) 
     * [Liaison des Capteurs (Linking Sensors)](Configurer-Somfy#4-liaison-des-capteurs-linking-sensors) 

@@ -2,7 +2,7 @@
 Avant de commencer toute manipulation, **n'oubliez pas de créer un fichier de sauvegarde** de votre configuration actuelle depuis l'onglet `firmware` de votre interface. Il est toujours plus sûr d'avoir une copie de vos réglages avant un changement de structure mémoire.
 
 
-Depuis la version `v2.6.0`, la structure de la mémoire interne (Table de Partitions) a été modifiée. Pour cette raison, vous devez impérativement effectuer cette mise à jour via USB pour reconfigurer votre ESP32. Les mises à jour OTA (via l'interface) ne fonctionneront pas pour ce passage spécifique, les mises à jour futures pourront se faire à nouveau depuis l'interface.  
+Depuis cette pré-version `v2.6.0`, la structure de la mémoire interne (Table de Partitions) a été modifiée. Pour cette raison, vous devez impérativement effectuer cette mise à jour via USB pour reconfigurer votre ESP32. Les mises à jour OTA (via l'interface) ne fonctionneront pas pour ce passage spécifique, les mises à jour futures pourront se faire à nouveau depuis l'interface.  
 
 ## Prérequis
 
@@ -14,10 +14,7 @@ Depuis la version `v2.6.0`, la structure de la mémoire interne (Table de Partit
 
 ## Avant de commencer
 
-* Vous devez télécharger la release `v2.6.0` sur le GitHub. Pour ce faire, cliquez sur "Releases" à droite sur la page principale du dépôt.
-<img width="322" height="180" alt="Copie d&#39;écran_20260504_105205" src="https://github.com/user-attachments/assets/d058567c-d2a1-4d2e-9123-859b8d0fba93" />
-
-* Dans la section **Assets**, ne sélectionnez que la version `onboard` correspondant à votre ESP32.
+* Vous devez télécharger la pre-release `v2.6.0` sur le GitHub. Pour ce faire, dans la section **Assets**, ne sélectionnez que la version `onboard` correspondant à votre ESP32.
 <img height="400" alt="Copie d&#39;écran_20260503_223540" src="https://github.com/user-attachments/assets/51431f92-0c4d-4ea1-ae82-21cc32131880" />
 
 > **Pourquoi utiliser le .onboard.bin ?**
@@ -72,7 +69,7 @@ Une fois le boîtier redémarré :
 
 ## Note sur la restauration et l'avenir
 
-Cette version `v2.6.0` corrige un bug critique qui pouvait faire échouer la restauration à cause d'un calcul de taille incorrect dans l'en-tête du fichier (Header). 
+Cette pré-version `v2.6.0` corrige un bug critique qui pouvait faire échouer la restauration à cause d'un calcul de taille incorrect dans l'en-tête du fichier (Header). 
 
 * **Plus de problème à l'avenir :** Ce correctif garantit que vos fichiers de sauvegarde seront parfaitement compatibles avec toutes les futures versions. Une fois passé en `v2.6.0`, vous n'aurez plus à vous soucier de ce problème.
 > [!IMPORTANT]

@@ -8,6 +8,10 @@
 
 ---
 
+[Mise à jour 2.6.0](/xkain/ESPSomfy-RTS/wiki/Mise-à-jour-2.6.0)
+
+---
+
 ### 💻 Configuration Interface
 * **[[Configurer le Système]]**
   * [Options](Configurer-le-Système#options) | [Sécurité](Configurer-le-Système#sécurité) | [Firmware](Configurer-le-Système#firmware)

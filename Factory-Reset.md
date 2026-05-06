@@ -37,7 +37,7 @@ Cette version introduit un système à deux paliers pour éviter de perdre inuti
       </ol>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="images/hard-reset.GIF" alt="Hard Reset Process" width="100%">
+    <img alt="Hard Reset Process" src="https://github.com/user-attachments/assets/d221ced3-128f-4867-9af4-e1b0ac29965c" />
       <br />
       <em>Animation de la séquence de reset</em>
     </td>
@@ -71,7 +71,7 @@ Dans cette version, seule la réinitialisation complète est disponible.
       <p><i>Note : Toutes vos données (Wi-Fi, MQTT, Rooms, Shades, etc...) sont définitivement supprimées.</i></p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="images/hard-reset.GIF" alt="Hard Reset Process" width="100%">
+    <img alt="Hard Reset Process" src="https://github.com/user-attachments/assets/ba5b1212-aa80-4356-a302-d1d0cf7e6fd0" />
       <br />
       <em>Animation de la séquence de reset</em>
     </td>

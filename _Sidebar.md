@@ -19,7 +19,7 @@
 * **[[Configurer le Réseau]]**
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
-  * [[VOLETS (Shades)]]
+  * [[EQUIPEMENTS]]
     * [Appairage (Pairing)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#2-appairage-volet-pairing)
     * [Liaison télécommande (Link Remote)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#3-liaison-de-télécommande-link-remote)
     * [Liaison des Capteurs (Linking Sensors)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#4-liaison-des-capteurs-linking-sensors)

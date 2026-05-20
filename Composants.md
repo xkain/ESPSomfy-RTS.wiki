@@ -110,6 +110,25 @@ Conseils d'installation :
 
 ![image](https://user-images.githubusercontent.com/47839015/227078539-9b7a5f0d-21a4-45c5-b96b-cabfaceafcbb.png)
 
+
+## ESP32 D1 mini
+Cette variante miniature de l'ESP32 combine la compacité de l'ancien format D1 Mini (ESP8266) avec toute la puissance et le Bluetooth de l'ESP32 standard. Son format réduit et standardisé en fait le choix idéal, tout en offrant un port USB-C/Micro-USB natif.
+
+| Pin | Description | ESP32 Pin |
+| --- | ----------- | ------- |
+| 1 | GND | GND |
+| 2 | VCC | 3v3 |
+| 3 | GDO0 - c'est la broche TX | GPIO 21 |
+| 4 | CSN | GPIO 5 |
+| 5 | SCK | GPIO 18 |
+| 6 | MOSI | GPIO 23 |
+| 7 | MISO | GPIO 19 |
+| 8 | GDO2 - c'est la broche RX | GPIO 22 |
+
+<sup>Note : Schéma basé sur le module E07-M1101D. Si vous utilisez un autre modèle, fiez-vous aux fonctions de la colonne centrale.</sup>
+
+
+
 ## WT32-ETH01
 Le modèle WT32-ETH01 permet une connexion via câble Ethernet ou Wi-Fi. Attention : le port Ethernet mobilise une grande partie des broches de l'ESP32, ce qui réduit considérablement le nombre de ports disponibles pour le transmetteur.
 

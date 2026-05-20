@@ -22,10 +22,10 @@
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[EQUIPEMENTS]]
-    * [Appairage (Pairing)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#2-appairage-volet-pairing)
-    * [Liaison télécommande (Link Remote)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#3-liaison-de-télécommande-link-remote)
-    * [Liaison des Capteurs (Linking Sensors)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#4-liaison-des-capteurs-linking-sensors)
-    * [Définir Code (Rolling Code)](/xkain/ESPSomfy-RTS/wiki/VOLETS-(Shades)#5-définir-code-rolling-code)
+    * [Appairage (Pairing)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#2-appairage-pairing)
+    * [Liaison télécommande (Link Remote)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#3-liaison-de-télécommande-link-remote)
+    * [Liaison des Capteurs (Linking Sensors)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#4-liaison-des-capteurs-linking-sensors)
+    * [Définir Code (Rolling Code)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#5-définir-code-rolling-code)
   * [[GROUPES (Groups)]] 
   * [[RÉPÉTEUR (Repeaters)]]
   * [[TÉLÉCOMMANDE VIRTUELLE  (Virtual Remote)]]

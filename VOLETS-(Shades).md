@@ -1,6 +1,6 @@
-Commencez par cliquer sur le Bouton **AJOUTER VOLET** cela vous permettra d'accéder à la page de création d'une "identité numérique" pour votre appareil. Pour que le système fonctionne parfaitement et reste synchronisé avec vos télécommandes physiques, il a besoin de connaître les caractéristiques techniques de votre moteur (Nom, Type, temps de course, type de protocole, etc.).
+Commencez par cliquer sur le Bouton **AJOUTER ÉQUIPEMENT** cela vous permettra d'accéder à la page de création d'une "identité numérique" pour votre appareil. Pour que le système fonctionne parfaitement et reste synchronisé avec vos télécommandes physiques, il a besoin de connaître les caractéristiques techniques de votre moteur (Nom, Type, temps de course, type de protocole, etc.).
 
-<img alt="Capture d’écran 2026-03-02 à 17 24 54" src="https://github.com/user-attachments/assets/b7da6631-d9d1-4075-865f-e40767ec568e" />
+<img width="1200" alt="Capture d’écran 2026-05-20 à 11 24 23" src="https://github.com/user-attachments/assets/c1731102-23e0-4d06-bc6d-17cfaeede0be" />
 
 
 ### Caractéristiques Techniques
@@ -11,14 +11,14 @@ Commencez par cliquer sur le Bouton **AJOUTER VOLET** cela vous permettra d'acc�
 * **Capteur** : Si votre appareil dispose de capteur solaire par exemple, vous pourrez l'activer ici.
 
 
-## Configuration d'un Volet (Détails)
+## Configuration d'un équipement (Détails)
 
-Chaque volet possède des paramètres spécifiques qui permettent d'ajuster sa précision et son comportement radio. Voici la description détaillée de chaque champ:
+Chaque équipement possède des paramètres spécifiques qui permettent d'ajuster sa précision et son comportement radio. Voici la description détaillée de chaque champ:
 
 
 ### Identification et Type
-* **Nom** : Identifiant du volet (ex: *Salon*). Limité à **20 caractères**. Vous pouvez utiliser n'importe quel caractère imprimable.
-* **Pièce** : Permet d'assigner le volet à une zone (par défaut : **Accueil**).
+* **Nom** : Identifiant de l'équipement (ex: *volet Salon*). Limité à **20 caractères**. Vous pouvez utiliser n'importe quel caractère imprimable.
+* **Pièce** : Permet d'assigner l'équipement à une zone (par défaut : **Accueil**).
 * **Type** : Définit l'icône et les boutons de contrôle. Le type identifie aussi les fonctions disponibles (ex: seuls les stores ont une gestion d'inclinaison/Tilt).
 
 
@@ -62,21 +62,21 @@ Chaque volet possède des paramètres spécifiques qui permettent d'ajuster sa p
 
 ### Visualisation
 
-Cette partie vous permet d'observer le comportement du volet directement pendant sa configuration. Cela vous évite de multiplier les allers-retours avec la page d'accueil pour tester vos réglages.
+Cette partie vous permet d'observer le comportement de l'équipement directement pendant sa configuration. Cela vous évite de multiplier les allers-retours avec la page d'accueil pour tester vos réglages.
 
-<img alt="Copie d&#39;écran_20260302_113843" src="https://github.com/user-attachments/assets/c1a0d672-1e3f-4d70-9436-9fa52e873351" />
+<img height="101" alt="Copie d&#39;écran_20260520_110837" src="https://github.com/user-attachments/assets/58a44f58-7725-4176-a9cf-632b8b26840d" />
 
 
 > [!NOTE]
-> Tant que vous n'avez pas cliqué sur le bouton **AJOUTER VOLET** les boutons seront grisé et inactifs
-> Vous devez cliquer sur le bouton **SAUVEGARDER VOLET** pour que la visualisation correspond à vos réglages.
+> Tant que vous n'avez pas cliqué sur le bouton **CRÉER** les boutons seront grisé et inactifs et vos réglages ne sont pas enregister.
+> Vous devez cliquer sur le bouton **CRÉER** pour que la visualisation correspond à vos réglages.
 
 ---
 
 ### Temps de course et Inclinaison (Motor Timing)
 Ces valeurs s'expriment en **millisecondes** (1s = 1000ms). C'est le secret d'une synchronisation parfaite.
 
-* **Temps montée / descente (ms)** : Temps total pour une course complète. 
+* **Temps montée / descente (ms)** : Temps total pour une course complète (limité à 3 minutes)
     * *Exemple :* 9,5 secondes s'inscrit `9500`.
     * *Conseil :* Prenez une minute pour chronométrer réellement chaque sens. Le poids du tablier rend souvent la montée plus lente que la descente. Un réglage précis garantit que l'interface reste toujours synchrone avec le volet.
 
@@ -112,7 +112,7 @@ Ces valeurs s'expriment en **millisecondes** (1s = 1000ms). C'est le secret d'un
 
    _Note : Pour que cela fonctionne, un capteur physique doit être lié au moteur._
 
-* **Commandes (Inverser)** : À utiliser si le volet descend quand vous appuyez sur "Monter". 
+* **Commandes (Inverser)** : À utiliser si l'équipement descend quand vous appuyez sur "Monter". 
   > *Note :* Monter n'est pas descendre. Si c'est inversé, votre moteur est mal configuré et vous devriez normalement inverser le sens sur le moteur lui-même. Cette case vous permet toutefois d'enverser le comportement dans l'application.
 * **Position (Inverser %)** : Par défaut, **100% = Fermé** (logique Somfy). Cochez cette case si vous tenez absolument à ce que 100% signifie "Ouvert".
 
@@ -124,14 +124,13 @@ Ces valeurs s'expriment en **millisecondes** (1s = 1000ms). C'est le secret d'un
 ---
 
 
-Une fois les réglages validés et le volet ajouté via le bouton **AJOUTER VOLET**, de nouvelles options apparaissent :
+Une fois les réglages validés et l'équipement créé via le bouton **CRÉER**, de nouvelles options apparaissent :
 
-* **APPAIRER VOLET** : Lance la procédure pour lier numériquement l'ESP au moteur (le moteur doit être en mode "Prog").
+* **APPAIRER** : Lance la procédure pour lier numériquement l'ESP au moteur (le moteur doit être en mode "Prog").
 * **DÉFINIR CODE** : Lance la procédure pour lier numériquement l'ESP au moteur (le moteur doit être en mode "Prog")
-* **APPAIRER TÉLÉCOMMANDE** : Permet à l'ESPSomfy-RTS d'écouter vos télécommandes physiques existantes. Vous pouvez lier jusqu'à **5 canaux** par volet. Au-delà, l'auteur suggère avec humour de "simplifier votre vie car vous avez des télécommandes partout".
+* **LIER TÉLÉCOMMANDE** : Permet à l'ESPSomfy-RTS d'écouter vos télécommandes physiques existantes. Vous pouvez lier jusqu'à **5 canaux** par équipement.
 
-* **SAUVEGARDER VOLET** : Enregistre vos modifications.
-<img width="873" height="218" alt="Copie d&#39;écran_20260302_205047" src="https://github.com/user-attachments/assets/0a8b13fb-3ede-4865-84ac-c86fde159fa0" />
+* **ENREGISTER** : Enregistre vos modifications.
 
 ### 💡 Conseils
 
@@ -148,49 +147,68 @@ Une fois les réglages validés et le volet ajouté via le bouton **AJOUTER VOLE
 ---
 
 
-## 2. Appairage Volet (Pairing)
+## 2. Appairage (Pairing)
 
 L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mémoire du moteur. Cette procédure est identique à l'ajout d'une nouvelle télécommande physique.
 
 > [!IMPORTANT]
-> **Le "Jog" est votre seul indicateur :** Les moteurs Somfy ne renvoient aucune confirmation numérique. La seule façon de savoir si l'opération a réussi est d'observer le volet faire un bref mouvement de va-et-vient (le "jog").
+> **Le "Jog" est votre seul indicateur :** Les moteurs ne renvoient aucune confirmation numérique. La seule façon de savoir si l'opération a réussi est d'observer l'équipement faire un bref mouvement de va-et-vient (le "jog").
 
 **Procédure étape par étape :**
 
-1.  **Ouvir l'assistant** : Cliquer sur le bouton **APPAIRER VOLET** , l'assistant s'affichera et vous indiquera toutes les étapes
+1.  **Ouvir l'assistant** : Cliquer sur le bouton **APPAIRER** , l'assistant s'affichera et vous indiquera toutes les étapes à suivre
 2.  **Ouvrez la mémoire du moteur** : Prenez votre télécommande d'origine (déjà fonctionnelle) et appuyez sur le bouton **PROG** au dos jusqu'à ce que le volet fasse un "jog".
 3.  **Enregistrement** : Cliquez sur le bouton **PROG** de l'assistant. 
-    * Si le volet fait à nouveau un "jog", l'appairage est réussi !
+    * Si l'équipement fait à nouveau un "jog", l'appairage est réussi !
     * S'il ne bouge pas, ne validez pas. Réessayez l'étape 1.
-4.  **Valider Enregistrement** : Cliquez sur le bouton **VOLET APPAIRÉ**, l'assistant se fermera de lui-même, le bouton **APPAIRER VOLET** est devenu **DÉAPPAIRER VOLET**
+4.  **Valider Enregistrement** : Cliquez sur le bouton **APPAIRAGE RÉUSSI**, l'assistant se fermera de lui-même, le bouton **APPAIRER** est devenu **DÉSAPPAIRER**
 
-    <img width="873" height="841" alt="Copie d&#39;écran_20260302_212014" src="https://github.com/user-attachments/assets/541cd76b-51da-4335-9af8-f8a0315333aa" />
+
+<img width="400" alt="Copie d&#39;écran_20260520_093333" src="https://github.com/user-attachments/assets/4803ab5c-43ac-4d44-a59c-f5ff98635e23" />
+
+<img width="400" alt="Copie d&#39;écran_20260520_093404" src="https://github.com/user-attachments/assets/ee10d254-ef84-43a4-b610-ca4d0299e0a8" />
+
+<img width="400" alt="Copie d&#39;écran_20260520_093415" src="https://github.com/user-attachments/assets/db5520ed-7f4c-4954-8820-cf1f7e42f953" />
+
+### Le Mode Expert (Nouveauté v2.5.2)
+
+Si vous avez de nombreux équipements à configurer et que vous maîtrisez le principe du "Jog", le suivi pas à pas de l'assistant classique peut s'avérer répétitif.
+Le Mode Expert, activable d'un simple clic via le commutateur (switch) en haut de l'assistant, résout ce problème. Il supprime les étapes intermédiaires et regroupe toutes les commandes essentielles sur une seule et unique page.
+
+
+> [!TIP]
+>Ce mode est idéal pour les installations denses : il fait gagner un temps précieux en évitant les allers-retours dans les menus de l'assistant standard.
+
+<img width="400" alt="Copie d&#39;écran_20260520_095900" src="https://github.com/user-attachments/assets/27953a13-623b-4488-840b-3b44433dd445" />
+
+
 
 > [!WARNING]
-> **Honnêteté logicielle :** L'application vous demandera de confirmer si le volet a bougé. Ne dites pas "Oui" s'il ne l'a pas fait, sinon vous devrez passer par une procédure de désappairage pour recommencer proprement.
+> **Honnêteté logicielle :** L'application vous demandera de confirmer si l'équipement a bougé. Ne dites pas "Oui" s'il ne l'a pas fait, sinon vous devrez passer par une procédure de désappairage pour recommencer proprement.
 
 > [!NOTE]
-> ** **Désappairer volet** : suivre exactement le même processus que l'appairage
-> **Fonctionnement en "Bascule" (Toggle)** : L'appairage et le désappairage utilisent la même commande. Si le volet fait plus d'un va-et-vient, vous venez probablement de supprimer le lien au lieu de le créer.
-> **Portée Radio** : Comme le souligne l'auteur, la portée de l'ESPSomfy-RTS est impressionnante ("par-delà les collines et les vallons"). Si l'appairage échoue, le problème est rarement la distance, mais plutôt le mode programmation du moteur qui s'est refermé trop vite.
+> ** **Désappairer** : suivre exactement le même processus que l'appairage
+> **Fonctionnement en "Bascule" (Toggle)** : L'appairage et le désappairage utilisent la même commande. Si l'équipement fait plus d'un va-et-vient, vous venez probablement de supprimer le lien au lieu de le créer.
+> **Portée Radio** : la portée de l'ESPSomfy-RTS est impressionnante ("par-delà les collines et les vallons"). Si l'appairage échoue, le problème est rarement la distance, mais plutôt le mode programmation du moteur qui s'est refermé trop vite.
 
 ---
 
 ### 3. Liaison de télécommande (Link Remote)
 
-Pour que l'ESPSomfy-RTS puisse suivre précisément la position de vos volets, il doit "écouter" vos télécommandes physiques. Si vous ne liez pas vos télécommandes, l'interface affichera une position erronée dès que vous utiliserez un bouton réel.
+Pour que l'ESPSomfy-RTS puisse suivre précisément la position de vos équipements, il doit "écouter" vos télécommandes physiques. Si vous ne liez pas vos télécommandes, l'interface affichera une position erronée dès que vous utiliserez un bouton réel.
 
 > [!IMPORTANT]
 > **Cas des Groupes :** Si vous avez une télécommande (ex: Telis 4 canaux) qui commande plusieurs volets en même temps, vous devez lier ce canal à **chaque volet** défini dans l'interface.
 
 **Procédure de liaison :**
 
-1.  **Ouvrez l'assistant** : Dans la fenêtre d'édition du volet, cliquez sur le bouton **LIER TÉLÉCOMMANDE**.
+1.  **Ouvrez l'assistant** : Dans la fenêtre d'édition de l'équipement, cliquez sur le bouton **LIER TÉLÉCOMMANDE**.
 2.  **Mise en écoute** : L'interface passe en mode "écoute" et attend un signal radio.
 3.  **Action physique** : Appuyez simplement sur un bouton de votre télécommande réelle (le bouton **MONTER** est le plus simple).
 4.  **Détection automatique** : Dès que l'ESPSomfy-RTS entend le signal, il capture l'adresse de la télécommande et ferme l'assistant automatiquement.
 
-<img width="873" src="https://github.com/user-attachments/assets/4faa4a56-267b-497c-abea-b83f2558866b" />
+
+<img width="828" alt="Copie d&#39;écran_20260520_113543" src="https://github.com/user-attachments/assets/f520a33b-047b-447d-9888-6ad002d8d7a4" />
 
 
 Une fois l'assistant fermé un bloc s'affiche indiquant l'adresse et le code de votre télécommande.
@@ -198,8 +216,9 @@ Une fois l'assistant fermé un bloc s'affiche indiquant l'adresse et le code de 
 > [!NOTE]
 >Pour supprimer l'apparaige de votre télécommande il suffit simplement de cliquer sur la croix rouge dans la liste des télécommandes liées pour la supprimer. 
 >Vous pouvez lier autant de télécommandes ou de capteurs que vous le souhaitez à un même volet.
+<img width="877" alt="Copie d&#39;écran_20260520_113114" src="https://github.com/user-attachments/assets/86ea8168-6f24-478f-8095-2c9a0458b089" />
 
-<img width="879" height="180" alt="Copie d&#39;écran_20260303_193240" src="https://github.com/user-attachments/assets/aef87e61-5e90-47ed-a0c1-a86883d37b9c" />
+
 
 ### 4. Liaison des Capteurs (Linking Sensors)
 
@@ -221,7 +240,7 @@ Une fois que l'ESPSomfy-RTS entend le signal du capteur, l'assistant se ferme et
 
 ### 5. Définir Code (Rolling Code)
 
-L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un volet. Cependant, cette fonctionnalité est à utiliser avec une **extrême prudence**.
+L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un équipement. Cependant, cette fonctionnalité est à utiliser avec une **extrême prudence**.
 
 > [!CAUTION]
 > **Risque de désynchronisation :** Chaque commande envoyée incrémente ce code de 1 dans la mémoire du moteur. Si le code envoyé par l'ESPSomfy-RTS ne correspond pas à celui attendu par le moteur (à l'intérieur d'une petite fenêtre de tolérance), le moteur ignorera la commande par sécurité.
@@ -231,4 +250,6 @@ L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un volet
 > * **Conséquence d'une erreur :** Si vous désynchronisez le code, vous devrez probablement réinitialiser complètement la mémoire du moteur (procédure souvent fastidieuse).
 > * **Conseil :** Vous pouvez cliquer sur le bouton **DÉFINIR CODE** juste pour satisfaire votre curiosité et voir la valeur actuelle, mais ne modifiez rien à moins de savoir exactement ce que vous faites. L'application veille sur vous, mais elle ne peut pas empêcher une erreur de saisie manuelle !
 
-<img width="899" height="704" alt="Copie d&#39;écran_20260303_205757" src="https://github.com/user-attachments/assets/c63aa1ed-da06-4fef-a0a7-8f49200a9720" />
+
+<img width="828" height="694" alt="Copie d&#39;écran_20260520_113445" src="https://github.com/user-attachments/assets/966a95fe-166c-404e-8d89-fe45996f2165" />
+0a9720" />

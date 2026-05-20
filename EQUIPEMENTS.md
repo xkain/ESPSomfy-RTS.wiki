@@ -164,11 +164,11 @@ L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mém
 4.  **Valider Enregistrement** : Cliquez sur le bouton **APPAIRAGE RÉUSSI**, l'assistant se fermera de lui-même, le bouton **APPAIRER** est devenu **DÉSAPPAIRER**
 
 
-<img width="400" alt="Copie d&#39;écran_20260520_093333" src="https://github.com/user-attachments/assets/4803ab5c-43ac-4d44-a59c-f5ff98635e23" />
+<img width="33%" alt="Copie d&#39;écran_20260520_093333" src="https://github.com/user-attachments/assets/4803ab5c-43ac-4d44-a59c-f5ff98635e23" />
 
-<img width="400" alt="Copie d&#39;écran_20260520_093404" src="https://github.com/user-attachments/assets/ee10d254-ef84-43a4-b610-ca4d0299e0a8" />
+<img width="33%" alt="Copie d&#39;écran_20260520_093404" src="https://github.com/user-attachments/assets/ee10d254-ef84-43a4-b610-ca4d0299e0a8" />
 
-<img width="400" alt="Copie d&#39;écran_20260520_093415" src="https://github.com/user-attachments/assets/db5520ed-7f4c-4954-8820-cf1f7e42f953" />
+<img width="33%" alt="Copie d&#39;écran_20260520_093415" src="https://github.com/user-attachments/assets/db5520ed-7f4c-4954-8820-cf1f7e42f953" />
 
 ### Le Mode Expert (Nouveauté v2.5.2)
 
@@ -187,9 +187,11 @@ Le Mode Expert, activable d'un simple clic via le commutateur (switch) en haut d
 > **Honnêteté logicielle :** L'application vous demandera de confirmer si l'équipement a bougé. Ne dites pas "Oui" s'il ne l'a pas fait, sinon vous devrez passer par une procédure de désappairage pour recommencer proprement.
 
 > [!NOTE]
-> ** **Désappairer** : suivre exactement le même processus que l'appairage
+> **Désappairer** : suivre exactement le même processus que l'appairage
+>
 > **Fonctionnement en "Bascule" (Toggle)** : L'appairage et le désappairage utilisent la même commande. Si l'équipement fait plus d'un va-et-vient, vous venez probablement de supprimer le lien au lieu de le créer.
-> **Portée Radio** : la portée de l'ESPSomfy-RTS est impressionnante ("par-delà les collines et les vallons"). Si l'appairage échoue, le problème est rarement la distance, mais plutôt le mode programmation du moteur qui s'est refermé trop vite.
+>
+> **Portée Radio** : la portée de l'ESPSomfy-RTS est impressionnante (150-200 mètres sans obstacles ni interférences éléctromagnétiques). Si l'appairage échoue, le problème est rarement la distance, mais plutôt le mode programmation du moteur qui s'est refermé trop vite.
 
 ---
 

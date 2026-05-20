@@ -252,4 +252,4 @@ L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un équi
 
 
 <img width="828" height="694" alt="Copie d&#39;écran_20260520_113445" src="https://github.com/user-attachments/assets/966a95fe-166c-404e-8d89-fe45996f2165" />
-0a9720" />
+

@@ -54,7 +54,7 @@ Par défaut, l'itinérance est **activée** pour garantir la meilleure stabilit�
 
 ### Utilisation de l'Ethernet (Câblé)
 
-Si votre appareil dispose d'un port Ethernet physique, cochez la case **"Connexion Ethernet"**. Cela affichera les options de configuration du matériel (PHY) spécifique à votre puce Ethernet.
+Si votre appareil dispose d'un port Ethernet physique, selectionner `ETHERNET`. Cela affichera les options de configuration du matériel (PHY) spécifique à votre puce Ethernet.
 
 > [!CAUTION]
 > **Attention aux réglages :** De nombreuses cartes ESP32 ne possèdent pas de protection entre le microcontrôleur et la puce Ethernet. Des paramètres incorrects (mauvaise affectation des broches) peuvent **endommager physiquement** le matériel. Prenez le temps de vérifier vos réglages avant de sauvegarder.
@@ -71,12 +71,6 @@ ESPSomfy-RTS permet de basculer automatiquement sur le réseau Wi-Fi si le câbl
 * **Ordre de configuration :** Pour utiliser cette fonction, vous devez d'abord configurer et valider l'adaptateur Wi-Fi, puis configurer l'adaptateur Ethernet.
 * **Gestion des ressources :** Afin de ne pas surcharger le processeur de l'ESP32, **un seul adaptateur est actif à la fois**. Le Wi-Fi et l'Ethernet ne fonctionneront pas simultanément.
 
-> [!NOTE]
-> Une fois connecté via Ethernet, l'interface affichera les informations de statut dans les paramètres réseau.
-
-<img width="1600" alt="Capture d’écran 2026-05-21 à 16 47 38" src="https://github.com/user-attachments/assets/41b0b377-e56e-4433-bc3c-0e43b5546bda" />
-
-
 #### Validation et enregistrement
 
 Une fois que vous aurez cliqué sur le bouton `ENREGISTRER`, une fenêtre de confirmation apparaîtra. 
@@ -90,11 +84,13 @@ Une fois que vous aurez cliqué sur le bouton `ENREGISTRER`, une fenêtre de con
 3. **Activation :** Une fois la case cochée, le bouton `ENREGISTRER` s'activera (il ne sera plus grisé).
 4. **Validation :** Cliquez sur le bouton pour enregistrer définitivement la configuration et redémarrer l'interface réseau.
 
+<img width="1600" alt="Copie d&#39;écran_20260521_175245" src="https://github.com/user-attachments/assets/8a170778-f229-4c4d-b836-60d4f3778af3" />
+
 ---
 
 Une fois ces étapes validées, votre appareil tentera de se connecter via le câble. Vous pourrez suivre l'état de la connexion (Statut et Vitesse) directement sur le tableau de bord des paramètres réseau.
 
-<img width="1600" alt="Copie d&#39;écran_20260521_175245" src="https://github.com/user-attachments/assets/8a170778-f229-4c4d-b836-60d4f3778af3" />
+<img width="1600" alt="Capture d’écran 2026-05-21 à 16 47 38" src="https://github.com/user-attachments/assets/41b0b377-e56e-4433-bc3c-0e43b5546bda" />
 
 ### Connexion au réseau local
 

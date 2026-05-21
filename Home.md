@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Wiki ESPSomfy-RTS</h1>
-<p align="center">🚀 <b>Un fork moderne et multilingue pour piloter simplement vos équipements RTS 433 MHz.</b></p>
+<p align="center"><b>Une interface moderne et multilingue pour piloter simplement vos équipements RTS 433 MHz.</b></p>
 
 ---
 
@@ -16,7 +16,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 ## 🗺️ Guide de Configuration
 
 ### 1. Matériel
-<div style="border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 8px; overflow: hidden; width: 100%;">
+<div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(31, 111, 235, 0.12);">
       <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Préparez votre boîtier ou fabriquez-le</b></td>
@@ -36,7 +36,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 <br>
 
 ### 2. Premier Pas
-<div style="border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 8px; overflow: hidden; width: 100%;">
+<div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(31, 111, 235, 0.12);">
       <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Configurer ESPSomfy-RTS à votre environnement local</b></td>
@@ -56,7 +56,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 <br>
 
 ### 3. Gestion Somfy RTS
-<div style="border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 8px; overflow: hidden; width: 100%;">
+<div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(163, 113, 247, 0.12);">
       <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Créez votre installation virtuelle, lier vos moteurs et télécommandes</b></td>
@@ -77,7 +77,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 <br>
 
 ### 4. Intégrations & Domotique
-<div style="border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 8px; overflow: hidden; width: 100%;">
+<div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(46, 160, 67, 0.12);">
       <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Connectez vos volets à vos serveurs et applications externes</b></td>

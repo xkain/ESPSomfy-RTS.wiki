@@ -52,7 +52,7 @@ Par défaut, l'itinérance est **activée** pour garantir la meilleure stabilit�
 > [!TIP]
 > Si vous constatez des déconnexions fréquentes alors que votre boîtier est fixe, essayez de désactiver le Roaming pour stabiliser la connexion sur une seule borne.
 
-### Utiliser une connexion Ethernet (Câblé)
+### Utiliser une connexion Ethernet
 
 Si votre appareil dispose d'un port Ethernet physique, selectionner `ETHERNET`. Cela affichera les options de configuration du matériel (PHY) spécifique à votre puce Ethernet.
 

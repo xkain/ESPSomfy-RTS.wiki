@@ -7,13 +7,13 @@
 
 ---
 
-### 📖 À propos du projet
+### À propos du projet
 Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ESPSomfy-RTS)**. Il conserve 100% de la fiabilité du protocole RTS original tout en offrant une interface utilisateur simplifiée et entièrement repensée. 
 *Pour l'API brute, MQTT avancé ou le fonctionnement interne du protocole, la [documentation officielle de rstrouse](https://github.com/rstrouse/ESPSomfy-RTS/wiki) reste la référence.*
 
 ---
 
-## 🗺️ Guide de Configuration
+## Guide de Configuration
 
 ### 1. Matériel
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">

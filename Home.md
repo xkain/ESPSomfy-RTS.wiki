@@ -1,10 +1,6 @@
 <p align="center">
-
-<img width="1983"  alt="banniere-espsomfy-rts" src="https://github.com/user-attachments/assets/5ca16c9b-30c3-4e8d-a22f-fa5c69f0ec8f" />
-
-
-
- 
+  <img width="1983" alt="banniere-espsomfy-rts" src="https://github.com/user-attachments/assets/5ca16c9b-30c3-4e8d-a22f-fa5c69f0ec8f" />
+</p>
 
 <h1 align="center">Wiki ESPSomfy-RTS</h1>
 <p align="center">🚀 <b>Un fork moderne et multilingue pour piloter simplement vos équipements RTS 433 MHz.</b></p>
@@ -39,7 +35,6 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 
 <br>
 
-
 ### 2. Premier Pas
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 8px; overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
@@ -57,6 +52,8 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
     </tr>
   </table>
 </div>
+
+<br>
 
 ### 3. Gestion Somfy RTS
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 8px; overflow: hidden; width: 100%;">
@@ -96,11 +93,12 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
     </tr>
   </table>
 </div>
+
 ---
 
 ## Maintenance & Reset
 * **[Mise à jour 2.6.0](/xkain/ESPSomfy-RTS/wiki/Mise-à-jour-2.6.0)** : Installation de la pré-version
 * **[Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)** : Outil de réinitialisation pour restaurer l'appareil à son état "out-of-the-box" à deux paliers.
 
----
+
 

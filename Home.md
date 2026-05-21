@@ -44,7 +44,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
     <tr>
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">
         <ul>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Réseau">Configurer le Réseau</a></b> : Procédure pour connecter votre module en Wi-Fi et/ou Ethernet à votre réseau.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Réseau">Configurer le Réseau</a></b> : Procédure pour vous connecter en <a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Réseau#utiliser-une-connexion-wifi">Wi-Fi</a> et/ou en<a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Réseau#utiliser-une-connexion-ethernet"> Ethernet</a> à votre réseau.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Système">Configurer le Système</a></b> : Options générales, <a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Système#sécurité">Sécurité</a> et <a href="/xkain/ESPSomfy-RTS/wiki/Configurer-le-Système#firmware">Firmware</a>.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Configurer-la-Radio">Configurer la Radio</a></b> : Ajustement des fréquences radio et <a href="/xkain/ESPSomfy-RTS/wiki/Configurer-la-Radio#journaux-logs">Logs</a>.</li>
         </ul>

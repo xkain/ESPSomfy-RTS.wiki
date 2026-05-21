@@ -31,7 +31,7 @@
         <li>E07-M1101D-SMA (CC1101)</li>
         <li>Antenne 3dBi (amovible)</li>
         <li>PCB développé sur mesure</li>
-        <li>🔧 Assignation GPIO : <a href="https://github.com/xkain/ESPSomfy-RTS/wiki/Composants#esp32-d1-mini">Voir détails</a></li>
+        <li>Assignation GPIO : <a href="https://github.com/xkain/ESPSomfy-RTS/wiki/Composants#esp32-d1-mini">Voir détails</a></li>
         <li>💾 <b>Flash ultra-simple :</b> Se branche et se flashe directement en USB-C sans manipulation requise.</li>
       </ul>
     </td>
@@ -42,7 +42,7 @@
         <li>CH340N SOP8 (USB vers TTL intégré)</li>
         <li>Antenne 3dBi (amovible)</li>
         <li>PCB développé sur mesure</li>
-        <li>🔧 Assignation GPIO : <a href="https://github.com/xkain/ESPSomfy-RTS/wiki/Composants#wt32-eth01">Voir détails</a></li>
+        <li>Assignation GPIO : <a href="https://github.com/xkain/ESPSomfy-RTS/wiki/Composants#wt32-eth01">Voir détails</a></li>
         <li>💾 <b>Flash matériel :</b> Équipé d'un bouton-poussoir discret en face inférieure pour basculer en mode flash au branchement USB-C.</li>
       </ul>
     </td>
@@ -70,7 +70,7 @@ L'opération est d'une simplicité enfantine : il vous suffit de cliquer sur le 
 > [!NOTE]
 > La future version v2.5.3 ajoutera une étape de sélection entre les deux types de boîtiers avant de pouvoir cliquer sur le bouton **DÉMARRER**.
 
-<img width="977" height="752" alt="Copie d'écran_20260520_114118" src="https://github.com/user-attachments/assets/2dfcef72-81fa-4f63-9a83-c6798f5bdec4" />
+<img width="977" alt="Copie d'écran_20260520_114118" src="https://github.com/user-attachments/assets/2dfcef72-81fa-4f63-9a83-c6798f5bdec4" />
 ---
 
 ## 📍 Où trouver l'assistant ?
@@ -87,7 +87,7 @@ Si votre tableau de bord est déjà configuré, pas de panique : vous trouverez 
 
 <img width="977" alt="Copie d'écran_20260520_114143" src="https://github.com/user-attachments/assets/d22776aa-5cfd-4e88-8bd1-9d20b7387819" />
 
----
+
 
 ## Un grand merci pour votre soutien !
 

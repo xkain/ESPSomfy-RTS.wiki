@@ -3,7 +3,7 @@
 
 Vous devez d'abord indiquer si vous utilisez un adaptateur Ethernet câblé ou un WiFi. Si vous avez construit votre périphérique ESPsomfy-RTS à partir d'un module ESP32 qui dispose d'un port Ethernet RJ45 câblé et ne l'a pas connecté à votre réseau local, branchez-le maintenant. De toute façon, choisissez la section suivante pour vous connecter à votre réseau.
 
-#### Utiliser une connexion WiFi
+### Utiliser une connexion WiFi
 
 Appuyez sur le bouton `CHERCHER RÉSEAU WI-FI` pour comme son nom l'indique rechercher les réseaux WiFi disponibles. Lorsque la liste apparait, sélectionnez votre réseau WiFi, il vous suffira de mettre le mot de passe de votre wifi.<br> 
 Si vous utilisez un SSID caché, arrêtez-le. si votre SSID n'est pas répertorié, vous pouvez le taper dans le champ `SSID du réseau` et entrer votre mot de passe.
@@ -52,7 +52,7 @@ Par défaut, l'itinérance est **activée** pour garantir la meilleure stabilit�
 > [!TIP]
 > Si vous constatez des déconnexions fréquentes alors que votre boîtier est fixe, essayez de désactiver le Roaming pour stabiliser la connexion sur une seule borne.
 
-### Utilisation de l'Ethernet (Câblé)
+### Utiliser une connexion Ethernet (Câblé)
 
 Si votre appareil dispose d'un port Ethernet physique, selectionner `ETHERNET`. Cela affichera les options de configuration du matériel (PHY) spécifique à votre puce Ethernet.
 

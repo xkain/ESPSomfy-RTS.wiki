@@ -5,11 +5,12 @@ Vous devez d'abord indiquer si vous utilisez un adaptateur Ethernet câblé ou u
 
 #### Utiliser une connexion WiFi
 
-Appuyez sur le bouton `chercher réseau wi-fi` pour comme son nom l'indique rechercher les réseaux WiFi disponibles. Lorsque la liste apparait, sélectionnez votre réseau WiFi, il vous suffira de mettre le mot de passe de votre wifi et appuyez sur `sauvegarder`. Si vous utilisez un SSID caché, arrêtez-le. si votre SSID n'est pas répertorié, vous pouvez le taper dans le champ `SSID du réseau` et entrer votre mot de passe.
+Appuyez sur le bouton `CHERCHER RÉSEAU WI-FI` pour comme son nom l'indique rechercher les réseaux WiFi disponibles. Lorsque la liste apparait, sélectionnez votre réseau WiFi, il vous suffira de mettre le mot de passe de votre wifi.<br> 
+Si vous utilisez un SSID caché, arrêtez-le. si votre SSID n'est pas répertorié, vous pouvez le taper dans le champ `SSID du réseau` et entrer votre mot de passe.
+Une fois que vous avez entré les informations, vous pouvez cliquer sur le bouton `ENREGISTRER`.
 
-<img alt="Capture d’écran 2026-02-28 à 18 38 26" src="https://github.com/user-attachments/assets/416f8aa5-6ecc-4a51-b7ec-9ee996bdbf07" />
+<img width="1600" alt="Capture d’écran 2026-05-21 à 15 19 34" src="https://github.com/user-attachments/assets/baf32266-3e04-4b60-88b9-42fe3471edb8" />
 
-Une fois que vous avez entré les informations, vous pouvez cliquer sur le bouton `Sauvegarder` l'adaptateur.
 
 ESPSomfy-RTS ne se connectera pas à votre réseau WiFi tant que vous n'êtes pas déconnecté du point d'accès dédié auquel vous êtes actuellement connecté. Donc, pour permettre à ESPsomfy-RTS de se connecter à votre réseau local, déconnectez votre ordinateur du réseau ESPsomfyRTS Wifi et/ou redemarrer ESPSomfy-RTS.
 
@@ -57,9 +58,10 @@ Si votre appareil dispose d'un port Ethernet physique, cochez la case **"Connexi
 
 > [!CAUTION]
 > **Attention aux réglages :** De nombreuses cartes ESP32 ne possèdent pas de protection entre le microcontrôleur et la puce Ethernet. Des paramètres incorrects (mauvaise affectation des broches) peuvent **endommager physiquement** le matériel. Prenez le temps de vérifier vos réglages avant de sauvegarder.
-
+ 
 #### Configuration du matériel
 * **Type de carte :** Sélectionnez votre modèle dans le menu déroulant. La plupart des cartes Ethernet du marché y sont répertoriées.
+  > **Pour les possesseurs de mon boîtier Ethernet & Wi-fi:** Choisir le type de carte : `WT32-ETH01 - Wireless Tag`
 * **Configuration manuelle :** Si votre carte n'apparaît pas dans la liste, consultez sa documentation technique pour saisir manuellement les paramètres GPIO. 
 * **Vérification :** Même si votre carte est listée, assurez-vous que le fabricant n'a pas modifié la révision du matériel (brochage différent). Une fenêtre de confirmation apparaîtra lors de l'enregistrement pour valider vos choix.
 
@@ -72,11 +74,12 @@ ESPSomfy-RTS permet de basculer automatiquement sur le réseau Wi-Fi si le câbl
 > [!NOTE]
 > Une fois connecté via Ethernet, l'interface affichera les informations de statut dans les paramètres réseau.
 
-<img alt="Capture d’écran 2026-02-28 à 19 21 21" src="https://github.com/user-attachments/assets/244c145a-ea55-462c-aae8-d05b73a86c2d" />
+<img width="1600" alt="Capture d’écran 2026-05-21 à 16 47 38" src="https://github.com/user-attachments/assets/41b0b377-e56e-4433-bc3c-0e43b5546bda" />
+
 
 #### Validation et enregistrement
 
-Une fois que vous aurez cliqué sur le bouton **"Enregistrer l'adaptateur"**, une fenêtre de confirmation apparaîtra. 
+Une fois que vous aurez cliqué sur le bouton `ENREGISTRER`, une fenêtre de confirmation apparaîtra. 
 
 > [!IMPORTANT]
 > **Prenez le temps nécessaire pour relire chaque paramètre.** Une erreur de configuration à cette étape peut empêcher la connexion ou endommager la puce PHY.
@@ -84,14 +87,14 @@ Une fois que vous aurez cliqué sur le bouton **"Enregistrer l'adaptateur"**, un
 #### Procédure de validation :
 1. **Vérification :** Relisez attentivement le récapitulatif affiché dans l'invite.
 2. **Confirmation :** Cochez la case de confirmation certifiant que vos réglages sont corrects.
-3. **Activation :** Une fois la case cochée, le bouton **"Sauvegarder paramètres Ethernet"** s'activera (il ne sera plus grisé).
+3. **Activation :** Une fois la case cochée, le bouton `ENREGISTRER` s'activera (il ne sera plus grisé).
 4. **Validation :** Cliquez sur le bouton pour enregistrer définitivement la configuration et redémarrer l'interface réseau.
 
 ---
 
 Une fois ces étapes validées, votre appareil tentera de se connecter via le câble. Vous pourrez suivre l'état de la connexion (Statut et Vitesse) directement sur le tableau de bord des paramètres réseau.
 
-<img  alt="Capture d’écran 2026-02-28 à 19 46 55" src="https://github.com/user-attachments/assets/2a3807e4-c2c3-446a-9e4e-2d9281d2cf66" />
+<img width="1600" alt="Copie d&#39;écran_20260521_175245" src="https://github.com/user-attachments/assets/8a170778-f229-4c4d-b836-60d4f3778af3" />
 
 ### Connexion au réseau local
 
@@ -127,7 +130,7 @@ Il est fortement conseillé de laisser votre routeur faire son travail. Pour gar
 #### Configuration d'une IP Statique (Utilisateurs avancés)
 Si vous préférez gérer manuellement l'adressage de vos périphériques ("Old School"), vous pouvez configurer une IP fixe directement dans l'interface :
 1.  Naviguez vers **Réseau** -> **DHCP / IP Statique**.
-2.  Décochez la case **"Acquérir automatiquement l'adresse IP (DHCP)"**.
+2.  Désactiver le switch **"Obtenir automatiquement une adresse IP (DHCP)"**.
 3.  Saisissez l'adresse IP souhaitée, le masque de sous-réseau, la passerelle et le DNS.
 
 > [!CAUTION]
@@ -135,6 +138,6 @@ Si vous préférez gérer manuellement l'adressage de vos périphériques ("Old 
 
 ---
 
-Une fois ces réglages terminés, cliquez sur **Sauvegarder** pour finaliser la configuration réseau.
+Une fois ces réglages terminés, cliquez sur le bouton `ENREGISTRER` pour finaliser la configuration réseau.
 
-<img alt="Capture d’écran 2026-02-28 à 20 08 18" src="https://github.com/user-attachments/assets/35da2a8a-aba7-4b34-8d15-faa8c0182b8e" />
+<img width="1600" alt="Capture d’écran 2026-05-21 à 18 01 13" src="https://github.com/user-attachments/assets/0cd70e4c-0d45-46a8-933f-592c055dbac0" />

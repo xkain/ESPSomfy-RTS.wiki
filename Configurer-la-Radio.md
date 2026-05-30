@@ -7,7 +7,10 @@ Le module CC1101 est un émetteur-récepteur polyvalent. Cette section vous perm
 </p>
 
 > [!TIP]
-> **Utilisateurs du boîtier :** > Si vous avez acheté le boîtier ESPSomfy-RTS prêt à l'emploi, la configuration est simplifiée au maximum. La radio est déjà activée et le profil GPIO est pré-réglé sur `CC1101 - ESP32-D1`. 
+> **Utilisateurs du boîtier :**  Si vous avez acheté un boîtier ESPSomfy-RTS prêt à l'emploi, la configuration est simplifiée au maximum. 
+La radio est déjà activée et le profil GPIO est pré-configuré :
+ * Boitier Wi-Fi : `CC1101 - ESP32-D1`. 
+ * Boitier Ethernet & Wi-Fi : `CC1101 - WT32-ETH01`. 
 > **Votre seule étape consiste à ajuster le `protocole`, `bit` et la fréquence si nécessaire.**
 
 ### Protocoles et Valeurs par Défaut

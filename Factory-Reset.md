@@ -10,7 +10,7 @@ Si vous perdez l'accès à l'interface web (erreur de configuration réseau ou m
 > **Compatibilité matérielle :** L'indicateur LED via le GPIO 02 dont il est question ici est réservé aux modèles avec LED embarquée (ex: DevKit v1, D1 Mini). Les modèles S2, S3 et C3 excluent le GPIO 02 pour le garder disponible. 
 
 > [!NOTE]
-> **Boîtier Leboncoin :** Si vous avez acheté un boîtier officiel via **Leboncoin**, votre appareil est pleinement compatible et dispose de cette fonctionnalité de LED bleue.
+> **Boîtier Leboncoin :** Si vous avez acheté un boîtier officiel via **Leboncoin** version Wi-Fi, votre appareil est pleinement compatible et dispose de cette fonctionnalité de LED bleue. La version Ethernet & Wif-Fi **ne dispose pas** de cette fonctionnalité de LED bleue.
 
 # Version v2.5.1 et ultérieures
 Cette version introduit un système à deux paliers pour éviter de perdre inutilement vos réglages de volets, de pièces et autres.

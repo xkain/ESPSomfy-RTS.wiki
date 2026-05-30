@@ -19,6 +19,8 @@
 * **[[Configurer le Système]]**
   * [Options](Configurer-le-Système#options) | [Sécurité](Configurer-le-Système#sécurité) | [Firmware](Configurer-le-Système#firmware)
 * **[[Configurer le Réseau]]**
+  * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Configurer-le-R%C3%A9seau#utiliser-une-connexion-wifi)
+  * [Ethernet](/xkain/ESPSomfy-RTS/wiki/Configurer-le-R%C3%A9seau#utiliser-une-connexion-ethernet)
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[EQUIPEMENTS]]

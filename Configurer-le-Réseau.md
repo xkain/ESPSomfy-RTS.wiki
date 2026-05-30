@@ -1,7 +1,7 @@
 
 ## Configurez votre adaptateur réseau
 
-Vous devez d'abord indiquer si vous utilisez un adaptateur Ethernet câblé ou un WiFi. Si vous avez construit votre périphérique ESPsomfy-RTS à partir d'un module ESP32 qui dispose d'un port Ethernet RJ45 câblé et ne l'a pas connecté à votre réseau local, branchez-le maintenant. De toute façon, choisissez la section suivante pour vous connecter à votre réseau.
+Si vous avez construit votre périphérique ESPsomfy-RTS à partir d'un module ESP32 qui dispose d'un port Ethernet RJ45 câblé et ne l'a pas connecté à votre réseau local, branchez-le maintenant. De toute façon, choisissez la section suivante pour vous connecter à votre réseau.
 
 ### Utiliser une connexion WiFi
 

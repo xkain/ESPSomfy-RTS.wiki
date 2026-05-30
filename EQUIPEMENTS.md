@@ -106,7 +106,7 @@ Ces valeurs s'expriment en **millisecondes** (1s = 1000ms). C'est le secret d'un
   
    _NOTE: Pour que cela fonctionne, un capteur physique doit être lié au moteur._
 
-* **Capteur Lumière** : Cette option appaparait seulement si le type est **Garage**, Une icône "Ampoule" apparaîtra sur l'écran d'accueil pour activer/désactiver la fonction. 
+* **Capteur Lumière** : Cette option apparait seulement si le type est **Garage**, Une icône "Ampoule" apparaîtra sur l'écran d'accueil pour activer/désactiver la fonction. 
 
    <img width="463" height="186" alt="Copie d&#39;écran_20260302_180334" src="https://github.com/user-attachments/assets/ed4c5cea-ee0b-422b-a204-35f459f5f56a" />
 

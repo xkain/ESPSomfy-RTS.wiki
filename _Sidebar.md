@@ -9,8 +9,6 @@
 
 ---
 
-[Mise à jour 2.6.0](/xkain/ESPSomfy-RTS/wiki/Mise-à-jour-2.6.0)
-
 [Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)
 
 ---

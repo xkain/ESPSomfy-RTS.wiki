@@ -50,7 +50,8 @@
 </table>
 
 > [!NOTE]
-> Utilisez de **préférence** un chargeur de téléphone standard pour l’alimentation (évitez les chargeurs de moins de 1A). Vous pouvez également le brancher sur n’importe quel appareil disposant d’un port USB (ex : Box / TV / PC).
+> Utilisez de **préférence** un chargeur de téléphone standard pour l’alimentation (évitez les chargeurs de moins de 1A). Pour les boîtiers Ethernet & Wi-Fi, préférer les chargeurs supérieur à 1.5A. <br>
+> Vous pouvez également brancher sur n’importe quel appareil disposant d’un port USB (ex : Box / TV / PC).
 
 
 ## 🛠️ L'Assistant de Configuration Automatique
@@ -68,7 +69,7 @@ Dans le cas d'un Factory Reset complet, votre matériel repasse avec les configu
 L'opération est d'une simplicité enfantine : il vous suffit de sélectionner le bon modèl de boîtier et cliquer sur le bouton **DÉMARRER**. L'assistant valide chaque étape, enregistre les paramètres en tâche de fond, puis recharge automatiquement la page. ESPSomfy-RTS est maintenant préconfiguré pour votre boîtier !
 
 
-<img width="1010" alt="Capture d&#39;écran_20260528_112324" src="https://github.com/user-attachments/assets/a6c62b2f-a636-442f-8ce8-c953a80967ed" />
+<img width="800px" alt="Capture d&#39;écran_20260528_112324" src="https://github.com/user-attachments/assets/a6c62b2f-a636-442f-8ce8-c953a80967ed" />
 
 
 ## 📍 Où trouver l'assistant ?
@@ -78,14 +79,28 @@ Pour vous faciliter l'accès, l'utilitaire est disponible à deux endroits diff�
 ### 1. Directement sur la page d'accueil
 Tout en bas de la page d'accueil (uniquement visible lorsqu'aucune pièce, aucun équipement et aucun groupe n'ont encore été créés), un encadré vous invite à ouvrir l'utilitaire si vous possédez l'un de mes boîtiers.
 
-<img width="1400" alt="Capture d’écran 2026-05-20 à 11 44 23" src="https://github.com/user-attachments/assets/7fe875d2-5952-4a57-96ab-08cc80ce68a7" />
+<img width="800" alt="Capture d’écran 2026-05-20 à 11 44 23" src="https://github.com/user-attachments/assets/7fe875d2-5952-4a57-96ab-08cc80ce68a7" />
 
 ### 2. Dans l'onglet **Options**
 Si votre tableau de bord est déjà configuré, pas de panique : vous trouverez également un bouton dédié et très explicite dans l'onglet **Options** pour lancer l'utilitaire à tout moment.
 
-<img width="977" alt="Copie d'écran_20260520_114143" src="https://github.com/user-attachments/assets/d22776aa-5cfd-4e88-8bd1-9d20b7387819" />
+<img width="800" src="https://github.com/user-attachments/assets/d22776aa-5cfd-4e88-8bd1-9d20b7387819" />
 
+### 💡 Spécificités pour les boîtiers Ethernet & Wi-Fi
 
+Si vous possédez l'Édition Ethernet, l'assistant s'occupe de presque tout, mais deux étapes importantes restent à votre charge :
+
+1. **Activation du Secours Wi-Fi :** Il est vivement conseillé d'activer l'option `Secours Wi-Fi`, en cas de déconnexion ou de problème avec votre câble Ethernet, le boîtier basculera automatiquement sur votre Wi-Fi pour garantir la continuité du service.
+2. **Sélection du type de carte :** Dans les paramètres réseau, vous devez impérativement sélectionner le type de carte **`WT32-ETH01 - Wireless Tag`** pour que la puce Ethernet soit correctement initialisée.
+
+<img width="800" src="https://github.com/user-attachments/assets/762e07f3-8b03-4b5f-b165-dd42670465e7" />
+
+> [!IMPORTANT]
+> **Attention au choix de la carte :** Veillez à sélectionner rigoureusement le modèle **`WT32-ETH01 - Wireless Tag`**. Choisir un autre type de carte appliquerait une mauvaise assignation des broches (GPIO). En raison des conflits électriques que cela peut engendrer sur les lignes de communication de la puce réseau, **un mauvais paramétrage risque d'endommager le matériel de façon permanente.**
+<br>
+<br>
+
+---
 
 ## Un grand merci pour votre soutien !
 

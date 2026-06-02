@@ -97,7 +97,6 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 ---
 
 ## Maintenance & Reset
-* **[Mise à jour 2.6.0](/xkain/ESPSomfy-RTS/wiki/Mise-à-jour-2.6.0)** : Installation de la pré-version
 * **[Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)** : Outil de réinitialisation pour restaurer l'appareil à son état "out-of-the-box" à deux paliers.
 
 

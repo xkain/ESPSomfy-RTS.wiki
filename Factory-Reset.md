@@ -2,18 +2,23 @@
 
 Si vous perdez l'accès à l'interface web (erreur de configuration réseau ou mot de passe oublié) ou si l'appareil se comporte de manière erratique, vous pouvez effectuer une réinitialisation pour restaurer l'appareil à son état "out-of-the-box".
 
+
 > [!TIP]
 > Utilisez ces procédures en dernier recours, si le bouton "Restore" dans l'interface web n'est plus accessible.
 
 > [!IMPORTANT]
 > **Le firmware :** La version du firmware reste la même après un reset (par exemple, si vous êtes en v2.5.1, vous restez en v2.5.1).<br>
-> **Compatibilité matérielle :** L'indicateur LED via le GPIO 02 dont il est question ici est réservé aux modèles avec LED embarquée (ex: DevKit v1, D1 Mini). Les modèles S2, S3 et C3 excluent le GPIO 02 pour le garder disponible. 
+> **Évolution de la LED témoin (GPIO 02) :** > * **Jusqu'à la v2.5.3 :** Réservé aux modèles avec LED embarquée (ex: DevKit v1, D1 Mini). Les modèles S2, S3 et C3 excluent le GPIO 02 pour le garder disponible. 
+> * **Depuis la v2.5.4+ :** La LED témoin a été **temporairement désactivée par défaut**. Le GPIO 02 a été libéré afin d'élargir la compatibilité native entre les différentes déclinaisons d'ESP32 et standardiser le code de base. Cette option sera réintroduite lors d'une prochaine mise à jour.
 
 > [!NOTE]
 > **Boîtier Leboncoin :** Si vous avez acheté un boîtier officiel via **Leboncoin** version Wi-Fi, votre appareil est pleinement compatible et dispose de cette fonctionnalité de LED bleue. La version Ethernet & Wif-Fi **ne dispose pas** (ou pas encore) de cette fonctionnalité de LED témoin.
 
 # Version v2.5.1 et ultérieures
 Cette version introduit un système à deux paliers pour éviter de perdre inutilement vos réglages de volets, de pièces et autres.
+
+> [!NOTE]
+> **Note pour les versions v2.5.4 et supérieures :** La procédure de "Power Cycle" (coupures d'alimentation) reste **100% fonctionnelle**. Cependant, le témoin lumineux physique est désactivé. Vous devez simplement réaliser la procédure "à l'aveugle" en comptant le temps dans votre tête (fenêtre de 5 secondes).
 
 **Fonctionnement de la LED :** Au branchement, la LED reste fixe pendant **5 secondes**. C'est la fenêtre de temps dont vous disposez pour débrancher l'appareil afin de compter un cycle. Passé ce délai, l'ESP32 démarrera normalement.<br>
 **Sans LED** : Le fonctionnement reste le même, la seule différence est que vous devrez compter le temps dans votre tête.

@@ -136,7 +136,7 @@ Le modèle WT32-ETH01 permet une connexion via câble Ethernet ou Wi-Fi. Attenti
 | --- | ----------- | ------- |
 | 1 | GND | GND |
 | 2 | VCC | 3v3 |
-| 3 | GDO0 - c'est la broche TX | GPIO 33 |
+| 3 | GDO0 - c'est la broche TX | GPIO 02 |
 | 4 | CSN | GPIO 12 |
 | 5 | SCK | GPIO 14 |
 | 6 | MOSI | GPIO 15 |
@@ -144,10 +144,6 @@ Le modèle WT32-ETH01 permet une connexion via câble Ethernet ou Wi-Fi. Attenti
 | 8 | GDO2 - c'est la broche RX | GPIO 35 |
 
 <sup>Note : Schéma basé sur le module E07-M1101D. Si vous utilisez un autre modèle, fiez-vous aux fonctions de la colonne centrale.</sup>
-
-Recommandations critiques :
-* **Mises à jour** : Une fois le firmware installé, utilisez exclusivement la fonction de mise à jour à distance (OTA) pour éviter de manipuler à nouveau le câblage.
-
 
 ## Olimex ESP32-PoE/EVB
 Ces cartes supportent le Power over Ethernet (PoE), permettant d'alimenter l'appareil et de transmettre les données via un seul câble réseau. Elles offrent plus de flexibilité que le modèle WT32-ETH01 grâce au connecteur UEXT.

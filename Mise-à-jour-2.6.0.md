@@ -1,8 +1,10 @@
 ## Recommandation de sécurité
 Avant de commencer toute manipulation, **n'oubliez pas de créer un fichier de sauvegarde** de votre configuration actuelle depuis l'onglet `firmware` de votre interface. Il est toujours plus sûr d'avoir une copie de vos réglages avant un changement de structure mémoire.
 
+Cette version v3.0.0 embarque une nouvelle structure de la mémoire interne (Table de Partitions). Pour cette raison, vous devez impérativement effectuer cette mise à jour via USB pour installer ce nouveau firmware dans votre ESP32. Les mises à jour OTA (via l'interface) ne fonctionneront pas pour ce passage spécifique, les mises à jour futures pourront se faire à nouveau depuis l'interface.  
 
-Depuis cette pré-version `v2.6.0`, la structure de la mémoire interne (Table de Partitions) a été modifiée. Pour cette raison, vous devez impérativement effectuer cette mise à jour via USB pour reconfigurer votre ESP32. Les mises à jour OTA (via l'interface) ne fonctionneront pas pour ce passage spécifique, les mises à jour futures pourront se faire à nouveau depuis l'interface.  
+Nous profitons donc de cette cassure de rétrocompatibilité pour inclure une nouvelle structure pour les fichiers binaire 
+
 
 ## Prérequis
 

@@ -54,7 +54,9 @@ Bien que l'antenne "duck" de 5 cm fournie par défaut offre des performances ét
 * **Antennes à éviter** : Méfiez-vous des antennes 433 MHz bon marché ou destinées à d'autres usages (ex: motorisations de portail). Des tests ont montré que certaines antennes mal calibrées peuvent littéralement "tuer" la portée de l'ESPSomfy.
 * **Antennes recommandé** : L'utilisation d'une antenne 3dBi de 10 cm (4 pouces) permet de passer par exemple d'un signal de -56 dBm à -31 dBm (plus le chiffre est proche de zéro, meilleur est le signal).
 
-Grâce à ce simple changement, l'appareil peut désormais être placé dans une baie de brassage métallique ou derrière plusieurs murs porteurs sans aucun échec de commande. Le gain de réception est massif, permettant de capter les télécommandes même depuis les zones les plus reculées de la maison.
+Grâce à ce simple changement, l'appareil peut être placé dans une baie de brassage métallique ou derrière plusieurs murs porteurs sans aucun échec de commande. Le gain en réception est massif, surpassant de loin le matériel Somfy d'origine. Cela permet de capter les télécommandes depuis les zones les plus reculées de la maison et au-delà (jusqu'à 150-200 mètres maximum sans obstacles ni interférences électromagnétiques).
+
+Si vous rencontrez toujours des problèmes de réception après ce changement, l'antenne ne sera pas en cause : vérifiez plutôt vos réglages de fréquences.
 
 >[!TIP]
 >https://fr.aliexpress.com/item/1005005200440286.html?spm=a2g0o.order_list.order_list_main.5.69225e5bxbuO2V&gatewayAdapt=glo2fra#nav-specification
@@ -68,8 +70,6 @@ Conseils de connexion :
 * **Variante 10 broches** : Si vous possédez un module à 10 broches, sachez qu'il s'agit d'une version standard avec des broches VCC et GND doublées. Vous pouvez utiliser n'importe lequel des deux ports d'alimentation.
 * **Modèles Ethernet (PoE)** : Le câblage diffère car le port Ethernet mobilise de nombreuses broches GPIO.
     * RX : Utilisez de préférence une broche "input-only" (typiquement GPIO 32 ou supérieur).
-    * Précautions : Évitez d'utiliser la broche GPIO 0 pour la radio, car elle est critique pour le démarrage et le flashage du module.
-      > Important: la broche GPIO02 est utilisé pour le HardRest donc il ne vous sera pas possible de l'utiliser.
 
 >[!NOTE]
 > Si vous utilisez un modèle Wi-Fi classique, vous n'avez même pas besoin de débrancher la radio pour programmer l'appareil. Tout est géré de manière transparente par le logiciel.

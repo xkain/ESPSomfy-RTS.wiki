@@ -861,6 +861,12 @@ ESPSomfy RTS prend en charge l'auto-découverte MQTT. Cependant, si vous utilise
 
 L'intégration de **ESPSomfy-RTS** dans **Home Assistant** n'est pas seulement une option, c'est l'aboutissement logique de votre installation. Si ESPSomfy-RTS est le "cerveau" qui parle à vos moteurs, Home Assistant est le "chef d'orchestre" qui donne vie à votre maison.
 
+<img width="800px" src="https://github.com/user-attachments/assets/56f95aab-334b-446b-b64c-8e2f672b0e66" />
+<img width="800px" src="https://github.com/user-attachments/assets/80c82ee9-625d-4cbb-a3d2-32525225eba3" />
+
+
+
+
 ## Pourquoi est-ce une combinaison gagnante ?
 
 L'utilisation de l'intégration dédiée (via **HACS**) transforme radicalement votre expérience utilisateur :

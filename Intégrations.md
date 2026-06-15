@@ -879,17 +879,57 @@ Une fois vos automatisations configurées pour répondre à vos scénarios de vi
 
 ## Installation via HACS
 
-Si vous êtes un utilisateur de Home Assistant, oubliez les configurations manuelles fastidieuses ci-dessus. Rendez-vous sur le dépôt officiel pour une installation simplifiée en quelques clics :
+Si vous êtes un utilisateur de Home Assistant, oubliez les configurations manuelles fastidieuses ci-dessus. Rendez-vous sur le dépôt de l'intégration pour une installation simplifiée en quelques clics :
 
 | Ressource | Lien de téléchargement |
 | :--- | :--- |
-| **Dépôt Intégration** | [ESPSomfy-RTS-HA pour Home Assistant](https://github.com/rstrouse/ESPSomfy-RTS-HA) |
+| **Dépôt Intégration** | [ESPSomfy-RTS enhanced pour Home Assistant](https://github.com/xkain/ESPSomfy-RTS-enhanced) |
 
-
-
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration) 
+<br />
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rstrouse&repository=espsomfy-rts-ha)
 
-> [!TIP]
-> L'utilisation de l'intégration native plutôt que du MQTT pur dans Home Assistant permet une synchronisation bidirectionnelle plus fluide et une configuration automatique de toutes vos entités (volets, groupes et capteurs).
+---
+
+## ⚠️ Compatibilité avec l'intégration de rstrouse (`ESPSomfy-RTS-HA`)
+
+Si vous utilisez actuellement l'intégration originale de rstrouse ([ESPSomfy-RTS-HA](https://github.com/rstrouse/ESPSomfy-RTS-HA)), le système fonctionnera globalement. **Cependant, un problème critique de suivi des versions se pose.**
+
+Les notes de version du firmware ne s'afficheront pas dans Home Assistant lorsqu'une mise à jour sera disponible. 
+
+>[!IMPORTANT]
+> **Pourquoi c'est critique ?** <br>
+> La future **v3.0.0** du firmware nécessitera obligatoirement une procédure de mise à jour manuelle (une page dédiée sera ajoutée à la documentation). Sans les notes de version visibles, vous risquez de lancer une mise à jour automatique qui échouera.
+
+### Solution : Corriger le bouton "Lire l'annonce de la version"
+
+Pour que l'intégration originale pointe vers le bon dépôt et affiche correctement les notes de mise à jour, vous devez modifier manuellement un fichier de l'intégration.
+
+1. Ouvrez le fichier suivant sur votre serveur Home Assistant :
+   `/config/custom_components/espsomfy_rts/update.py`
+2. Repérez la fonction `release_url` aux alentours de la **ligne 155**.
+3. Remplacez le bloc de code existant :
+
+```python
+@property
+def release_url(self) -> str | None:
+    """URL to the full release notes of the latest version available."""
+    if (version := self.latest_version) is None:
+        return None
+    return f"https://github.com/rstouse/ESPSomfy-RTS/releases/tag/{version}"
+```
+
+par 
+
+```python
+@property
+def release_url(self) -> str | None:
+    """URL to the full release notes of the latest version available."""
+    if (version := self.latest_version) is None:
+        return None
+    return f"https://github.com/xkain/ESPSomfy-RTS/releases/tag/{version}"
+```
+
+et redemarrer Home Assistant
+
+

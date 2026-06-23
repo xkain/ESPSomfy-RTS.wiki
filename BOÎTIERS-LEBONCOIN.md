@@ -13,7 +13,7 @@
       <h3>Édition Wi-Fi</h3>
     </td>
     <td style="width: 50%; vertical-align: bottom; padding-left: 15px; border-style: hidden;">
-      <h3>Édition Ethernet & Wi-Fi <small style="font-size: 0.7em; opacity: 0.6;">(En développement)</small></h3>
+      <h3>Édition Ethernet & Wi-Fi</h3>
     </td>
   </tr>
   <tr>

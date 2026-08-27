@@ -126,7 +126,7 @@ Voir le point de terminaison `GET /groups` pour la description des objets de ré
 
 ## GET /discovery
 
-Retourne un objet de découverte contenant l'identifiant unique et la version du firmware de l'appareil ESPSomfy RTS. Ce point de terminaison est similaire à `/controller` mais ne contient pas les informations de configuration. Utilisez-le pour obtenir une sortie plus légère. Les références aux volets et aux groupes omettent les données de configuration et la configuration du transceiver n'est pas incluse.
+Retourne un objet de découverte contenant l'identifiant unique et la version du firmware de l'appareil ESPSomfy-RTS. Ce point de terminaison est similaire à `/controller` mais ne contient pas les informations de configuration. Utilisez-le pour obtenir une sortie plus légère. Les références aux volets et aux groupes omettent les données de configuration et la configuration du transceiver n'est pas incluse.
 
 
 | Paramètre | Retour | Méthode | Port | URL d'exemple |
@@ -816,7 +816,7 @@ Au démarrage, tous les sujets sont publiés, mais par la suite, ESPSomfy RTS ne
 
 ---
 ## Sujets MQTT (Subscribed Topics)
-ESPSomfy-RTS s'abonne aux sujets de votre broker MQTT. Ces sujets reçoivent une réponse immédiate ; veuillez donc ne pas définir d'indicateur de rétention ni de QoS supérieure à 0 pour ceux-ci. Dans le cas contraire, lors de sa connexion au broker, ESPSomfy RTS renverra ces commandes, ce qui entraînera des dysfonctionnements. De même, ne publiez pas sur les sujets qu'ESPSomfy-RTS publie. Ces sujets sont en lecture seule : vous devez uniquement vous y abonner. Publier des données sur ces sujets vous causera d'importants problèmes.
+ESPSomfy-RTS s'abonne aux sujets de votre broker MQTT. Ces sujets reçoivent une réponse immédiate ; veuillez donc ne pas définir d'indicateur de rétention ni de QoS supérieure à 0 pour ceux-ci. Dans le cas contraire, lors de sa connexion au broker, ESPSomfy-RTS renverra ces commandes, ce qui entraînera des dysfonctionnements. De même, ne publiez pas sur les sujets qu'ESPSomfy-RTS publie. Ces sujets sont en lecture seule : vous devez uniquement vous y abonner. Publier des données sur ces sujets vous causera d'importants problèmes.
 
 >[!CAUTION]
 >L'utilisation d'un flag retain ou d'un QoS élevé provoquerait le renvoi automatique des commandes lors de chaque reconnexion de l'ESPSomfy RTS au broker, entraînant des comportements imprévisibles.
@@ -847,7 +847,7 @@ ESPSomfy-RTS s'abonne aux sujets de votre broker MQTT. Ces sujets reçoivent une
 | `[root topic]/groups/[groupId]/windy/set` | `0`, `1` | Définit l'état vent pour tous les moteurs du groupe. |
 
 # Auto-Découverte MQTT (Auto Discovery)
-ESPSomfy RTS prend en charge l'auto-découverte MQTT. Cependant, si vous utilisez **Home Assistant**, il est fortement recommandé d'utiliser l'intégration dédiée [ESPSomfy-RTS-HA](https://github.com/rstrouse/ESPSomfy-RTS-HA). Le plugin offre bien plus de fonctionnalités, notamment une meilleure gestion des capteurs. Pour les autres plateformes supportant l'auto-découverte MQTT, cette option permet une mise en route très rapide.
+ESPSomfy RTS prend en charge l'auto-découverte MQTT. Cependant, si vous utilisez **Home Assistant**, il est fortement recommandé d'utiliser l'intégration dédiée [ESPSomfy-RTS-enhanced](https://github.com/xkain/ESPSomfy-RTS-enhanced). Le plugin offre bien plus de fonctionnalités, notamment une meilleure gestion des capteurs. Pour les autres plateformes supportant l'auto-découverte MQTT, cette option permet une mise en route très rapide.
 
 ### Configuration
 1. Accédez à la section **Réseau** de l'interface de configuration.
@@ -893,7 +893,9 @@ Si vous êtes un utilisateur de Home Assistant, oubliez les configurations manue
 
 <br />
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rstrouse&repository=espsomfy-rts-ha)
+<a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=xkain&repository=ESPSomfy-RTS-enhanced">
+  <img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.">
+</a>
 
 ---
 

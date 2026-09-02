@@ -50,7 +50,7 @@
 </table>
 
 > [!NOTE]
-> Utilisez de **préférence** un chargeur de téléphone standard pour l’alimentation (évitez les chargeurs de moins de 1A). Pour les boîtiers Ethernet & Wi-Fi, préférer les chargeurs supérieur à 1.5A. <br>
+> Utilisez de **préférence** un chargeur de téléphone standard pour l’alimentation (évitez les chargeurs de moins de 1A). Pour les boîtiers Ethernet & Wi-Fi (comme le WT32-ETH01), utilisez un chargeur stable et de bonne qualité d'au moins 1,5A. Ce composant supporte très mal les micro-coupures et sous-tensions, au risque d'être dégradé de manière permanente, l'utilisation d'un petit onduleur pourrait facilement vous éviter ce genre de problème. <br>
 > Vous pouvez également brancher sur n’importe quel appareil disposant d’un port USB (ex : Box / TV / PC).
 
 

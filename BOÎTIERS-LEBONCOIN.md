@@ -90,8 +90,9 @@ Si votre tableau de bord est déjà configuré, pas de panique : vous trouverez 
 
 Si vous possédez l'Édition Ethernet, l'assistant s'occupe de presque tout, mais deux étapes importantes restent à votre charge :
 
-1. **Activation du Secours Wi-Fi :** Il est vivement conseillé d'activer l'option `Secours Wi-Fi`, en cas de déconnexion ou de problème avec votre câble Ethernet, le boîtier basculera automatiquement sur votre Wi-Fi pour garantir la continuité du service.
-2. **Sélection du type de carte :** Dans les paramètres réseau, vous devez impérativement sélectionner le type de carte **`WT32-ETH01 - Wireless Tag`** pour que la puce Ethernet soit correctement initialisée.
+1. **Configuration du Wi-Fi:** Pour que le Secours Wi-Fi fonctionne, il vous faut en amont configurer votre réseau Wi-Fi **Cette étape est très fortement conseillée !** 
+2. **Activation du Secours Wi-Fi :** Il est vivement conseillé d'activer l'option `Secours Wi-Fi`, en cas de déconnexion ou de problème avec votre câble Ethernet, le boîtier basculera automatiquement sur votre Wi-Fi pour garantir la continuité du service.
+3. **Sélection du type de carte :** Dans les paramètres réseau, vous devez impérativement sélectionner le type de carte **`WT32-ETH01 - Wireless Tag`** pour que la puce Ethernet soit correctement initialisée.
 
 <img width="800" src="https://github.com/user-attachments/assets/762e07f3-8b03-4b5f-b165-dd42670465e7" />
 

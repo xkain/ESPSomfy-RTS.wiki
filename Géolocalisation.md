@@ -3,6 +3,7 @@
 # Géolocalisation
 
 Trouve les **coordonnées GPS de votre domicile** et les transmet à l'appareil, en une fois.
+<img width="100%" alt="Capture d&#39;écran_20260914_132214" src="https://github.com/user-attachments/assets/3ab7e1af-57ec-4496-92eb-ef614cf43068" />
 
 ## Pourquoi il existe
 
@@ -29,6 +30,10 @@ chercher votre rue.
 **Détecter ma position** demande la position au navigateur, qui vous demandera votre accord.
 C'est le chemin le plus court, et le plus discret : la position **ne part nulle part**, elle
 reste dans la page jusqu'à ce que vous l'envoyiez à votre appareil.
+
+<img width="500" alt="Capture d&#39;écran_20260914_132809" src="https://github.com/user-attachments/assets/69cc3b03-d35d-4c72-b2d5-a6080754a9a3" />
+
+
 
 Selon la machine, la précision vient du GPS, du Wi-Fi environnant ou de l'adresse réseau —
 largement assez dans tous les cas.

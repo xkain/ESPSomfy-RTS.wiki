@@ -3,11 +3,12 @@
 # Géolocalisation
 
 Trouve les **coordonnées GPS de votre domicile** et les transmet à l'appareil, en une fois.
-<img width="100%" alt="Capture d&#39;écran_20260914_132214" src="https://github.com/user-attachments/assets/3ab7e1af-57ec-4496-92eb-ef614cf43068" />
+<img width="100%" alt="Capture d&#39;écran_20260915_160134" src="https://github.com/user-attachments/assets/70324c86-d9b8-46f8-98cc-67747738ec73" />
+
 
 ## Pourquoi il existe
 
-L'appareil sait déclencher une programmation « au lever du soleil » ou « au coucher du
+ESPSomfy-RTS sait déclencher une programmation « au lever du soleil » ou « au coucher du
 soleil » plutôt qu'à une heure fixe — un volet qui suit la saison sans qu'on y touche. Mais
 ces deux instants ne se calculent pas à partir de l'heure : ils dépendent de **l'endroit où
 vous êtes**, et varient de plus d'une heure entre le nord et le sud d'un même pays.
@@ -31,7 +32,7 @@ chercher votre rue.
 C'est le chemin le plus court, et le plus discret : la position **ne part nulle part**, elle
 reste dans la page jusqu'à ce que vous l'envoyiez à votre appareil.
 
-<img width="500" alt="Capture d&#39;écran_20260914_132809" src="https://github.com/user-attachments/assets/69cc3b03-d35d-4c72-b2d5-a6080754a9a3" />
+<img width="500" src="https://github.com/user-attachments/assets/69cc3b03-d35d-4c72-b2d5-a6080754a9a3" />
 
 
 
@@ -50,9 +51,16 @@ Cette recherche interroge **OpenStreetMap** : le nom que vous tapez sort de votr
 C'est le seul endroit du site où cela se produit. Si cela vous gêne, la détection
 automatique ne l'exige pas.
 
+<img width="500" src="https://github.com/user-attachments/assets/129f9cbf-0c1e-4be0-9e45-f98020b26674" />
+
+
 ## Transmettre à l'appareil
 
 Une fois la position retenue, les coordonnées s'affichent et deux voies s'ouvrent.
+
+<img width="500" src="https://github.com/user-attachments/assets/d08855fe-4f10-4dca-8596-b2ff29a47355" />
+
+
 
 ### Transmettre directement
 

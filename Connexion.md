@@ -1,12 +1,3 @@
-L'onglet **Réseau** est l'étape qui fait passer votre appareil de son point d'accès temporaire à
-votre réseau domestique. Il se compose de trois sous-onglets, présentés en haut de l'écran :
-
-| Sous-onglet | À quoi il sert |
-|---|---|
-| **Connexion** *(cette page)* | Choisir le Wi-Fi ou l'Ethernet, et saisir les identifiants du réseau. |
-| **[DHCP / IP Statique](DHCP-et-IP-Statique)** | Laisser votre box attribuer l'adresse IP, ou la fixer à la main. |
-| **MQTT** | Connexion au courtier MQTT — voir [Intégrations](Intégrations#mqtt). |
-
 Cette page couvre le sous-onglet **Connexion**, décrit dans l'ordre où les réglages apparaissent
 à l'écran.
 

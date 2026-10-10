@@ -11,17 +11,17 @@
 
 [Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)
 
-[Journaux port série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)
-
-
 ---
 
 ### 💻 Configuration Interface
 * **[[Configurer le Système]]**
   * [Options](Configurer-le-Système#options) | [Sécurité](Configurer-le-Système#sécurité) | [Firmware](Configurer-le-Système#firmware)
-* **[[Configurer le Réseau]]**
-  * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Configurer-le-R%C3%A9seau#utiliser-une-connexion-wifi)
-  * [Ethernet](/xkain/ESPSomfy-RTS/wiki/Configurer-le-R%C3%A9seau#utiliser-une-connexion-ethernet)
+* **Configurer le Réseau**
+  * [[Connexion]]
+    * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-wifi) | [Ethernet](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-ethernet)
+    * [Dépannage Wi-Fi](/xkain/ESPSomfy-RTS/wiki/Connexion#lappareil-ne-rejoint-pas-mon-wi-fi)
+  * [DHCP / IP Statique](/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique)
+    * [Réservation DHCP](/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique#la-bonne-m%C3%A9thode--la-r%C3%A9servation-dhcp) | [IP statique](/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique#lip-statique-utilisateurs-avanc%C3%A9s)
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[EQUIPEMENTS]]
@@ -42,4 +42,6 @@
 * [Options d'intégrations](Intégrations#options-dintégrations-disponibles) | [MQTT](Intégrations#mqtt) | [Home Assistant](Intégrations#home-assistant)
 
 ---
+
+
 

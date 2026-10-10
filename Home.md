@@ -98,6 +98,4 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 
 ## Maintenance & Reset
 * **[Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)** : Outil de réinitialisation pour restaurer l'appareil à son état "out-of-the-box" à deux paliers.
-
-
-
+* **[Moniteur série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)** : Comment se connecter au port série de l'appareil depuis un navigateur web ou d'autres outils.

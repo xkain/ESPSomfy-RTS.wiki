@@ -11,6 +11,9 @@
 
 [Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)
 
+[Journaux port série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)
+
+
 ---
 
 ### 💻 Configuration Interface

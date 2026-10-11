@@ -31,7 +31,7 @@
     * [Définir Code (Rolling Code)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#5-définir-code-rolling-code)
   * [[GROUPES (Groups)]] 
   * [[RÉPÉTEUR (Repeaters)]]
-  * [[TÉLÉCOMMANDE VIRTUELLE  (Virtual Remote)]]
+  * [[TÉLÉCOMMANDE VIRTUELLE(Virtual Remote)]]
 * **[[Configurer la Radio]]**
   * [Radio](Configurer-la-Radio#radio) | [Logs](Configurer-la-Radio#journaux-logs)
 

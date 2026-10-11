@@ -9,8 +9,8 @@ Le module CC1101 est un émetteur-récepteur polyvalent. Cette section vous perm
 > [!TIP]
 > **Utilisateurs du boîtier :**  Si vous avez acheté un boîtier ESPSomfy-RTS prêt à l'emploi, la configuration est simplifiée au maximum. 
 La radio est déjà activée et le profil GPIO est pré-configuré :
- * Boitier Wi-Fi : `CC1101 - ESP32-D1`. 
- * Boitier Ethernet & Wi-Fi : `CC1101 - WT32-ETH01`. 
+ * Boitier Wi-Fi : `ESP32-D1 mini`. 
+ * Boitier Ethernet & Wi-Fi : `WT32-ETH01`. 
 > **Votre seule étape consiste à ajuster le `protocole`, `bit` et la fréquence si nécessaire.**
 
 ### Protocoles et Valeurs par Défaut
@@ -80,7 +80,7 @@ Ces réglages définissent les paramètres appliqués **par défaut** lors de l'
     > C'est l'option recommandée. L'application détecte votre chipset et applique automatiquement les broches standards.
     > Vérifiez que votre modèle d'ESP32 correspond bien aux GPIO assignés avant de câbler.
 
-2. **CC1101 - ESP32-D1** :
+2. **ESP32-D1 mini** :
    _Profil spécifique pour les cartes de type D1 Mini ESP32._
 
    | CC1101 | esp32 |
@@ -96,8 +96,8 @@ Ces réglages définissent les paramètres appliqués **par défaut** lors de l'
 3. **Définir manuellement** :
    Choisissez cette option pour personnaliser intégralement le brochage selon vos besoins spécifiques ou si vous utilisez des broches non standards. 
 
-   <img width="800" alt="Sélecteur GPIO" src="https://github.com/user-attachments/assets/2ce05dc2-bb73-4606-aca2-4a28db87ac4c" />
-
+   <img width="800" alt="Sélecteur GPIO" src="https://github.com/user-attachments/assets/0fe42fdd-2a9b-497e-abc0-c8e4b866afd0" />
+Vous devez cliquer sur le switch signifiant que vous comprenez les risque qu'asigner de mauvais GPIO peut endommager votre ESP32 
 
 > [!NOTE]
 >* **Interface SPI :** Les broches **SCLK, CSN, MOSI et MISO** doivent correspondre exactement au câblage physique. Si le message *"Radio not Initialized"* persiste, vérifiez ces paramètres en priorité.

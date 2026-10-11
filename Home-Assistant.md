@@ -29,7 +29,7 @@ Une fois vos automatisations configurées pour répondre à vos scénarios de vi
 
 # Installation via HACS
 
-Si vous êtes un utilisateur de Home Assistant, oubliez les configurations manuelles fastidieuses ci-dessus. Rendez-vous sur le dépôt de l'intégration pour une installation simplifiée en quelques clics :
+Si vous êtes un utilisateur de Home Assistant, oubliez les configurations manuelles fastidieuses. Rendez-vous sur le dépôt de l'intégration pour une installation simplifiée en quelques clics :
 
 | Ressource | Lien de téléchargement |
 | :--- | :--- |

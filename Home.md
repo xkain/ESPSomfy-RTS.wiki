@@ -68,7 +68,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Pièces-(Rooms)">Pièces (Rooms)</a></b> : Organiser et découper votre maison par zones.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS">Équipements</a></b> : Ajouter vos volets ou stores et gérer l'<b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#2-appairage-pairing">Appairage</a></b>, les <b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#3-liaison-de-télécommande-link-remote">Télécommandes</a></b> ou les <b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#5-définir-code-rolling-code">Rolling Codes</a></b>.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/GROUPES-(Groups)">Groupes</a></b> & <b><a href="/xkain/ESPSomfy-RTS/wiki/RÉPÉTEUR-(Repeaters)">Répéteurs</a></b> : Centraliser vos commandes et étendre la portée du signal radio.</li>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/TÉLÉCOMMANDE-VIRTUELLE-(Virtual-Remote)">Télécommande Virtuelle</a></b> : Simuler un émetteur physique depuis l'interface.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/TÉLÉCOMMANDE-VIRTUELLE(Virtual-Remote)">Télécommande Virtuelle</a></b> : Simuler un émetteur physique depuis l'interface.</li>
         </ul>
       </td>
     </tr>

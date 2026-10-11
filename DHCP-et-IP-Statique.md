@@ -1,7 +1,7 @@
 Ce sous-onglet gère l'**adresse IP** de l'appareil sur votre réseau : celle que vous taperez dans
 votre navigateur, et celle que Home Assistant utilisera. Il se trouve dans l'onglet **Réseau**,
 deuxième sous-onglet, à côté de [Connexion](Connexion) et de
-[MQTT](Intégrations#mqtt).
+[MQTT](MQTT).
 
 > [!NOTE]
 > Cette page ne sert qu'à **fixer** l'adresse. Si l'appareil n'est pas encore sur votre réseau,

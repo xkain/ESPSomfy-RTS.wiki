@@ -11,6 +11,8 @@
 
 [Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)
 
+[Moniteur série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)
+
 ---
 
 ### 💻 Configuration Interface
@@ -38,10 +40,13 @@
 ---
 
 ### Intégration
-
-* [Options d'intégrations](Intégrations#options-dintégrations-disponibles) | [MQTT](Intégrations#mqtt) | [Home Assistant](Intégrations#home-assistant)
+* **[[Intégrations]]**
+  * [Options de connectivité](Intégrations#options-de-connectivité-disponibles) | [API REST](Intégrations#interface-rest-api)
+* **[[MQTT]]**
+  * [Sujets publiés](MQTT#sujets-publiés-published-topics) | [Sujets souscrits](MQTT#sujets-souscrits-subscribed-topics)
+  * [Auto-Découverte](MQTT#auto-découverte-mqtt-auto-discovery)
+* **[[Home Assistant]]**
+  * [Installation via HACS](Home-Assistant#installation-via-hacs) | [Intégration de rstrouse](Home-Assistant#compatibilité-avec-lintégration-de-rstrouse-espsomfy-rts-ha)
 
 ---
-
-
 

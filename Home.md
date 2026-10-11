@@ -86,9 +86,9 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
     <tr>
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">
         <ul>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Intégrations#options-dintégrations-disponibles">Options de connectivité</a></b> : Vue d'ensemble des services d'intégrations vers d'autres systèmes.</li>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Intégrations#mqtt">Protocole MQTT</a></b> : Paramétrage du broker pour vos serveurs tiers.</li>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Intégrations#home-assistant">Home Assistant</a></b> : intégration de ESPSomfy-RTS dans Home Assistant.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Intégrations">Intégrations</a></b> : <a href="/xkain/ESPSomfy-RTS/wiki/Intégrations#options-de-connectivité-disponibles">Vue d'ensemble</a> des services vers d'autres systèmes, et l'<a href="/xkain/ESPSomfy-RTS/wiki/Intégrations#interface-rest-api">interface REST (API)</a>.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/MQTT">MQTT</a></b> : <a href="/xkain/ESPSomfy-RTS/wiki/MQTT#sujets-publiés-published-topics">Sujets publiés</a>, <a href="/xkain/ESPSomfy-RTS/wiki/MQTT#sujets-souscrits-subscribed-topics">sujets souscrits</a> et <a href="/xkain/ESPSomfy-RTS/wiki/MQTT#auto-découverte-mqtt-auto-discovery">auto-découverte</a>.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Home-Assistant">Home Assistant</a></b> : <a href="/xkain/ESPSomfy-RTS/wiki/Home-Assistant#installation-via-hacs">Installation via HACS</a> de l'intégration dédiée et compatibilité avec celle de rstrouse.</li>
         </ul>
       </td>
     </tr>
@@ -100,3 +100,4 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 ## Maintenance & Reset
 * **[Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)** : Outil de réinitialisation pour restaurer l'appareil à son état "out-of-the-box" à deux paliers.
 * **[Moniteur série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)** : Comment se connecter au port série de l'appareil depuis un navigateur web ou d'autres outils.
+

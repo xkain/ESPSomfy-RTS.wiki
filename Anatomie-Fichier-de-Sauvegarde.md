@@ -379,7 +379,7 @@ version 14. Longueur totale : **78 octets**.
 | Broche RX | 3 | | 14+ |
 | Fréquence | 10 | En MHz, 3 décimales | 14+ |
 | Largeur de bande RX | 9 | En kHz, 2 décimales | 14+ |
-| Déviation de fréquence | 9 | En kHz, 2 décimales — voir la note ci-dessous | 14+ |
+| Déviation de fréquence | 9 | En kHz, 2 décimales — n'intervient pas en réception, voir [Accorder la radio](Configurer-la-Radio#accorder-la-radio) | 14+ |
 | Puissance d'émission | 4 | En dBm | 14+ |
 
 > [!NOTE]

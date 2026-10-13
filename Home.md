@@ -8,8 +8,7 @@
 ---
 
 ### À propos du projet
-Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ESPSomfy-RTS)**. Il conserve 100% de la fiabilité du protocole RTS original tout en offrant une interface utilisateur simplifiée et entièrement repensée. 
-*Pour l'API brute, MQTT avancé ou le fonctionnement interne du protocole, la [documentation officielle de rstrouse](https://github.com/rstrouse/ESPSomfy-RTS/wiki) reste la référence.*
+Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ESPSomfy-RTS)**. Il conserve 100% de la fiabilité du protocole RTS original tout en offrant une interface utilisateur simplifiée et entièrement repensée.
 
 ---
 
@@ -102,4 +101,5 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 ## Maintenance & Reset
 * **[Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)** : Outil de réinitialisation pour restaurer l'appareil à son état "out-of-the-box" à deux paliers.
 * **[Moniteur série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)** : Comment se connecter au port série de l'appareil depuis un navigateur web ou d'autres outils.
+* **[Anatomie du fichier de sauvegarde](/xkain/ESPSomfy-RTS/wiki/Anatomie-Fichier-de-Sauvegarde)** : Le format interne d'un fichier `.backup`, enregistrement par enregistrement, pour qui veut l'inspecter, l'éditer à la main ou le scripter.
 

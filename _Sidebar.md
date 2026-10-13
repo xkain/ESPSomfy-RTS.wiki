@@ -20,6 +20,8 @@
   * [Options](Configurer-le-Système#options)
   * [Sécurité](Configurer-le-Système#sécurité)
   * [Firmware](Configurer-le-Système#firmware)
+  * [Sauvegarde et restauration](Configurer-le-Système#sauvegarde-et-restauration)
+  * [[Anatomie Fichier de Sauvegarde]]
 * **Configurer le Réseau**
   * [[Connexion]]
     * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-wifi)

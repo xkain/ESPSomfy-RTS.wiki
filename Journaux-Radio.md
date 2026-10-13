@@ -44,7 +44,7 @@ Trois endroits, selon ce que vous cherchez :
 
 | Votre situation | Où aller |
 | :--- | :--- |
-| **Une question, un réglage qui résiste, une installation à mettre au point** | Un sujet dédié à ESPSomfy-RTS est ouvert sur le [forum HACF](https://forum.hacf.fr/t/espsomfy-rts-pour-la-gestion-de-vos-volets-rts-nouvelle-version/77935). D'autres utilisateurs y ont peut-être déjà rencontré votre problème, et pourront vous répondre avant moi. |
+| **Une question, un réglage qui résiste, une installation à mettre au point** | Un sujet dédié à ESPSomfy-RTS est ouvert sur le [forum HACF](https://forum.hacf.fr/t/espsomfy-rts-pour-la-gestion-de-vos-volets-rts-nouvelle-version/77935). D'autres utilisateurs pourront peut-être vous répondre avant moi. |
 | **Un doute sur le fonctionnement attendu, une idée, une demande** | Les [Discussions GitHub](https://github.com/xkain/ESPSomfy-RTS/discussions) du dépôt. |
 | **Un défaut reproductible du firmware** | Une [issue GitHub](https://github.com/xkain/ESPSomfy-RTS/issues) : le comportement attendu, celui observé, et la version du firmware. |
 
@@ -56,7 +56,7 @@ Trois endroits, selon ce que vous cherchez :
 > [!NOTE]
 > Pensez à joindre, en plus du journal : la **version du firmware** (visible dans
 > [Configurer le Système → Firmware](Configurer-le-Système#firmware)), votre **modèle de carte**,
-> et vos réglages radio — fréquence de base, largeur de bande, déviation.
+> et vos réglages radio — fréquence de base, largeur de bande, etc.
 
 ---
 

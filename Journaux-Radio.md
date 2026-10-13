@@ -18,7 +18,7 @@ télécommande d'origine génère une ligne.
 | **Code** | Le code tournant (*rolling code*) porté par la trame. |
 | **RSSI** | La force du signal reçu pour cette trame. |
 | **Bits** | Le nombre de bits de la trame, et le protocole. Le plus souvent 56 ou 80. |
-| **Temps** | Heure locale, selon le fuseau défini dans [Configurer le Système](Configurer-le-Système#options). |
+| **Temps** | Heure locale, selon le fuseau défini dans [[Options]]. |
 
 <details>
 <summary>👉 Les valeurs possibles de la colonne « Commandes »</summary>
@@ -55,7 +55,7 @@ Trois endroits, selon ce que vous cherchez :
 
 > [!NOTE]
 > Pensez à joindre, en plus du journal : la **version du firmware** (visible dans
-> [Configurer le Système → Firmware](Configurer-le-Système#firmware)), votre **modèle de carte**,
+> [[Firmware]]), votre **modèle de carte**,
 > et vos réglages radio — fréquence de base, largeur de bande, etc.
 
 ---

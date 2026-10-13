@@ -16,11 +16,15 @@
 ---
 
 ### 💻 Configuration Interface
-* **[[Configurer le Système]]**
-  * [Options](Configurer-le-Système#options)
-  * [Sécurité](Configurer-le-Système#sécurité)
-  * [Firmware](Configurer-le-Système#firmware)
-  * [Sauvegarde et restauration](Configurer-le-Système#sauvegarde-et-restauration)
+* **Configurer le Système**
+  * [[Options]]
+  * [[Sécurité]]
+  * [[Firmware]]
+    * [Sauvegarde et restauration](Firmware#sauvegarde-et-restauration)
+  * [[Mettre à jour]]
+    * [Les fichiers d'une release](Mettre-à-jour#2-les-fichiers-dune-release)
+    * [GitHub mise à jour](Mettre-à-jour#3-github-mise-à-jour)
+    * [Passage entre les v2.x.x et la v3](Mettre-à-jour#le-passage-entre-les-v2xx-et-la-v3)
   * [[Anatomie Fichier de Sauvegarde]]
 * **Configurer le Réseau**
   * [[Connexion]]

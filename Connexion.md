@@ -242,7 +242,7 @@ rappelle le bandeau bleu en bas de l'onglet Connexion.
 * **Par le nom d'hôte (le plus simple)**
   * Sur **macOS, iOS et Linux** : `http://<nom-d-hote>.local`
   * Sur **Windows** : `http://<nom-d-hote>`, à condition d'avoir activé l'option **uPnP (SSDP)**
-    dans [Configurer le Système → Options](Configurer-le-Système#options). C'est aussi là que se
+    dans [[Options]]. C'est aussi là que se
     règle le nom d'hôte lui-même.
 * **Par l'adresse IP** — si le nom d'hôte ne répond pas tout de suite (le service mDNS met
   parfois une minute ou deux à se propager), ouvrez l'interface d'administration de votre box

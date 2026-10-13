@@ -1,6 +1,6 @@
 > [!NOTE]
 > Cette page documente le format binaire du fichier `.backup` produit par **Sauvegarder**
-> (voir [Sauvegarde et restauration](Configurer-le-Système#sauvegarde-et-restauration)) —
+> (voir [Sauvegarde et restauration](Firmware#sauvegarde-et-restauration)) —
 > reprise et mise à jour de la page
 > [Backup File Anatomy](https://github.com/rstrouse/ESPSomfy-RTS/wiki/Backup-File-Anatomy)
 > du projet d'origine (rstrouse). Elle s'adresse à qui veut inspecter, éditer à la main ou
@@ -299,7 +299,7 @@ version 21. Longueur totale : **77 octets**.
 Un seul enregistrement, de longueur **variable** (elle dépend de la longueur réelle des
 textes qu'il contient). Absent des fichiers antérieurs à la version 14. Les champs décrits
 ici sont présentés dans l'ordre où l'interface les affiche — voir
-[Options](Configurer-le-Système#options).
+[[Options]].
 
 | Nom | Type | Commentaire | Depuis la version |
 | --- | --- | --- | --- |

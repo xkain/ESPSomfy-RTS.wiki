@@ -326,7 +326,7 @@ seul. La méthode consiste maintenant à **ne faire varier qu'un seul paramètre
 > **Notez vos valeurs avant de commencer, et avancez un paramètre à la fois.** Fréquence de base,
 > largeur de bande, déviation : trois nombres sur un papier, et vous pourrez toujours revenir à
 > l'état qui fonctionnait pour six équipements sur huit. Une sauvegarde depuis
-> [Configurer le Système → Firmware](Configurer-le-Système#firmware) fait le même travail et
+> [[Firmware]] fait le même travail et
 > emporte toute la configuration.
 
 > [!NOTE]

@@ -17,13 +17,17 @@
 
 ### 💻 Configuration Interface
 * **[[Configurer le Système]]**
-  * [Options](Configurer-le-Système#options) | [Sécurité](Configurer-le-Système#sécurité) | [Firmware](Configurer-le-Système#firmware)
+  * [Options](Configurer-le-Système#options)
+  * [Sécurité](Configurer-le-Système#sécurité)
+  * [Firmware](Configurer-le-Système#firmware)
 * **Configurer le Réseau**
   * [[Connexion]]
-    * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-wifi) | [Ethernet](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-ethernet)
+    * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-wifi)
+    * [Ethernet](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-ethernet)
     * [Dépannage Wi-Fi](/xkain/ESPSomfy-RTS/wiki/Connexion#lappareil-ne-rejoint-pas-mon-wi-fi)
   * [DHCP / IP Statique](/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique)
-    * [Réservation DHCP](/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique#la-bonne-m%C3%A9thode--la-r%C3%A9servation-dhcp) | [IP statique](/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique#lip-statique-utilisateurs-avanc%C3%A9s)
+    * [Réservation DHCP](/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique#la-bonne-m%C3%A9thode--la-r%C3%A9servation-dhcp)
+    * [IP statique](/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique#lip-statique-utilisateurs-avanc%C3%A9s)
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[EQUIPEMENTS]]
@@ -36,22 +40,26 @@
   * [[TÉLÉCOMMANDE VIRTUELLE(Virtual Remote)]]
 * **Configurer la Radio**
   * [[Configurer la Radio]]
-    * [Assignation GPIO](Configurer-la-Radio#assignation-gpio) | [Accorder la radio](Configurer-la-Radio#accorder-la-radio)
+    * [Assignation GPIO](Configurer-la-Radio#assignation-gpio)
+    * [Accorder la radio](Configurer-la-Radio#accorder-la-radio)
     * [Exemple : 6 sur 8 répondent](Configurer-la-Radio#exemple--6-équipements-sur-8-répondent)
   * [[Journaux Radio]]
-    * [Identifier le protocole](Journaux-Radio#identifier-le-protocole-colonne-bits) | [Dépannage](Journaux-Radio#guide-de-dépannage)
+    * [Identifier le protocole](Journaux-Radio#identifier-le-protocole-colonne-bits)
+    * [Dépannage](Journaux-Radio#guide-de-dépannage)
   * [[Balayage de Fréquence]]
 
 ---
 
 ### Intégration
 * **[[Intégrations]]**
-  * [Options de connectivité](Intégrations#options-de-connectivité-disponibles) | [API REST](Intégrations#interface-rest-api)
+  * [Options de connectivité](Intégrations#options-de-connectivité-disponibles)
+  * [API REST](Intégrations#interface-rest-api)
 * **[[MQTT]]**
-  * [Sujets publiés](MQTT#sujets-publiés-published-topics) | [Sujets souscrits](MQTT#sujets-souscrits-subscribed-topics)
+  * [Sujets publiés](MQTT#sujets-publiés-published-topics)
+  * [Sujets souscrits](MQTT#sujets-souscrits-subscribed-topics)
   * [Auto-Découverte](MQTT#auto-découverte-mqtt-auto-discovery)
 * **[[Home Assistant]]**
-  * [Installation via HACS](Home-Assistant#installation-via-hacs) | [Intégration de rstrouse](Home-Assistant#compatibilité-avec-lintégration-de-rstrouse-espsomfy-rts-ha)
+  * [Installation via HACS](Home-Assistant#installation-via-hacs)
+  * [Intégration de rstrouse](Home-Assistant#compatibilité-avec-lintégration-de-rstrouse-espsomfy-rts-ha)
 
 ---
-

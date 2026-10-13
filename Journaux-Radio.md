@@ -30,9 +30,33 @@ télécommande d'origine génère une ligne.
 
 ## Les boutons
 
-* **`COPIER`** : copie l'intégralité du journal dans le presse-papiers. Indispensable pour
-  demander de l'aide sur le forum ou sur GitHub.
+* **`COPIER`** : copie l'intégralité du journal dans le presse-papiers.
 * **`EFFACER`** : vide la liste, pour repartir sur une session de test propre.
+
+## Demander de l'aide
+
+Le journal copié est **la pièce jointe la plus utile** que vous puissiez fournir : il contient
+l'adresse de vos télécommandes, le protocole, le RSSI et les horodatages. Commencez par
+`EFFACER`, reproduisez le problème, puis `COPIER` : vous obtenez une trace courte et lisible
+plutôt que des centaines de lignes.
+
+Trois endroits, selon ce que vous cherchez :
+
+| Votre situation | Où aller |
+| :--- | :--- |
+| **Une question, un réglage qui résiste, une installation à mettre au point** | Un sujet dédié à ESPSomfy-RTS est ouvert sur le [forum HACF](https://forum.hacf.fr/t/espsomfy-rts-pour-la-gestion-de-vos-volets-rts-nouvelle-version/77935). D'autres utilisateurs y ont peut-être déjà rencontré votre problème, et pourront vous répondre avant moi. |
+| **Un doute sur le fonctionnement attendu, une idée, une demande** | Les [Discussions GitHub](https://github.com/xkain/ESPSomfy-RTS/discussions) du dépôt. |
+| **Un défaut reproductible du firmware** | Une [issue GitHub](https://github.com/xkain/ESPSomfy-RTS/issues) : le comportement attendu, celui observé, et la version du firmware. |
+
+> [!TIP]
+> Dans le doute, le **forum** d'abord. Un problème de configuration y trouve généralement sa
+> réponse plus vite, et s'il s'avère que le firmware est en cause, l'issue sera ouverte ensuite
+> avec un diagnostic déjà dégrossi.
+
+> [!NOTE]
+> Pensez à joindre, en plus du journal : la **version du firmware** (visible dans
+> [Configurer le Système → Firmware](Configurer-le-Système#firmware)), votre **modèle de carte**,
+> et vos réglages radio — fréquence de base, largeur de bande, déviation.
 
 ---
 

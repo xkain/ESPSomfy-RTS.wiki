@@ -23,7 +23,8 @@ Les trois fenêtres se distinguent par les moitiés qu'elles écrivent.
 > [!TIP]
 > Dans la très grande majorité des cas, **GitHub mise à jour** est la bonne réponse : c'est la
 > seule qui garde les deux moitiés en phase. Les deux autres servent à rattraper une moitié
-> abîmée, ou à installer une version que vous avez construite vous-même.
+> abîmée, à installer une version que vous avez construite vous-même ou bien pour tester un fix
+d'un beug découvert par exemple.
 
 ## 2. Les fichiers d'une release
 
@@ -117,11 +118,6 @@ ensuite.
 * **Seules les cinq dernières *releases* sont consultées.** L'appareil n'en demande pas plus à
   GitHub : une version plus ancienne que ces cinq-là n'apparaîtra jamais, quelle que soit votre
   puce.
-
-> [!TIP]
-> C'est vérifiable à la main : ouvrez la *release* sur GitHub et cherchez le nom correspondant à
-> votre puce dans le tableau du §2. S'il n'y est pas, vous savez pourquoi la version n'apparaît
-> pas.
 
 ### Le passage entre les v2.x.x et la v3
 

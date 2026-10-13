@@ -7,19 +7,85 @@
 > scripter un fichier de sauvegarde — ce n'est pas un pré-requis pour sauvegarder et
 > restaurer au quotidien.
 
-## Un fichier d'exemple
-[ESPSomfyRTS-exemple-v25.txt](https://github.com/user-attachments/files/33394678/ESPSomfyRTS-exemple-v25.txt)
+## Versionnage
 
-*(déposer ici le fichier d'exemple)*
+Chaque fichier porte un numéro de version d'en-tête. Le firmware s'en sert pour continuer à
+relire correctement des sauvegardes plus anciennes à mesure que de nouveaux champs
+s'ajoutent — un champ apparu après coup est simplement absent d'un vieux fichier, et le
+lecteur lui laisse sa valeur par défaut plutôt que de décaler tout le reste. Chaque champ
+documenté plus bas porte la version d'en-tête à partir de laquelle il est présent.
+
+**Les versions v2.x.x actuelles écrivent la version d'en-tête 25.**
 
 > [!NOTE]
-> Toutes les valeurs de ce fichier sont **fictives** — adresses radio, codes tournants, réseau
-> et identifiant serveur ont été inventés pour l'exemple, un vrai fichier n'est jamais partagé
-> tel quel (ces informations permettent, entre autres, d'émettre des commandes radio à la
-> place de l'appareil d'origine). La structure, elle, est strictement conforme au format
-> version 25 décrit sur cette page : 3 pièces, 10 équipements tous **appairés**, 3 groupes
-> avec des équipements effectivement liés, 1 répéteur, puis les blocs réglages, réseau et
-> radio.
+> Ce format sert aussi, sous une forme réduite, au fichier interne `/shades.cfg` que
+> l'appareil tient en fonctionnement normal : il ne contient que les enregistrements
+> Pièce, Équipement, Groupe et Répéteurs, sans les blocs Réglages, Réseau et Radio, qui
+> n'existent que dans un `.backup` produit par **Sauvegarder**. C'est ce dernier, le plus
+> complet, qui est documenté ici.
+
+## Principe général
+
+Comme dans le format d'origine, le fichier est entièrement en texte lisible : un en-tête sur
+la première ligne, puis un enregistrement par ligne. Chaque donnée est séparée par une
+virgule, les nombres sont cadrés à droite et complétés d'espaces, le texte à largeur fixe est
+cadré à gauche et complété d'espaces, et le texte à longueur variable est entouré de
+guillemets (ce qui lui permet de contenir lui-même une virgule sans ambiguïté).
+
+> [!NOTE]
+> Toutes les valeurs du fichier ci-dessous sont **fictives** — adresses radio, codes tournants,
+> réseau et identifiant serveur ont été inventés pour l'exemple, un vrai fichier n'est jamais
+> partagé tel quel (ces informations permettent, entre autres, d'émettre des commandes radio à
+> la place de l'appareil d'origine). La structure, elle, est strictement conforme au format
+> version 25 décrit sur cette page.
+
+```
+ 25, 76,   29,  3,  276, 10,  200,  3,   77,  1,  102,  182,   78,A1B2C3   
+  1,Salon               ,  0
+  2,Cuisine             ,  1
+  3,Chambre             ,  2
+  1,true ,  4,    100101,Volet Chambre 1     ,  0,  0, 56,     17500,     17000,      7000,  100,         0,         0,         0,         0,         0,         0,         0,   42,  1,    -1.00000,    -1.00000,     0.00000,     0.00000,false,false,  3,  0,  0,  0,  0,  0,  3
+  2,true ,  4,    100102,Volet Chambre 2     ,  0,  0, 56,     17000,     16400,      7000,  100,         0,         0,         0,         0,         0,         0,         0,   18,  1,    -1.00000,    -1.00000,    45.00000,     0.00000,false,false,  3,  1,  0,  0,  0,  0,  3
+  3,true ,  4,    100103,Volet Atelier       ,  0,  0, 56,     17000,     16500,      7000,  100,         0,         0,         0,         0,         0,         0,         0,    7,  0,    -1.00000,    -1.00000,     0.00000,     0.00000,false,false,  0,  2,  0,  0,  0,  0,  0
+  4,true ,  4,    100104,Volet Salon         ,  0,  0, 56,     30000,     26300,      7000,  100,         0,         0,         0,         0,         0,         0,         0,  247, 20,    -1.00000,    -1.00000,     0.00000,     0.00000,false,false,  2,  3,  0,  0,  0,  0,  1
+  5,true ,  1,    100105,Store Vénitien     ,  2,  0, 56,     10000,     10000,      7000,  100,         0,         0,         0,         0,         0,         0,         0,   20,131,    71.00000,     0.00000,    71.00000,    31.00000,false,false,  0,  4,  0,  0,  0,  0,  1
+  6,true , 13,    100106,Portail             ,  0,  0, 80,     10000,     10000,      7000,  100,         0,         0,         0,         0,         0,         0,         0,   22,  0,    -1.00000,    -1.00000,     0.00000,     0.00000,false,true ,  0,  5,  0,  0,  0,  0,  0
+  7,true ,  4,    100107,Volet Salon Droit   ,  0,  0, 56,     10000,     10000,      7000,  100,         0,         0,         0,         0,         0,         0,         0,   14,128,    26.00000,    -1.00000,    26.00000,     0.00000,false,false,  0,  6,  0,  0,  0,  0,  1
+  8,true ,  4,    100108,Volet Cuisine Droit ,  0,  0, 56,     10000,     10000,      7000,  100,         0,         0,         0,         0,         0,         0,         0,   11,128,    -1.00000,    -1.00000,     0.00000,     0.00000,false,false,  0,  7,  0,  0,  0,  0,  2
+  9,true ,  4,    100109,Volet Cuisine Gauche,  0,  0, 56,     10000,     10000,      7000,  100,         0,         0,         0,         0,         0,         0,         0,   16,128,    -1.00000,    -1.00000,    19.00000,     0.00000,false,false,  0,  8,  0,  0,  0,  0,  2
+ 10,true ,  9,    100110,Lampe Terrasse      ,  0,  8, 56,     10000,     10000,      7000,  100,         0,         0,         0,         0,         0,         0,         0,    0,  8,    -1.00000,    -1.00000,     0.00000,     0.00000,false,false,  0,  9, 32, 33,  0,  1,  1
+  1,  0,    200101,Rez-de-chaussée    ,  0, 56,  4,  7,  8,  9,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  2,  0,false,  0,    0
+  2,  0,    200102,Chambres            ,  0, 56,  1,  2,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  1,  1,false,  3,    0
+  3,  0,    200103,Ouvertures          ,  0, 56,  6, 10,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  3,  2,false,  0,    0
+    100199,         0,         0,         0,         0,         0,         0
+"v2.6.0","ESPSomfyRTS-Demo","pool.ntp.org","CET-1CEST-2,M3.5.0/02:00:00,M10.5.0/03:00:00","#1a5fb4",true ,true ,  1
+  1,true ,"192.168.1.50","192.168.1.1","255.255.255.0","192.168.1.1","0.0.0.0","mqtt://","192.168.1.10", 1883,true ,"espsomfy-a1b2c3","homeassistant",  0,  0,  0,   0,  -1,  23,  18
+true ,  0, 56,  1, 18,  5, 23, 19, 21, 22,   433.420,    99.97,    47.60,  10
+```
+
+Ce fichier contient 3 pièces, 10 équipements tous **appairés**, 3 groupes avec des équipements
+effectivement liés et 1 enregistrement de répéteurs (7 adresses), suivis des blocs réglages
+(102 octets), réseau (182 octets) et radio (78 octets). C'est la première ligne, l'en-tête, qui
+annonce tout cela — chaque enregistrement est détaillé dans la suite de la page.
+
+> [!IMPORTANT]
+> **Le padding n'est pas un détail cosmétique : c'est ce qui garde le fichier aligné.** Un
+> champ texte à largeur fixe (un nom d'équipement, par exemple) est systématiquement complété
+> jusqu'à exactement sa largeur déclarée moins un caractère, puis suivi du séparateur. Un seul
+> champ mal aligné décale tous les suivants : l'enregistrement ne se termine plus à la longueur
+> annoncée, le fichier est rejeté en bloc et le [moniteur série](Journaux-du-port-serie)
+> affiche `Shade record length is … and should be …`.
+>
+> Attention en particulier aux accents : le remplissage compte des **octets**, pas des
+> caractères. Un nom contenant un `é` tiendra donc une colonne de moins à l'écran que les
+> autres — c'est normal, et c'est voulu.
+
+À la lecture d'un fichier de restauration, le firmware vérifie que l'en-tête est cohérent
+(version ≥ 1, taille d'enregistrement Équipement et Groupe plausibles) puis, pour chaque
+enregistrement Pièce, Équipement et Groupe, que la fin de ligne tombe **exactement** à la
+longueur annoncée dans l'en-tête. Si ce n'est pas le cas, la restauration est refusée. Les
+trois blocs de fin — Réglages, Réseau, Radio — ne sont pas contrôlés de cette façon : le
+lecteur s'y recale sur le caractère de fin de ligne s'il n'est pas tombé juste.
 
 Quelques pointeurs pour s'y retrouver dedans — chacun des champs cités est décrit, section
 par section, dans la suite de la page :
@@ -47,60 +113,6 @@ par section, dans la suite de la page :
 * La longueur de l'enregistrement Réglages annoncée dans l'en-tête est `102`, alors que la
   ligne en fait **116** : c'est l'écart de 14 octets détaillé dans
   [l'enregistrement Réglages](#enregistrement-réglages).
-
-## Versionnage
-
-Chaque fichier porte un numéro de version d'en-tête. Le firmware s'en sert pour continuer à
-relire correctement des sauvegardes plus anciennes à mesure que de nouveaux champs
-s'ajoutent — un champ apparu après coup est simplement absent d'un vieux fichier, et le
-lecteur lui laisse sa valeur par défaut plutôt que de décaler tout le reste. Chaque champ
-documenté plus bas porte la version d'en-tête à partir de laquelle il est présent.
-
-**Les versions v2.x.x actuelles écrivent la version d'en-tête 25.**
-
-> [!NOTE]
-> Ce format sert aussi, sous une forme réduite, au fichier interne `/shades.cfg` que
-> l'appareil tient en fonctionnement normal : il ne contient que les enregistrements
-> Pièce, Équipement, Groupe et Répéteurs, sans les blocs Réglages, Réseau et Radio, qui
-> n'existent que dans un `.backup` produit par **Sauvegarder**. C'est ce dernier, le plus
-> complet, qui est documenté ici.
-
-## Principe général
-
-Comme dans le format d'origine, le fichier est entièrement en texte lisible : un en-tête sur
-la première ligne, puis un enregistrement par ligne. Chaque donnée est séparée par une
-virgule, les nombres sont cadrés à droite et complétés d'espaces, le texte à largeur fixe est
-cadré à gauche et complété d'espaces, et le texte à longueur variable est entouré de
-guillemets (ce qui lui permet de contenir lui-même une virgule sans ambiguïté).
-
-> [!IMPORTANT]
-> **Le padding n'est pas un détail cosmétique : c'est ce qui garde le fichier aligné.** Un
-> champ texte à largeur fixe (un nom d'équipement, par exemple) est systématiquement complété
-> jusqu'à exactement sa largeur déclarée moins un caractère, puis suivi du séparateur. Un seul
-> champ mal aligné décale tous les suivants : l'enregistrement ne se termine plus à la longueur
-> annoncée, le fichier est rejeté en bloc et le [moniteur série](Journaux-du-port-serie)
-> affiche `Shade record length is … and should be …`.
->
-> Attention en particulier aux accents : le remplissage compte des **octets**, pas des
-> caractères. Un nom contenant un `é` tiendra donc une colonne de moins à l'écran que les
-> autres — c'est normal, et c'est voulu.
-
-À la lecture d'un fichier de restauration, le firmware vérifie que l'en-tête est cohérent
-(version ≥ 1, taille d'enregistrement Équipement et Groupe plausibles) puis, pour chaque
-enregistrement Pièce, Équipement et Groupe, que la fin de ligne tombe **exactement** à la
-longueur annoncée dans l'en-tête. Si ce n'est pas le cas, la restauration est refusée. Les
-trois blocs de fin — Réglages, Réseau, Radio — ne sont pas contrôlés de cette façon : le
-lecteur s'y recale sur le caractère de fin de ligne s'il n'est pas tombé juste.
-
-### Exemple (en-tête)
-
-```
- 25, 76,   29,  3,  276, 10,  200,  3,   77,  1,  102,  182,   78,A1B2C3   
-```
-
-Cet en-tête décrit un fichier avec 3 pièces, 10 équipements, 3 groupes et 1 enregistrement de
-répéteurs (7 adresses), suivi des blocs réglages (102 octets)/réseau (182 octets)/radio
-(78 octets) — voir le détail de chaque champ ci-dessous.
 
 ## Enregistrement d'en-tête
 
@@ -375,10 +387,3 @@ version 14. Longueur totale : **78 octets**.
 > fait l'objet d'un nouveau numéro de version, le lecteur le détecte autrement : un
 > enregistrement Radio de moins de 78 octets est un fichier d'avant, et le préréglage y est
 > alors considéré comme 0 (auto-détection).
-
-> [!IMPORTANT]
-> **La déviation de fréquence ne joue aucun rôle en réception.** Elle est bien enregistrée
-> ici, et l'interface permet de la régler, mais la modulation RTS est de l'OOK, pas du FSK :
-> une télécommande est entendue ou non selon l'écart entre sa fréquence et la fréquence de
-> base, comparé à la moitié de la largeur de bande. La déviation n'entre pas dans ce
-> calcul — voir [Accorder la radio](Configurer-la-Radio#accorder-la-radio).

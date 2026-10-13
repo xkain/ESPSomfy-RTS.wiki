@@ -34,8 +34,13 @@
   * [[GROUPES (Groups)]] 
   * [[RÉPÉTEUR (Repeaters)]]
   * [[TÉLÉCOMMANDE VIRTUELLE(Virtual Remote)]]
-* **[[Configurer la Radio]]**
-  * [Radio](Configurer-la-Radio#radio) | [Logs](Configurer-la-Radio#journaux-logs)
+* **Configurer la Radio**
+  * [[Configurer la Radio]]
+    * [Assignation GPIO](Configurer-la-Radio#assignation-gpio) | [Accorder la radio](Configurer-la-Radio#accorder-la-radio)
+    * [Exemple : 6 sur 8 répondent](Configurer-la-Radio#exemple--6-équipements-sur-8-répondent)
+  * [[Journaux Radio]]
+    * [Identifier le protocole](Journaux-Radio#identifier-le-protocole-colonne-bits) | [Dépannage](Journaux-Radio#guide-de-dépannage)
+  * [[Balayage de Fréquence]]
 
 ---
 

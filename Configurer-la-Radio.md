@@ -1,246 +1,364 @@
-# Radio 
+Le module **CC1101** est l'émetteur-récepteur 433 MHz qui parle à vos équipements Somfy. Cette
+page couvre le sous-onglet **Radio**, où l'on déclare le câblage puis où l'on accorde la radio.
 
-Le module CC1101 est un émetteur-récepteur polyvalent. Cette section vous permet de l'aligner parfaitement avec vos moteurs Somfy RTS.
+| Page | À quoi elle sert |
+|---|---|
+| **Radio** *(cette page)* | Activer la radio, déclarer les broches, accorder la fréquence. |
+| **[Journaux Radio](Journaux-Radio)** | Voir en direct les trames reçues : le tableau de bord du diagnostic. |
+| **[Balayage de Fréquence](Balayage-de-Fréquence)** | Mesurer la fréquence réelle d'une télécommande. Outil lancé depuis cette page. |
 
 <p align="center">
   <img alt="Configuration Radio" src="https://github.com/user-attachments/assets/edcaadef-c328-4997-96a6-1ec81938a141" width="800" />
 </p>
 
 > [!TIP]
-> **Utilisateurs du boîtier :**  Si vous avez acheté un boîtier ESPSomfy-RTS prêt à l'emploi, la configuration est simplifiée au maximum. 
-La radio est déjà activée et le profil GPIO est pré-configuré :
- * Boitier Wi-Fi : `ESP32-D1 mini`. 
- * Boitier Ethernet & Wi-Fi : `WT32-ETH01`. 
-> **Votre seule étape consiste à ajuster le `protocole`, `bit` et la fréquence si nécessaire.**
+> **Utilisateurs du boîtier :** si vous avez acheté l'un de mes boîtiers ESPSomfy-RTS prêt à l'emploi, la
+> configuration est simplifiée au maximum. La radio est déjà activée et le profil GPIO est
+> pré-configuré :
+> * Boîtier Wi-Fi : `ESP32-D1 mini`
+> * Boîtier Ethernet & Wi-Fi : `WT32-ETH01`
+>
+> **Votre seule étape consiste à ajuster le `protocole`, le `bit` et la fréquence si nécessaire.**
 
-### Protocoles et Valeurs par Défaut
-Ces réglages définissent les paramètres appliqués **par défaut** lors de l'ajout de tout nouveau moteur (sans affecter les moteurs déjà enregistrés).
+---
 
-* **Radio** : Désactivée par défaut pour vous permettre de valider vos broches GPIO avant la mise en service.
-* **Protocole** : Choisissez entre **RTS** (standard), **RTW** ou **RTV**.
-* **Bit** : Standardisé à **56-BIT** pour le RTS, option **80-BIT** disponible selon vos équipements.
+# Protocoles et valeurs par défaut
+
+Ces réglages définissent les paramètres appliqués **par défaut** lors de l'ajout de tout nouvel
+équipement, sans affecter ceux déjà enregistrés.
+
+* **Radio** : désactivée par défaut, pour vous laisser valider vos broches GPIO avant la mise en
+  service. L'état affiché sous l'interrupteur vous dit où vous en êtes : *La radio est activée*,
+  *La radio est désactivée*, ou *Sauvegardez pour appliquer le changement* si vous venez de
+  basculer l'interrupteur sans enregistrer.
+* **Protocole** : **RTS** (standard), **RTW** ou **RTV**.
+* **Bit** : **56-BIT** pour le RTS, **80-BIT** disponible selon vos équipements.
+
+> [!TIP]
+> Vous ne savez pas quel protocole choisir ? Ne devinez pas : manipulez votre télécommande
+> d'origine et lisez la colonne **Bits** dans les
+> [Journaux Radio](Journaux-Radio#identifier-le-protocole-colonne-bits). Le suffixe affiché
+> (`-S`, `-W`, `-V`) vous donne la réponse exacte.
 
 > [!CAUTION]
-> **Utilisateurs Ethernet :** Assurez-vous qu'aucune broche radio n'est partagée avec votre module Ethernet (PHY), car cela pourrait endommager physiquement les composants.
+> **Utilisateurs Ethernet :** assurez-vous qu'aucune broche radio n'est partagée avec votre
+> module Ethernet (PHY). Rien dans l'interface ne vous avertira d'un tel conflit, et le résultat
+> peut aller de l'Ethernet qui ne monte pas à la "destruction" des composants.
 
 ---
 
-### **Assignation des GPIO**
+# Assignation GPIO
 
-> Depuis la version `v2.5.0`, un sélecteur de profil vous permet de choisir rapidement votre configuration de broches (pinout) vous permettant aisi de ne plus vous poser de question sur le  ". Trois options sont disponibles :
-1. **Par défaut** : (Auto-détection)
-    <details>
-    <summary>👉 Cliquez pour voir le détail selon votre puce (S2, S3, C3, Standard)</summary>
+La liste déroulante **Assignation GPIO** déclare comment votre CC1101 est câblé à l'ESP32. Deux
+cas : un **profil** prêt à l'emploi, ou la **configuration manuelle**.
 
-    * **ESP32 Standard** (WROOM, WROVER, Devkit C/V1)
-        | **CC1101** | **ESP32** |
-        | :--- | :--- |
-        | SCLK | GPIO18 |
-        | CSN | GPIO05 |
-        | MOSI | GPIO23 |
-        | MISO | GPIO19 |
-        | GDO0 (TX) | GPIO13 |
-        | GDO2 (RX) | GPIO12 |
+## Les profils prêts à l'emploi
 
- 
-    * **ESP32-S2** (Mini, Devkit)
-        | **CC1101** | **ESP32** |
-        | :--- | :--- |
-        | SCLK | GPIO36 |
-        | CSN | GPIO34 |
-        | MOSI | GPIO35 |
-        | MISO | GPIO37 |
-        | GDO0 (TX) | GPIO15 |
-        | GDO2 (RX) | GPIO14 |
+Choisir un profil remplit les six broches et **masque les champs détaillés** : il n'y a rien
+d'autre à faire. La liste ne propose que les profils compatibles avec la puce détectée.
 
-    * **ESP32-S3** (4 ou 8 Mo Flash)
-        | **CC1101** | **ESP32** |
-        | :--- | :--- |
-        | SCLK | GPIO12 |
-        | CSN | GPIO10 |
-        | MOSI | GPIO11 |
-        | MISO | GPIO13 |
-        | GDO0 (TX) | GPIO15 |
-        | GDO2 (RX) | GPIO14 |
+### Par défaut (auto-détection)
 
+**C'est l'option recommandée**, et celle qui est active au départ. L'appareil identifie votre
+chipset et applique les broches standards correspondantes — vous n'avez aucun numéro à saisir.
 
+<details>
+<summary>👉 Les broches retenues selon votre puce (Standard, S2, S3, C3)</summary>
 
+| CC1101 | ESP32 Standard | ESP32-S2 | ESP32-S3 | ESP32-C3 |
+|---|---|---|---|---|
+| SCLK | GPIO18 | GPIO36 | GPIO12 | GPIO15 |
+| CSN | GPIO05 | GPIO34 | GPIO10 | GPIO14 |
+| MOSI | GPIO23 | GPIO35 | GPIO11 | GPIO16 |
+| MISO | GPIO19 | GPIO37 | GPIO13 | GPIO17 |
+| GDO0 (TX) | GPIO13 | GPIO15 | GPIO15 | GPIO13 |
+| GDO2 (RX) | GPIO12 | GPIO14 | GPIO14 | GPIO12 |
 
-    * **ESP32-C3** (Toutes versions)
-        | **CC1101** | **ESP32** |
-        | :--- | :--- |
-        | SCLK | GPIO15 |
-        | CSN | GPIO14 |
-        | MOSI | GPIO16 |
-        | MISO | GPIO17 |
-        | GDO0 (TX) | GPIO13 |
-        | GDO2 (RX) | GPIO12 |
-    </details>
+*ESP32 Standard = WROOM, WROVER, Devkit C/V1.*
 
-    > C'est l'option recommandée. L'application détecte votre chipset et applique automatiquement les broches standards.
-    > Vérifiez que votre modèle d'ESP32 correspond bien aux GPIO assignés avant de câbler.
+</details>
 
-2. **ESP32-D1 mini** :
-   _Profil spécifique pour les cartes de type D1 Mini ESP32._
+> Vérifiez malgré tout que votre modèle correspond bien à ces GPIO avant de câbler.
 
-   | CC1101 | esp32 |
-   | :---: | :--- | 
-   | SCLK | GPIO18 |
-   | CSN | GPIO05 |
-   | MOSI | GPIO23 |
-   | MISO | GPIO19 |
-   | TX | GPIO21 |
-   | RX | GPIO22 | 
+### Les profils de carte
 
+Si votre carte figure dans cette liste, la choisir vous évite toute saisie.
 
-3. **Définir manuellement** :
-   Choisissez cette option pour personnaliser intégralement le brochage selon vos besoins spécifiques ou si vous utilisez des broches non standards. 
+| Profil | SCLK | CSN | MOSI | MISO | TX (GDO0) | RX (GDO2) |
+|---|---|---|---|---|---|---|
+| ESP32-D1 mini | 18 | 5 | 23 | 19 | 21 | 22 |
+| WT32-ETH01 | 14 | 12 | 15 | 4 | 2 | 35 |
+| Olimex ESP32-PoE/EVB | 14 | 13 | 15 | 16 | 4 | 36 |
+| LilyGO T-Internet POE | 14 | 12 | 15 | 16 | 4 | 35 |
+| wESP POE | 18 | 5 | 13 | 32 | 4 | 39 |
+| ESP-PoE-32 | 14 | 5 | 13 | 32 | 4 | 35 |
+| ESP32s3 Mini | 7 | 6 | 9 | 8 | 3 | 4 |
+| XIAO-ESP32-C3 | 8 | 6 | 10 | 9 | 3 | 4 |
+| ESP32c3 SuperMini | 4 | 7 | 6 | 5 | 21 | 20 |
 
-   <img width="800" alt="Sélecteur GPIO" src="https://github.com/user-attachments/assets/0fe42fdd-2a9b-497e-abc0-c8e4b866afd0" />
-Vous devez cliquer sur le switch signifiant que vous comprenez les risque qu'asigner de mauvais GPIO peut endommager votre ESP32 
+## Définir manuellement (utilisateur avancé)
+
+Cette option sert si votre carte n'est pas dans la liste, ou si vous avez câblé sur des broches
+non standards. Elle remplace les listes déroulantes par des **champs libres** : vous pouvez y
+saisir n'importe quel numéro de broche, y compris une broche qui n'existe pas ou qui est déjà
+occupée. C'est précisément ce qui la rend risquée, et pourquoi l'interface pose **deux garde-fous
+successifs**.
+
+<img width="800" alt="Sélecteur GPIO" src="https://github.com/user-attachments/assets/0fe42fdd-2a9b-497e-abc0-c8e4b866afd0" />
+
+### 1. L'interrupteur de sécurité
+
+En passant en mode manuel, un interrupteur apparaît sous les six champs :
+
+> **« Je comprends les risques d'une mauvaise configuration des GPIO. »**
+
+Il n'applique aucun réglage : il **débloque simplement l'enregistrement**. Tant qu'il est sur
+Arrêt, le bouton `ENREGISTRER` refuse d'écrire et affiche *« L'activation du switch de sécurité
+est requise pour enregistrer la configuration manuelle des GPIO. »* Son seul rôle est de garantir
+que personne ne saisit des broches au hasard sans avoir lu l'avertissement.
+
+Cet interrupteur ne concerne **que** le mode manuel : avec un profil, il n'apparaît pas et
+l'enregistrement se fait directement.
+
+### 2. La demande de confirmation
+
+Une fois l'interrupteur activé, `ENREGISTRER` ouvre une dernière question :
+
+> **Êtes-vous sûr de vos réglages manuels ?**
+> *Des broches GPIO incorrectes peuvent provoquer le plantage ou le redémarrage en boucle de
+> votre ESP32.*
+
+Répondre **Non** annule sans rien écrire. Répondre **Oui** enregistre et applique la
+configuration.
+
+> [!CAUTION]
+> Le redémarrage en boucle n'est pas une formule de style : une broche réservée au démarrage de
+> l'ESP32 ou partagée avec la puce Ethernet peut rendre l'appareil inaccessible, et la seule
+> issue est alors un reflashage par USB. Relisez les six numéros avant de confirmer.
 
 > [!NOTE]
->* **Interface SPI :** Les broches **SCLK, CSN, MOSI et MISO** doivent correspondre exactement au câblage physique. Si le message *"Radio not Initialized"* persiste, vérifiez ces paramètres en priorité.
->* **GDO0 / GDO2** : La transmission (TX) se fait obligatoirement via **GDO0**. La réception (RX) peut se faire sur GDO0 ou GDO2.
->* **Mode Multiplexé (Conseillé)** : Économisez une broche en reliant uniquement **GDO0** et en configurant RX et TX sur le même numéro de GPIO. L'appareil commutera automatiquement la fonction.
->* **Astuce diagnostic** : Si le RSSI s'agite mais qu'aucune commande n'est détectée, vos broches RX et TX sont probablement inversées.
+> * **Interface SPI :** **SCLK, CSN, MOSI et MISO** doivent correspondre exactement au câblage
+>   physique. Si le message *« La radio est désactivée »* ou l'icône radio barrée de rouge
+>   persiste, vérifiez ces quatre broches en priorité.
+> * **GDO0 / GDO2 :** l'émission (TX) passe **obligatoirement** par GDO0. La réception (RX) peut
+>   se faire sur GDO0 ou GDO2.
+> * **Mode multiplexé :** économisez une broche en reliant uniquement GDO0 et en
+>   mettant le même numéro de GPIO en RX et en TX. L'appareil commute la fonction tout seul.
+>   Particulièrement utile sur les cartes Ethernet, où les broches libres sont rares — voir
+>   [Composants → Configuration des Broches](Composants#configuration-des-broches-pins).
+> * **Diagnostic express :** si le RSSI s'agite mais qu'aucune trame n'apparaît dans les
+>   journaux, vos broches RX et TX sont probablement inversées.
 
 ---
 
-### Diagnostic RSSI
-Le **RSSI** est votre indicateur de force du signal :
-* **Le Score** : Plus il est proche de 0, plus le signal est pur (ex: **-20dBm** = excellent, **-90dBm** = limite de rupture).
-* **Le Compteur** : Le petit nombre à côté indique le nombre de trames reçues, idéal pour tester la réactivité de vos télécommandes.
+# Accorder la radio
 
----
-
-### Réglages Fins et Calibration
-Utilisez les **sliders** pour les ajustements globaux, ou les boutons **<** **>** pour une précision maximale. Les sélecteurs `1` `10` `100` permettent de définir le pas d'incrémentation.
+C'est l'étape qui décide si vos télécommandes sont entendues et si vos moteurs obéissent. Elle
+mérite d'être comprise avant d'être tentée au hasard.
 
 <p align="center">
   <img alt="Interface Radio Complète" src="https://github.com/user-attachments/assets/5c6a5a81-04b0-4d18-9f03-c9eb4a826b26" width="800" />
 </p>
 
-#### 🛠️ Comment bien accorder votre module ?
-Les paramètres par défaut ne sont pas toujours optimaux pour votre environnement. Voici la procédure recommandée pour un réglage parfait :
+Les curseurs servent aux ajustements globaux, les boutons **<** **>** à la précision fine, et les
+sélecteurs `1` `10` `100` définissent le pas d'incrémentation.
 
-1. **Valeurs de départ** : Réglez la **Largeur de bande RX** sur `96.96 kHz` et la **Déviation** sur `11.43 kHz`. Cliquez sur **SAUVEGARDER**.
-2. **Test de distance** : Placez-vous avec une télécommande à environ **1 mètre** du boîtier et appuyez sur un bouton.
-3. **Observez le RSSI** : Le but est d'obtenir la valeur la plus proche de 0 (voir [Interpréter le RSSI](#interpréter-la-qualité-du-signal-rssi)). 
-    * *Un bon module (type E07-M1101D) peut descendre à -32dBm, alors qu'un module standard tournera autour de -60dBm à cette distance.*
+## Qui fait quoi
 
-#### 📋 Détails des paramètres
-* **Fréquence de Base** : Standard RTS à **433.420 MHz**. Si vous modifiez cette valeur, faites-le par très petits incréments. Si vous êtes perdu, revenez à `433.420 MHz` et recommencez.
-* **Largeur de bande RX** : Contrôle la quantité de fréquences écoutées. 
-    * *Plus c'est étroit (gauche)* : Filtre le bruit, mais demande une fréquence ultra-précise. 
-    * *Plus c'est large (droite)* : Capte mieux les signaux qui dérivent, mais subit plus d'interférences.
-* **Déviation de Fréquence** : Détermine l'écart nécessaire pour valider un bit de donnée. Une valeur de `11.92 kHz` est souvent le meilleur compromis entre portée et réduction du bruit.
-* **TX Puissance** : Puissance à laquelle le boîtier "crie" vers vos volets. À **10dBm**, la portée est déjà bien supérieure à une télécommande Somfy classique.
-
-> [!TIP]
-> **Emplacement :** Ne placez jamais votre boîtier sur un micro-ondes ou à proximité immédiate d'appareils générant de fortes interférences, cela réduirait drastiquement la sensibilité de réception.
-
----
-
-### 🔍 Balayage des Fréquences (Scan)
-Si vos volets ne répondent pas ou si vous ne connaissez pas la fréquence exacte de vos télécommandes d'origine, cet outil permet de calibrer automatiquement votre module CC1101.
-
-#### Procédure de détection
-1. Cliquez sur le bouton **BALAYER LES FRÉQUENCES**. Un popup interactif s'ouvre.
-2. **Action** : Maintenez enfoncé n'importe quel bouton de votre télécommande Somfy à environ 1 mètre du boîtier.
-3. **Analyse** : L'ESPSomfy-RTS scanne les fréquences. Lorsqu'un pic de signal est détecté, la fréquence s'affiche (ex: `433.19 MHz`) et le graphique affiche un "pic" représentant l'intensité du signal.
-4. **RSSI** : Observez la force du signal pour confirmer la qualité (voir [Interpréter le RSSI](#interpréter-la-qualité-du-signal-rssi)).
-
----
-
-#### Validation du réglage
-Une fois que vous avez identifié la fréquence où le signal est le plus stable :
-1. Cliquez sur **ARRÊTER LE BALAYAGE**.
-2. La valeur détectée sera automatiquement injectée dans le champ **Fréquence de Base** de l'onglet Radio si vous cliquez sur le bouton **DÉFINIR LA FRÉQUENCE**
-3. **Important** : Cliquez sur le bouton **SAUVEGARDER** en bas de la page principale pour mémoriser définitivement vos réglages de fréquences.
-
-<p align="center">
-<img width="500"  alt="Interface du Scanner Radio" src="https://github.com/user-attachments/assets/e03c593b-bb81-438b-bfe9-947c40b8a65d" />
-</p>
-
-
-> [!TIP]
-> **Conseil de précision :** Pour un résultat optimal, ne collez pas la télécommande contre l'antenne (cela peut saturer le récepteur). Gardez une distance d'environ 1 à 2 mètres lors du balayage.
-
-# Journaux (Logs)
-
-L'onglet **Journaux** est votre outil de diagnostic en temps réel. Il permet de visualiser les trames radio reçues et de vérifier la configuration de vos télécommandes.
-
-<img alt="Copie d&#39;écran_20260301_131957" src="https://github.com/user-attachments/assets/eca7dca1-e49f-498b-947e-ea53e9f91dec" />
-
-Description des colonnes:
-
-* **Clé** : La clé d'obfuscation utilisée pour la frame. Selon le protocole, cette clé peut également contenir la valeur de commande brute. ESPSomfy RTS extrairea les données de cette clé pour les protocoles RTW et RTV afin de déterminer l'octet de commande approprié.
-* **Adresse**: L'adresse 24 bits de la télécommande qui a envoyé la frame.
-* **Commandes**: Le bouton qui a été enfoncé sur la télécommande. Ce sera l'une des valeurs suivantes
-  * Up
-  * Down
-  * My
-  * My+Up
-  * My+Down
-  * My+Up+Down
-  * Up+Down
-  * Prog
-  * SunFlag
-  * Sensor
-  * Step Up
-  * Step Down
-* **Code** : Le code de roulement utilisé dans le cadre depuis la télécommande.
-* **RSSI** : La valeur de l'indicateur de force du signal de réception (RSSI) pour la trame.
-* **Bits** : Le nombre de bits qui ont été utilisés pour refléter la trame. Il s'agit le plus souvent de 56 ou 80 bits.
-* **Temps** : Heure locale pour le fuseau horaire défini dans la section générale de la configuration.
-
-### Boutons
-* **COPIER** : Copie l'intégralité du journal dans votre presse-papiers. Indispensable pour obtenir de l'aide sur le forum ou GitHub.
-* **EFFACER** : Réinitialise la liste pour faciliter une nouvelle session de test.
-
-
-
-
-### Analyser les signaux entrants
-Chaque pression sur une télécommande d'origine génère une ligne dans le journal. Les trames les plus récentes s'affichent toujours en haut de la liste.
-
-#### Identifier le protocole (Colonne Bits)
-Utilisez cette colonne pour savoir quel protocole choisir lors de l'ajout d'un nouveau moteur :
-* **56-S** : Protocole **RTS** standard (56 bits).
-* **80-S** : Protocole **RTS** étendu (80 bits).
-* **56-W** : Protocole **RTW** (souvent pour les moteurs de marque ASA).
-* **56-V** : Protocole **RTV**.
-
-> [!TIP]
-> Si vous hésitez sur le type de moteur que vous possédez, observez le journal en manipulant votre télécommande d'origine : le suffixe (`-S`, `-W`, `-V`) vous donnera la configuration exacte à appliquer.
-
----
-
-### Interpréter la qualité du signal (RSSI)
-Le RSSI indique la force du signal. Plus la valeur est proche de **0**, meilleure est la réception.
-* **🟢 -30 à -60 dBm (Excellent)** : Signal très fort. Communication parfaite.
-* **🟡 -70 à -85 dBm (Faible)** : Signal limite. Risques de pertes de commandes.
-* **🔴 > -90 dBm (Instable)** : Signal trop faible ou trop de bruit parasite.
-
-
-### Guide de Dépannage (FAQ)
-#### Le message "désactivé" ou l'icon radio est toujours barré par un trait rouge persiste
-L'ESP32 ne parvient pas à établir la communication avec le module CC1101.
-* **Câblage** : Vérifiez vos soudures et l'ordre des broches. Attention, les broches sont inversées (droite/gauche) lorsque vous retournez le module CC1101 pour le brancher.
-* **Conflit GPIO** : Si vous utilisez une carte Ethernet, assurez-vous qu'aucune broche SPI n'est partagée avec le contrôleur réseau.
-* **Configuration** : Vérifiez que les numéros de GPIO saisis dans l'onglet **Radio** correspondent à votre câblage physique.
-
-#### Réception OK mais Émission impossible
-Si les logs défilent quand vous utilisez votre télécommande, mais que l'interface ne fait pas bouger les volets :
-* **Inversion RX/TX** : Le CC1101 ne peut transmettre (TX) que via la broche **GDO0**. Si vous avez inversé GDO0 et GDO2 dans vos réglages, la réception fonctionnera mais l'émission échouera.
-* **Mémoire moteur** : Les moteurs Somfy ont un nombre limité d'emplacements mémoire. S'il est plein, le moteur ignorera les nouvelles tentatives d'appairage.
-
-#### Le RSSI varie mais rien n'apparaît dans les journaux
-* **Fréquence** : Votre fréquence de base est probablement décalée. Utilisez le **Balayage des fréquences** pour trouver le point central.
-* **Bande passante** : Votre "fenêtre d'écoute" est peut-être trop étroite. Essayez les valeurs de base : **Bande passante RX** à `96.96 kHz` et **Déviation** à `11.43 kHz`.
-
----
+| Réglage | Plage | Défaut | Ce qu'il gouverne réellement |
+| :--- | :--- | :--- | :--- |
+| **Fréquence de base** | 433,000 → 434,399 MHz | **433,420 MHz** | La fréquence centrale, utilisée **à la fois en réception et en émission**. Le seul réglage qui agisse sur l'émission. |
+| **Largeur de bande RX** | 58,03 → 812,50 kHz | **99,97 kHz** | La largeur de la fenêtre d'écoute, **en réception uniquement**. |
+| **Déviation de fréquence** | 1,58 → 380,85 kHz | **47,60 kHz** | **Aucun effet sur la réception** — voir l'encadré ci-dessous. |
+| **TX Puissance** | −30 → 12 dBm | **10 dBm** | La puissance d'émission. À 10 dBm la portée dépasse déjà largement celle d'une télécommande Somfy. |
 
 > [!IMPORTANT]
-> **Interférences :** Évitez de placer le boîtier près d'un micro-ondes ou d'un routeur Wi-Fi, car ils génèrent du bruit qui masque le signal de vos volets.
+> **La déviation ne joue aucun rôle en réception.** C'est contre-intuitif, et l'infobulle de
+> l'interface laisse encore croire le contraire, mais c'est mesuré : à largeur de bande
+> identique, une même télécommande maintenue a donné **68 trames décodées à 47,60 kHz de
+> déviation, et 68 trames décodées à 380,85 kHz** — le maximum de la puce — avec un RSSI
+> identique.
+>
+> La raison est dans la modulation : la radio fonctionne en **ASK/OOK**, c'est-à-dire que la
+> porteuse est simplement allumée ou éteinte. Le CC1101 n'est qu'un détecteur d'enveloppe, et
+> c'est le logiciel qui mesure la durée des impulsions. La déviation n'aurait de sens qu'en
+> 2-FSK, où deux tons distincts doivent tenir dans le filtre.
+>
+> **En pratique : laissez la déviation sur sa valeur par défaut.** La toucher ne réparera pas une
+> réception, et ne la cassera pas davantage.
+>
+> Son effet en **émission**, en revanche, n'a pas encore été établi. C'est la raison pour laquelle
+> le réglage reste présent dans l'interface : tant que la question n'est pas tranchée, le retirer
+> serait prématuré.
+
+## La règle qui décide si une télécommande est entendue
+
+Une télécommande n'est décodée que si sa fréquence tombe dans la fenêtre d'écoute :
+
+> **| fréquence de la télécommande − Fréquence de base | ≤ Largeur de bande RX ÷ 2**
+
+C'est tout. Deux conséquences pratiques :
+
+* **Aux valeurs d'usine** (433,420 MHz et 99,97 kHz), la fenêtre va de **433,370 à 433,470 MHz**,
+  soit ± 50 kHz. Une télécommande qui a dérivé à 433,19 MHz est à 230 kHz : elle est muette, quoi
+  que vous fassiez d'autre.
+* **Au maximum de largeur de bande** (812,50 kHz), la fenêtre couvre **433,014 à 433,826 MHz**.
+  Presque toutes les télécommandes Somfy du marché y entrent, au prix d'un peu plus de bruit.
+
+> [!TIP]
+> La largeur de bande est votre outil de **diagnostic gratuit** : l'élargir au maximum ne risque
+> rien et ne coûte qu'un peu de sensibilité. Si une télécommande muette se met à apparaître dans
+> les journaux dès que vous élargissez, le problème est un **calage de fréquence**, pas un
+> problème de matériel ni de câblage. Vous venez d'éliminer la moitié des hypothèses en une
+> manipulation.
+
+> [!WARNING]
+> **L'émission, elle, ne connaît pas la largeur de bande.** Il n'existe aucun réglage de bande en
+> émission : l'appareil émet sur la **Fréquence de base**, un point c'est tout. Élargir la bande
+> répare la réception d'une télécommande, mais ne fera jamais obéir un moteur dont le récepteur
+> est calé ailleurs. Pour l'émission, seule compte la fréquence centrale.
+
+## Procédure de réglage
+
+1. **Partez des valeurs d'usine.** Fréquence de base `433,420 MHz`, Largeur de bande `99,97 kHz`.
+   Enregistrez. Si tout fonctionne, arrêtez-vous là : il n'y a rien à optimiser.
+2. **Testez à 1 mètre.** Ouvrez les [Journaux Radio](Journaux-Radio), prenez une télécommande et
+   appuyez. Une ligne doit apparaître.
+3. **Relevez le RSSI.** Plus il est proche de 0, mieux c'est — voir
+   [Interpréter le RSSI](#interpréter-la-qualité-du-signal-rssi). Un bon module type E07-M1101D
+   peut descendre à −32 dBm à cette distance, un module standard tournera plutôt vers −60 dBm.
+4. **Faites le tour de toutes vos télécommandes**, une par une, avant de conclure. C'est là que
+   les écarts se révèlent.
+5. **Si l'une reste muette**, élargissez la bande au maximum pour confirmer qu'il s'agit bien d'un
+   écart de fréquence, puis mesurez sa fréquence réelle avec le
+   [Balayage de Fréquence](Balayage-de-Fréquence).
+
+> [!TIP]
+> **Emplacement :** ne placez jamais l'appareil sur un micro-ondes ni à proximité immédiate d'un
+> routeur Wi-Fi (laisser au moins deux mètres) ou d'une alimentation à découpage. Le bruit qu'ils
+> produisent masque le signal de vos équipements et aucun réglage ne compensera un mauvais
+> emplacement.
+
+## Exemple : 6 équipements sur 8 répondent
+
+Voici le cas typique, et la façon de le dénouer.
+
+**La situation.** Huit équipements enregistrés. Six fonctionnent parfaitement. Les deux derniers
+ne bougent pas, et surtout : **quand on appuie sur leur télécommande d'origine, rien n'apparaît
+dans les journaux**.
+
+**Ce que ce symptôme dit déjà.** Six équipements qui répondent prouvent que le câblage, les
+broches et le module sont bons. Le problème n'est donc ni matériel ni logiciel : il est
+**fréquentiel**, et il ne concerne que ces deux-là. Les télécommandes Somfy vieillissent, et leur
+quartz dérive — deux télécommandes d'un même lot peuvent se retrouver à 200 kHz l'une de l'autre
+après quelques années.
+
+**Étape 1 — Confirmer l'hypothèse.** Poussez la **Largeur de bande RX** au maximum (`812,50 kHz`),
+enregistrez, puis réappuyez sur les deux télécommandes récalcitrantes.
+
+* *Des trames apparaissent* → c'est bien un écart de fréquence. Continuez.
+* *Rien n'apparaît toujours* → le problème est ailleurs. Ces télécommandes sont peut-être hors
+  service (pile), ou vous êtes sur le mauvais protocole. Allez au
+  [dépannage des Journaux](Journaux-Radio#guide-de-dépannage).
+
+**Étape 2 — Mesurer.** Pour chacune des huit télécommandes, relevez sa fréquence avec le
+[Balayage de Fréquence](Balayage-de-Fréquence). Supposons le résultat suivant :
+
+| Télécommande | Fréquence mesurée |
+|---|---|
+| Les six qui fonctionnent | 433,40 à 433,44 MHz |
+| Les deux muettes | 433,19 et 433,21 MHz |
+
+**Étape 3 — Recentrer et élargir.** L'étendue totale va de 433,19 à 433,44 MHz, soit **250 kHz**.
+Il faut donc une fenêtre d'au moins 250 kHz, centrée au milieu :
+
+* **Fréquence de base** = (433,19 + 433,44) ÷ 2 = **433,315 MHz**
+* **Largeur de bande RX** ≥ 250 kHz → prenez une marge, par exemple **325 kHz**
+
+Avec ces valeurs, la fenêtre va de 433,153 à 433,478 MHz : **les huit télécommandes sont dans la
+fenêtre**. Enregistrez, et vérifiez dans les journaux que les huit apparaissent bien.
+
+**Étape 4 — Et l'émission ?** C'est le point que beaucoup oublient. Vous venez de réparer la
+**réception**, mais vous avez aussi déplacé la fréquence d'**émission** de 433,420 à
+433,315 MHz — 105 kHz plus bas. Les six moteurs qui fonctionnaient risquent maintenant de ne plus
+obéir, puisque l'émission n'a pas de largeur de bande pour les rattraper.
+
+Testez donc une commande sur chacun des huit équipements depuis l'interface. Si les huit
+obéissent, vous avez trouvé votre réglage : gardez-le. Sinon, passez à l'étape suivante.
+
+**Étape 5 — Chercher la fréquence qui convient à tous.** Si les six moteurs d'origine n'obéissent
+plus, n'annulez pas tout : vous n'avez pas encore essayé le bon réglage, vous en avez essayé un
+seul. La méthode consiste maintenant à **ne faire varier qu'un seul paramètre**.
+
+1. **Laissez la largeur de bande au maximum** (`812,50 kHz`). Ainsi la réception ne vous contraint
+   plus du tout : vos huit télécommandes resteront entendues quelle que soit la fréquence centrale
+   que vous essaierez. Vous venez de ramener le problème à **une seule inconnue**.
+2. **Faites varier la seule Fréquence de base**, par pas de 20 à 30 kHz entre les deux groupes —
+   dans notre exemple, de 433,20 jusqu'à 433,44 MHz.
+3. **À chaque valeur, enregistrez et testez une commande sur les huit équipements.** Notez combien
+   répondent. Vous obtenez une courbe : 6 ici, 7 là, peut-être 8 quelque part.
+4. **Gardez la valeur qui en satisfait le plus.** Il y a de bonnes chances qu'un palier convienne
+   aux huit : les récepteurs Somfy sont généralement plus tolérants que la fenêtre de réception du
+   CC1101.
+
+> [!IMPORTANT]
+> **« 433,420 MHz » n'est pas la valeur à laquelle il faut revenir.** C'est la fréquence du
+> standard Somfy, mais ce n'est pas forcément le chiffre que *votre* appareil doit afficher. Les
+> modules CC1101 sont accordés à quelques centaines de ppm près, ce qui représente **plus de
+> 100 kHz d'écart** à 433 MHz : un module peut parfaitement devoir être réglé sur 433,15 MHz pour
+> émettre réellement sur 433,42.
+>
+> Autrement dit, la bonne fréquence est une grandeur **à calibrer pour votre appareil**, pas une
+> valeur de référence à restaurer. Si un réglage inhabituel fait fonctionner vos huit équipements,
+> c'est lui qui est correct — et le « rétablir » à 433,420 casserait votre installation.
+
+**Si aucune valeur ne satisfait les huit.** C'est le cas difficile, et il reste deux sorties :
+
+* **Vivre avec la bande élargie et le meilleur compromis.** Rien ne vous oblige à revenir aux
+  valeurs d'usine : un réglage qui fait fonctionner sept équipements sur huit vaut mieux que celui
+  qui en faisait fonctionner six.
+* **Ré-appairer les équipements récalcitrants** à la fréquence que vous avez retenue, depuis la
+  [[télécommande virtuelle|TÉLÉCOMMANDE VIRTUELLE(Virtual Remote)]] ou l'
+  [appairage](EQUIPEMENTS#2-appairage-pairing). Le moteur apprend alors à écouter l'appareil
+  directement, et l'écart avec sa télécommande d'origine n'a plus d'importance.
+
+> [!TIP]
+> **Notez vos valeurs avant de commencer, et avancez un paramètre à la fois.** Fréquence de base,
+> largeur de bande, déviation : trois nombres sur un papier, et vous pourrez toujours revenir à
+> l'état qui fonctionnait pour six équipements sur huit. Une sauvegarde depuis
+> [Configurer le Système → Firmware](Configurer-le-Système#firmware) fait le même travail et
+> emporte toute la configuration.
+
+> [!NOTE]
+> **Pourquoi faut-il tâtonner ?** Parce que le firmware n'a qu'**un seul** réglage de fréquence,
+> partagé par l'émission et la réception : il est impossible de les optimiser séparément. Et parce
+> que la tolérance des récepteurs Somfy, elle, n'est pas mesurable depuis l'interface. Le seul
+> instrument dont vous disposez, c'est l'essai.
+
+---
+
+# Diagnostic RSSI
+
+Le **RSSI** est l'indicateur de force du signal, affiché en haut du sous-onglet Radio :
+
+* **Le score** : plus il est proche de 0, plus le signal est fort.
+* **Le compteur** : le petit nombre à côté indique le nombre de trames reçues. Pratique pour
+  tester la réactivité d'une télécommande sans quitter la page.
+
+## Interpréter la qualité du signal (RSSI)
+
+* **🟢 −30 à −60 dBm — Excellent** : signal très fort, communication parfaite.
+* **🟡 −70 à −85 dBm — Faible** : signal limite, risques de pertes de commandes.
+* **🔴 −90 à −110 dBm — Bruit** : signal trop faible ou trop parasité.
+
+> [!NOTE]
+> Un RSSI qui s'agite sans qu'aucune trame n'apparaisse dans les journaux ne veut **pas** dire que
+> la réception fonctionne. Cela veut dire que la radio capte de l'énergie sur sa fenêtre, sans
+> réussir à y décoder quoi que ce soit : broches RX/TX inversées, mauvaise fréquence, ou
+> simplement du bruit ambiant.
+
+---
+
+**Pages liées :** [Journaux Radio](Journaux-Radio) ·
+[Balayage de Fréquence](Balayage-de-Fréquence) ·
+[Composants → Configuration des Broches](Composants#configuration-des-broches-pins)

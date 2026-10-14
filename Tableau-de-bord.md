@@ -97,7 +97,7 @@ Elles sont placées au-dessus des cartes d'équipement.
 | Élément | Ce qu'il affiche |
 | --- | --- |
 | Pièce et nom | la pièce du groupe, puis son nom |
-| **Members** | le nombre d'équipements rattachés au groupe |
+| **Membres** | le nombre d'équipements rattachés au groupe |
 | Boutons | **Monter**, **My**, **Descendre** — envoyés à tout le groupe en une seule trame |
 | Soleil | présent uniquement si le groupe est déclaré avec un capteur de soleil |
 

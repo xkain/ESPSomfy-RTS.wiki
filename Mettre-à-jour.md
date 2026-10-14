@@ -23,8 +23,8 @@ Les trois fenêtres se distinguent par les moitiés qu'elles écrivent.
 > [!TIP]
 > Dans la très grande majorité des cas, **GitHub mise à jour** est la bonne réponse : c'est la
 > seule qui garde les deux moitiés en phase. Les deux autres servent à rattraper une moitié
-> abîmée, à installer une version que vous avez construite vous-même ou bien pour tester un fix
-d'un beug découvert par exemple.
+> abîmée, à installer une version que vous avez compilée vous-même, ou à essayer un correctif
+> avant sa publication.
 
 ## 2. Les fichiers d'une release
 
@@ -128,7 +128,8 @@ et un message rouge explique pourquoi :
 > Flashage manuel par USB obligatoire via l'image 'onboard'.
 
 Le blocage vaut **dans les deux sens** : une v3.x.x, et toutes les versions à venir, ne pourront
-pas redescendre en v2.x.x par cette fenêtre. La raison est au §2 — seule l'image `onboard` porte la
+pas redescendre en v2.x.x par cette fenêtre. La raison est dans
+[Les fichiers d'une release](#2-les-fichiers-dune-release) — seule l'image `onboard` porte la
 table de partition, et elle ne s'installe que par USB.
 
 ### Avant de lancer

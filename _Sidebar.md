@@ -16,6 +16,9 @@
 ---
 
 ### 💻 Configuration Interface
+* **[[Tableau de bord]]**
+  * [Les cartes d'équipement](Tableau-de-bord#8-les-cartes-déquipement)
+  * [Les deux fenêtres glissantes](Tableau-de-bord#9-les-deux-fenêtres-glissantes)
 * **Configurer le Système**
   * [[Options]]
   * [[Sécurité]]

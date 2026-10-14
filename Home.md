@@ -23,7 +23,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
     <tr>
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">
         <ul>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Boîtiers-préassemblés">Boîtiers préassemblés</a></b> : Fiche technique et assistant d'auto-configuration pour votre boîtier prêt à l'emploi.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Boîtiers-préassemblés">Boîtiers préassemblés</a></b> <img width="14" height="14" alt="leboncoin-fr" src="https://github.com/user-attachments/assets/3200f61d-901e-4c69-b70b-36d3df104761" /> : Fiche technique et assistant d'auto-configuration pour votre boîtier prêt à l'emploi.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Composants">Composants</a></b> : Liste du matériel requis pour fabriquer un appareil ESPSomfy-RTS.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Contrôle-des-moteurs-avec-GPIO">Contrôle via GPIO</a></b> : Raccordement de boutons et commandes physiques.</li>
         </ul>

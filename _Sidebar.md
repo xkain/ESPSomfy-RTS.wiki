@@ -1,9 +1,5 @@
 ### [[Home]]
 
-* **[[Tableau de bord]]**
-  * [Les cartes d'équipement](Tableau-de-bord#8-les-cartes-déquipement)
-  * [Les deux fenêtres glissantes](Tableau-de-bord#9-les-deux-fenêtres-glissantes)
-
 ---
 
 ### Matériel
@@ -16,6 +12,12 @@
 [Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)
 
 [Moniteur série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)
+
+---
+
+[[Tableau de bord]]
+* [Les cartes d'équipement](Tableau-de-bord#8-les-cartes-déquipement)
+* [Les deux fenêtres glissantes](Tableau-de-bord#9-les-deux-fenêtres-glissantes)
 
 ---
 

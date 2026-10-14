@@ -2,9 +2,7 @@ Cette page couvre le sous-onglet **Sécurité** de l'onglet **Système**. Il pro
 l'interface pour éviter qu'on manipule vos équipements ou votre configuration sans votre accord.
 
 ---
-<p align="center">
-  <img alt="Interface des options de sécurité" src="https://github.com/user-attachments/assets/766e138d-0228-48a1-8975-54a9028f6904" />
-</p>
+<img width="100%" src="https://github.com/user-attachments/assets/ffc2087c-297f-4e47-be7c-cb765639d570" />
 
 ## 1. Type de sécurité
 

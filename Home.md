@@ -38,14 +38,14 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(31, 111, 235, 0.12);">
-      <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Configurer ESPSomfy-RTS à votre environnement local</b></td>
+      <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Découvrez l'interface et configurez votre appareil</b></td>
     </tr>
     <tr>
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">
         <ul>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Tableau-de-bord">Tableau de bord</a></b> : L'écran d'accueil — le filtre par pièce, les cartes de groupe et <a href="/xkain/ESPSomfy-RTS/wiki/Tableau-de-bord#8-les-cartes-déquipement">les cartes d'équipement</a>, boutons, témoins et <a href="/xkain/ESPSomfy-RTS/wiki/Tableau-de-bord#9-les-deux-fenêtres-glissantes">fenêtres de positionnement</a>.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Connexion">Connexion</a></b> : Onglet <i>Réseau</i> — procédure pour vous connecter en <a href="/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-wifi">Wi-Fi</a> et/ou en<a href="/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-ethernet"> Ethernet</a> à votre réseau, et <a href="/xkain/ESPSomfy-RTS/wiki/Connexion#lappareil-ne-rejoint-pas-mon-wi-fi">que faire si la connexion échoue</a>.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique">DHCP / IP Statique</a></b> : Onglet <i>Réseau</i> — donner à l'appareil une adresse IP qui ne change plus, par <a href="/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique#la-bonne-méthode--la-réservation-dhcp">réservation DHCP</a> ou en <a href="/xkain/ESPSomfy-RTS/wiki/DHCP-et-IP-Statique#lip-statique-utilisateurs-avancés">IP statique</a>.</li>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Tableau-de-bord">Tableau de bord</a></b> : L'écran d'accueil — le filtre par pièce, les cartes de groupe et <a href="/xkain/ESPSomfy-RTS/wiki/Tableau-de-bord#8-les-cartes-déquipement">les cartes d'équipement</a>, boutons, témoins et <a href="/xkain/ESPSomfy-RTS/wiki/Tableau-de-bord#9-les-deux-fenêtres-glissantes">fenêtres de positionnement</a>.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Options">Options</a></b> : Onglet <i>Système</i> — nom d'hôte, fuseau horaire, langue et apparence de l'interface.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Sécurité">Sécurité</a></b> : Onglet <i>Système</i> — protéger l'accès par code PIN ou mot de passe, et choisir <a href="/xkain/ESPSomfy-RTS/wiki/Sécurité#2-configuration-sécurisée-uniquement">l'étendue de la protection</a>.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Firmware">Firmware</a></b> : Onglet <i>Système</i> — état de l'appareil, <a href="/xkain/ESPSomfy-RTS/wiki/Firmware#3-les-mises-à-jour">mises à jour</a> et <a href="/xkain/ESPSomfy-RTS/wiki/Firmware#sauvegarde-et-restauration">sauvegarde et restauration</a>.</li>

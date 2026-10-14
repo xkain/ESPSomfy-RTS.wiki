@@ -199,6 +199,17 @@ Le bouton de validation change selon ce que vous réglez : **Définir "My" posit
 générale, et **Effacer "My" position**, en orange, dès que les curseurs retrouvent la valeur déjà
 mémorisée. Le même bouton sert donc à poser et à retirer.
 
+> [!TIP]
+> **Votre équipement a déjà une position My, qui fonctionne depuis votre télécommande physique,
+> mais le bouton My de l'interface ne fait rien ?** C'est normal. Cette position est mémorisée
+> **dans le moteur**, et le protocole RTS n'émet que dans un sens : rien ne permet à
+> ESPSomfy-RTS d'aller la lire. Si vous ne lui dites pas que votre My se trouve à 45 %, il ne
+> peut pas le deviner — et tant qu'aucune valeur n'est enregistrée, il **n'envoie aucune trame** :
+> le bouton reste sans effet, le moteur ne bouge pas.
+>
+> Enregistrez-la une fois ici, avec les curseurs, et le bouton **My** de l'interface se comportera
+> comme celui de votre télécommande.
+
 ---
 
 ## Étape suivante

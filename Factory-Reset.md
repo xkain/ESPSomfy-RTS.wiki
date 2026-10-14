@@ -10,7 +10,7 @@ Si vous perdez l'accès à l'interface web (erreur de configuration réseau ou m
 > **Aucune LED témoin sur les versions v2.x.x.** Quelle que soit votre carte, et quel que soit le
 > boîtier, aucun voyant ne vous guidera : la procédure se fait **à l'aveugle**, en comptant les
 > secondes. Le GPIO 02 a été libéré pour élargir la compatibilité entre les déclinaisons d'ESP32,
-> et le témoin sera réintroduit dans une prochaine version.
+> et le témoin led sera réintroduit pour la v3.0.0.
 >
 > **Le firmware ne change pas :** après un reset, vous restez sur la version que vous aviez.
 
@@ -42,7 +42,7 @@ reprendre au début.
       </ol>
     </td>
     <td width="40%" align="center" valign="middle">
-    <img alt="Hard Reset Process" src="https://github.com/user-attachments/assets/d221ced3-128f-4867-9af4-e1b0ac29965c" />
+    <img alt="Hard Reset Process" src="https://github.com/user-attachments/assets/2d46f592-6959-4767-869b-7ae56e155404" />
       <br />
       <em>Animation de la séquence de reset. <b>La LED bleue qu'elle montre n'existe pas sur les
       versions v2.x.x</b> : ne retenez que le rythme.</em>
@@ -66,3 +66,4 @@ reprendre au début.
 > [!IMPORTANT]
 > **Disponibilité :** ce système à deux paliers existe depuis la **v2.5.1**. Les versions
 > antérieures ne proposent pas cette réinitialisation manuelle.
+

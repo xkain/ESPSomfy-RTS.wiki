@@ -72,21 +72,21 @@ L'opération est d'une simplicité enfantine : il vous suffit de sélectionner l
 <img width="800px" alt="Capture d&#39;écran_20260528_112324" src="https://github.com/user-attachments/assets/a6c62b2f-a636-442f-8ce8-c953a80967ed" />
 
 
-## 📍 Où trouver l'assistant ?
+## Où trouver l'assistant ?
 
 Pour vous faciliter l'accès, l'utilitaire est disponible à deux endroits différents dans l'interface :
 
 ### 1. Directement sur la page d'accueil
 Tout en bas de la page d'accueil (uniquement visible lorsqu'aucune pièce, aucun équipement et aucun groupe n'ont encore été créés), un encadré vous invite à ouvrir l'utilitaire si vous possédez l'un de mes boîtiers.
 
-<img width="800" alt="Capture d’écran 2026-05-20 à 11 44 23" src="https://github.com/user-attachments/assets/7fe875d2-5952-4a57-96ab-08cc80ce68a7" />
+<img width="800" src="https://github.com/user-attachments/assets/abf282d6-214b-427e-9fa4-b2f2cd4dea54" />
 
 ### 2. Dans l'onglet **Options**
 Si votre tableau de bord est déjà configuré, pas de panique : vous trouverez également un bouton dédié et très explicite dans l'onglet **Options** pour lancer l'utilitaire à tout moment.
 
-<img width="800" src="https://github.com/user-attachments/assets/d22776aa-5cfd-4e88-8bd1-9d20b7387819" />
+<img width="800" src="https://github.com/user-attachments/assets/47b24bea-08b7-4bdc-ac5a-014a1e217f39" />
 
-### 💡 Spécificités pour les boîtiers Ethernet & Wi-Fi
+### Spécificités pour les boîtiers Ethernet & Wi-Fi
 
 Si vous possédez l'Édition Ethernet, l'assistant s'occupe de presque tout, mais deux étapes importantes restent à votre charge :
 

@@ -37,7 +37,7 @@ Comme pour le protocole IO-Relay, toutes les fonctions restent disponibles. Cepe
 ## Configuration
 Sélectionnez IO-Remote. Selon le nombre de boutons de la télécommande que vous émulez, vous aurez entre 1 et 3 sélections de broches. Par exemple, un contact sec ou une porte de garage à un seul bouton n'affichera que la broche "Down".
 
-<img width="100%" height="1400" src="https://github.com/user-attachments/assets/0604b870-7b34-48de-81da-8244fdebeabf" />
+<img width="100%" src="https://github.com/user-attachments/assets/0604b870-7b34-48de-81da-8244fdebeabf" />
 
 >[!NOTE]
 >Il est recommandé de faire quelques recherches sur le web pour le câblage. Beaucoup de télécommandes fonctionnent parfaitement si elles sont alimentées par les broches 3.3V de l'ESP32. La broche centrale du bouton est ensuite connectée à la broche fournie pour les boutons `haut`, `bas` et/ou `my` boutons.

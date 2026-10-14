@@ -26,11 +26,7 @@ Si vous possédez de nombreux volets, l'affichage sur une seule page peut vite d
 
 2. Cliquez sur le bouton **AJOUTER PIÈCE**, entrez le nom souhaité, puis validez en cliquant à nouveau sur **AJOUTER PIÈCE**.
 
-   <img width="800" alt="Ajout de pièce" src="https://github.com/user-attachments/assets/da46bf06-8d25-4cde-88c1-a50ad4088e1b" />
-
-
-
-
+   <img width="800" alt="Ajout de pièce" src="https://github.com/user-attachments/assets/227a570c-aed5-4636-b3a6-43cd3d65dbc0" />
 
 3. Une fois créées, ces pièces seront disponibles dans les menus déroulants lors de la configuration de vos **Volets** ou de vos **Groupes**.
 

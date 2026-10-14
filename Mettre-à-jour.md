@@ -72,7 +72,7 @@ la seule voie pour une première installation ou pour franchir le passage entre 
 
 ## 3. GitHub mise à jour
 
-<img width="500" alt="Fenêtre de mise à jour GitHub" src="https://github.com/user-attachments/assets/936f52d5-5e60-4507-8410-de9e598866de" />
+<img width="500" alt="Fenêtre de mise à jour GitHub" src="https://github.com/user-attachments/assets/77bdf8ff-029f-40cb-8ae4-f5de26d8457e" />
 
 La fenêtre affiche la version installée, la liste des versions disponibles, et la note de version
 de celle que vous sélectionnez. Un lien **Lire l'annonce sur GitHub** renvoie vers la page de la
@@ -141,7 +141,7 @@ table de partition, et elle ne s'installe que par USB.
 
 ## 4. Mise à jour Firmware
 
-<img height="500" alt="Mise à jour manuelle du firmware" src="https://github.com/user-attachments/assets/015880d4-e6fd-4019-9fa3-03cfd92a5be9" />
+<img height="500" alt="Mise à jour manuelle du firmware" src="https://github.com/user-attachments/assets/f7f5df90-a36e-45cb-98c4-ee6979695b83" />
 
 Installe un `SomfyController.ino.<puce>.bin` que vous avez déjà sur votre ordinateur. **Le cœur du
 système seul** : l'interface web n'est pas touchée.
@@ -157,7 +157,7 @@ binaire de firmware valide.* Vous ne pouvez donc pas vous tromper de moitié.
 
 ## 5. Mise à jour LittleFS
 
-<img height="500" alt="Mise à jour manuelle de l'interface" src="https://github.com/user-attachments/assets/60b640d0-163a-4135-ab35-35caeb84bae9" />
+<img height="500" alt="Mise à jour manuelle de l'interface" src="https://github.com/user-attachments/assets/92d8f4bd-cf32-4af1-bd95-9cc17210da81" />
 
 Installe `SomfyController.littlefs.bin`. **L'interface web seule** : utile pour réparer un
 affichage abîmé sans toucher au firmware. Même contrôle du nom, avec le message *Ce fichier n'est

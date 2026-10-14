@@ -34,7 +34,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 
 <br>
 
-### 2. Premier Pas
+### 2. Premiers pas
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(31, 111, 235, 0.12);">
@@ -65,7 +65,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(163, 113, 247, 0.12);">
-      <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Créez votre installation virtuelle, lier vos moteurs et télécommandes</b></td>
+      <td style="padding: 12px 15px; border-style: hidden; width: 99vw;"><b>Créez votre installation virtuelle, liez vos moteurs et télécommandes</b></td>
     </tr>
     <tr>
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">

@@ -22,11 +22,15 @@ Si vous possédez de nombreux volets, l'affichage sur une seule page peut vite d
 
 1. Rendez-vous dans l'onglet **Somfy** > **Pièces**.
 
-   <img width="800" alt="Onglet Pièces" src="https://github.com/user-attachments/assets/ed6a837e-cd55-4bfc-972a-8fad8967783b" />
+   <img width="800" alt="Onglet Pièces" src="https://github.com/user-attachments/assets/9c047daa-521b-40a2-89e6-f289b31378b3" />
 
 2. Cliquez sur le bouton **AJOUTER PIÈCE**, entrez le nom souhaité, puis validez en cliquant à nouveau sur **AJOUTER PIÈCE**.
 
    <img width="800" alt="Ajout de pièce" src="https://github.com/user-attachments/assets/da46bf06-8d25-4cde-88c1-a50ad4088e1b" />
+
+
+
+
 
 3. Une fois créées, ces pièces seront disponibles dans les menus déroulants lors de la configuration de vos **Volets** ou de vos **Groupes**.
 

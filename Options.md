@@ -2,9 +2,8 @@ Cette page couvre le sous-onglet **Options** de l'onglet **Système**, décrit d
 réglages apparaissent à l'écran.
 
 ---
-<p align="center">
-  <img alt="Capture d'écran de l'interface des options" src="https://github.com/user-attachments/assets/0454bdc0-f4b1-4a99-a651-57782c399789" />
-</p>
+
+<img width="100%" src="https://github.com/user-attachments/assets/ec2ad1b2-6961-48ef-9d35-f81025734e37" />
 
 ## 1. Les deux assistants (en haut)
 

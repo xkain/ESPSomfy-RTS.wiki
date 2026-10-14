@@ -13,6 +13,8 @@
 
 [Moniteur série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)
 
+[Anatomie Fichier de Sauvegarde](/xkain/ESPSomfy-RTS/wiki/Anatomie-Fichier-de-Sauvegarde)
+
 ---
 
 * [[Tableau de bord]]
@@ -31,7 +33,6 @@
     * [Les fichiers d'une release](Mettre-à-jour#2-les-fichiers-dune-release)
     * [GitHub mise à jour](Mettre-à-jour#3-github-mise-à-jour)
     * [Passage entre les v2.x.x et la v3](Mettre-à-jour#le-passage-entre-les-v2xx-et-la-v3)
-  * [[Anatomie Fichier de Sauvegarde]]
 * **Configurer le Réseau**
   * [[Connexion]]
     * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-wifi)

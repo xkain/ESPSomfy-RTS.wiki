@@ -169,6 +169,8 @@ L'option **`Définir manuellement`** fait au contraire apparaître tous les cham
 (`Type de puce PHY`, `Adresse PHY`, `Mode Clock`, `Pin alimentation`, `Pin MDC`, `Pin MDIO`)
 pour une carte absente de la liste. Reportez-vous alors à sa documentation technique.
 
+<img width="500" src="https://github.com/user-attachments/assets/312d208a-a8b6-4df6-bdc6-dae667e39ce8" />
+
 > [!WARNING]
 > Même si votre carte figure dans la liste, vérifiez que le fabricant n'a pas changé de révision
 > matérielle entre-temps : un brochage différent sous le même nom commercial existe.

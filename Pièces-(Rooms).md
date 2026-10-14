@@ -1,9 +1,6 @@
 L'onglet **Pièces** est l'outil d'organisation principal de l'ESPSomfy-RTS. Il vous permet de segmenter vos moteurs par zones ou thématiques pour une navigation fluide.
 
-<p align="center">
-  <img alt="Capture d’écran interface pièces" src="https://github.com/user-attachments/assets/91412ef1-b0eb-49c8-8e38-4cb1d40bca42" />
-</p>
-
+<img width="100%" src="https://github.com/user-attachments/assets/443274d6-7236-4e3d-a148-0f7ef4d2a97e" />
 
 ### Pourquoi organiser votre installation ?
 

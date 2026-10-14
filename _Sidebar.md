@@ -73,5 +73,3 @@
 * **[[Home Assistant]]**
   * [Installation via HACS](Home-Assistant#installation-via-hacs)
   * [Intégration de rstrouse](Home-Assistant#compatibilité-avec-lintégration-de-rstrouse-espsomfy-rts-ha)
-
----

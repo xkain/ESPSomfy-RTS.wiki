@@ -22,7 +22,7 @@ Nous profitons donc de cette cassure de rétrocompatibilité pour inclure une no
 > **Pourquoi utiliser le .onboard.bin ?**
 > Comme nous déplaçons physiquement l'emplacement du système de fichiers et du programme, l'image "onboard" est la méthode la plus "propre". Elle écrase l'intégralité de la puce pour s'assurer que la nouvelle table de partitions est appliquée correctement dès le premier démarrage.
 
-* **Si vous avez acheté un boîtier sur Leboncoin :** choisissez le fichier `SomfyController.onboard.esp32.bin.zip`.
+* **Si vous avez acheté l'un de mes boîtiers préassemblés :** choisissez le fichier `SomfyController.onboard.esp32.bin.zip`.
 * Une fois téléchargé, **décompressez le fichier ZIP** sur votre ordinateur pour obtenir le fichier `SomfyController.onboard.esp32.bin`.
 * Vous êtes maintenant prêt pour flasher votre ESP32.
 
@@ -61,7 +61,7 @@ Une fois le boîtier redémarré :
 2. **Important :** Si l'interface semble incomplète ou ne s'affiche pas correctement, faites un rafraîchissement forcé de votre navigateur (appuyez sur **CTRL + F5** sur Windows ou **Cmd + Shift + R** sur Mac).
 
 > [!IMPORTANT]
-> Si vous avez acheté mon boîtier sur Leboncoin, vous devrez reassigner les GPIO dans l'onglet `Radio`.
+> Si vous avez acheté l'un de mes boîtiers préassemblés, vous devrez reassigner les GPIO dans l'onglet `Radio`.
 > Choisissez simplement `CC1101 - ESP32-D1` , activer le Switch et enregistrer.
 >
 > <img height="395" alt="Copie d&#39;écran_20260504_111847" src="https://github.com/user-attachments/assets/05627ba8-0b2b-4ca6-af40-f9c5ba8b00ee" />

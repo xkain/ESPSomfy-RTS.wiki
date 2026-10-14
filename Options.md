@@ -14,7 +14,7 @@ eux-mêmes.
 * **Boîtier acheté en ligne** — un assistant de préconfiguration en quatre étapes : fuseau
   horaire `Europe/Paris`, interface en français, assignation des GPIO propres au boîtier et
   activation de la radio. Il est réservé aux boîtiers prêts à l'emploi — voir
-  [[BOÎTIERS LEBONCOIN]].
+  [[Boîtiers préassemblés]].
 * **Home Assistant** — rappelle à quoi sert l'intégration et comment l'installer via HACS. Le
   détail est sur la page [[Home Assistant]].
 

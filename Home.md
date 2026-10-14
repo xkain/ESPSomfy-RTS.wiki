@@ -12,7 +12,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 
 ---
 
-## Guide de Configuration
+## Guide de configuration
 
 ### 1. Matériel
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
@@ -23,7 +23,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
     <tr>
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">
         <ul>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/BOÎTIERS-LEBONCOIN">Boîtiers Leboncoin</a></b> : Fiche technique et assistant d'auto-configuration pour votre boîtier prêt à l'emploi.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Boîtiers-préassemblés">Boîtiers préassemblés</a></b> : Fiche technique et assistant d'auto-configuration pour votre boîtier prêt à l'emploi.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Composants">Composants</a></b> : Liste du matériel requis pour fabriquer un appareil ESPSomfy-RTS.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Contrôle-des-moteurs-avec-GPIO">Contrôle via GPIO</a></b> : Raccordement de boutons et commandes physiques.</li>
         </ul>
@@ -61,7 +61,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 
 <br>
 
-### 3. Gestion Somfy RTS
+### 3. Votre installation RTS
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(163, 113, 247, 0.12);">
@@ -82,7 +82,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 
 <br>
 
-### 4. Intégrations & Domotique
+### 4. Intégrations & domotique
 <div style="border: 1px solid rgba(255, 255, 255, 0.15); overflow: hidden; width: 100%;">
   <table border="0" style="width: 100%; border-collapse: collapse; border-style: hidden;">
     <tr style="background-color: rgba(46, 160, 67, 0.12);">
@@ -102,7 +102,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
 
 ---
 
-## Maintenance & Reset
+## Maintenance & reset
 * **[Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)** : Outil de réinitialisation pour restaurer l'appareil à son état "out-of-the-box" à deux paliers.
 * **[Moniteur série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)** : Comment se connecter au port série de l'appareil depuis un navigateur web ou d'autres outils.
 * **[Anatomie du fichier de sauvegarde](/xkain/ESPSomfy-RTS/wiki/Anatomie-Fichier-de-Sauvegarde)** : Le format interne d'un fichier `.backup`, enregistrement par enregistrement, pour qui veut l'inspecter, l'éditer à la main ou le scripter.

@@ -1,6 +1,6 @@
 ## À qui s'adresse cette page ?
 
-**Utilisateurs ciblés :** Cette page d'aide et l'utilitaire associé s'adressent **exclusivement** aux personnes ayant acheté l'un de [mes boîtiers](https://www.leboncoin.fr/profile/77a39e2a-ddb5-44c8-828a-954652c46ee7) pré-assemblés sur Leboncoin. 
+**Utilisateurs ciblés :** Cette page d'aide et l'utilitaire associé s'adressent **exclusivement** aux personnes ayant acheté l'un de [mes boîtiers préassemblés](https://www.leboncoin.fr/profile/77a39e2a-ddb5-44c8-828a-954652c46ee7). 
 
 > [!NOTE]
 > Les boîtiers étant exclusivement vendus en France, toutes les références à la vente du matériel et à l'utilitaire de préconfiguration ne sont visibles dans l'interface ESPSomfy-RTS que si celle-ci est configurée en **Français**. Si vous utilisez une autre langue, ces éléments n'apparaîtront pas afin de ne pas surcharger inutilement l'interface pour les personnes non concernées.
@@ -105,6 +105,6 @@ Si vous possédez l'Édition Ethernet, l'assistant s'occupe de presque tout, mai
 
 ## Un grand merci pour votre soutien !
 
-Avant toute chose, je tenais à vous remercier d'avoir acheté l'un de mes boîtiers sur Leboncoin. En faisant ce choix, **vous soutenez directement mon travail de développement**. 
+Avant toute chose, je tenais à vous remercier d'avoir acheté l'un de mes boîtiers. En faisant ce choix, **vous soutenez directement mon travail de développement**. 
 
 C'est grâce à votre confiance et à votre contribution que je peux passer du temps à faire avancer ce projet open-source. **Merci à vous !**

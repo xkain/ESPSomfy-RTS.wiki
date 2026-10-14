@@ -83,7 +83,7 @@ entrée propose l'assistant de préconfiguration aux boîtiers achetés en ligne
 Une bande de pastilles en haut du tableau de bord, la première s'appelant **Accueil**.
 
 * **Accueil** affiche tout.
-* Une autre pastille ne laisse que les équipements de cette pièce.
+* Une autre pastille ne laisse que les équipements **et les groupes** rattachés à cette pièce.
 * Les deux flèches de part et d'autre font défiler la bande quand elle est plus large que l'écran.
 
 Si la pièce choisie ne contient aucun équipement, le tableau de bord affiche *Aucun appareil n'est
@@ -113,11 +113,12 @@ C'est l'élément central de l'écran. De haut en bas :
   ([La position souhaitée](#la-position-souhaitée)). La flèche se retourne quand la fenêtre est
   ouverte ;
 * le **nom** de l'équipement ;
+* la **pièce** dans lequel l'équipement a été ajouté (optionnel)
 * l'**icône**, qui dépend du type et **se remplit à la hauteur de la position courante** : c'est
   l'indicateur le plus immédiat de l'écran ;
 * la **pièce**, puis `Pos: 42%` et, si l'équipement s'incline, `Tilt: 39%`.
 
-<img width="500" src="https://github.com/user-attachments/assets/5414f0b3-665b-4a50-9258-57ad716a4989" />
+<img width="500" height="186" src="https://github.com/user-attachments/assets/1bee6293-ad95-42aa-842e-720e34c198dd" />
 
 ### Les boutons de commande
 

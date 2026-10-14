@@ -12,7 +12,7 @@ Si vous perdez l'accès à l'interface web (erreur de configuration réseau ou m
 > * **Depuis la v2.5.4+ :** La LED témoin a été **temporairement désactivée par défaut**. Le GPIO 02 a été libéré afin d'élargir la compatibilité native entre les différentes déclinaisons d'ESP32 et standardiser le code de base. Cette option sera réintroduite lors d'une prochaine mise à jour.
 
 > [!NOTE]
-> **Boîtier Leboncoin :** Si vous avez acheté un boîtier officiel via **Leboncoin** version Wi-Fi, votre appareil est pleinement compatible et dispose de cette fonctionnalité de LED bleue. La version Ethernet & Wif-Fi **ne dispose pas** (ou pas encore) de cette fonctionnalité de LED témoin.
+> **Boîtier préassemblé :** Si vous avez acheté l'un de mes boîtiers en version Wi-Fi, votre appareil est pleinement compatible et dispose de cette fonctionnalité de LED bleue. La version Ethernet & Wif-Fi **ne dispose pas** (ou pas encore) de cette fonctionnalité de LED témoin.
 
 # Version v2.5.1 et ultérieures
 Cette version introduit un système à deux paliers pour éviter de perdre inutilement vos réglages de volets, de pièces et autres.

@@ -1,9 +1,13 @@
 ### [[Home]]
 
+* **[[Tableau de bord]]**
+  * [Les cartes d'équipement](Tableau-de-bord#8-les-cartes-déquipement)
+  * [Les deux fenêtres glissantes](Tableau-de-bord#9-les-deux-fenêtres-glissantes)
+
 ---
 
 ### Matériel
-* [BOÎTIERS LEBONCOIN](/xkain/ESPSomfy-RTS/wiki/BOÎTIERS-LEBONCOIN)
+* [[Boîtiers préassemblés]]
 * [[Composants]]
 * [[Contrôle-des-moteurs-avec-GPIO]]
 
@@ -16,9 +20,6 @@
 ---
 
 ### 💻 Configuration Interface
-* **[[Tableau de bord]]**
-  * [Les cartes d'équipement](Tableau-de-bord#8-les-cartes-déquipement)
-  * [Les deux fenêtres glissantes](Tableau-de-bord#9-les-deux-fenêtres-glissantes)
 * **Configurer le Système**
   * [[Options]]
   * [[Sécurité]]

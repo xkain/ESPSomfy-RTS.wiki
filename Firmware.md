@@ -3,7 +3,8 @@ l'ESP32, les mises à jour, la sauvegarde et la restauration, et les crédits du
 réglages sont décrits dans l'ordre où ils apparaissent à l'écran.
 
 ---
-<img alt="Capture d’écran de l’onglet Firmware" src="https://github.com/user-attachments/assets/b4ac1ac1-6665-45d1-b081-747bb94ebd2e" />
+
+<img width="100%" src="https://github.com/user-attachments/assets/6bfb8200-0776-439b-9a37-20602d2540a5" />
 
 ## 1. L'état de l'appareil
 
@@ -90,7 +91,7 @@ l'écran. Si cela persiste, videz le cache depuis votre navigateur lui-même.
 
 ## Sauvegarde et restauration
 
-<img  height="720" alt="Fenêtre de restauration" src="https://github.com/user-attachments/assets/7d4dbec5-94a1-4f5e-bb8f-002ffaa2fecd" />
+<img  height="720" alt="Fenêtre de restauration" src="https://github.com/user-attachments/assets/52fce7f6-ac2f-45d6-86ee-640d18b1d6a8" />
 
 * **Sauvegarder** — télécharge un fichier `.backup` contenant toute votre configuration.
   Conservez-le ailleurs que sur l'appareil. Son format est documenté sur la page
@@ -131,7 +132,7 @@ l'écran. Si cela persiste, videz le cache depuis votre navigateur lui-même.
 
 * **Auteur du projet** — **xkain**, développement de cette interface et de cette version.
 * **Auteur historique** — **rstrouse**, auteur du projet ESPSomfy-RTS d'origine.
-* **Contributeurs du projet** — **glich34** et **dirstel**.
+* **Contributeurs du projet** — **glich34**, **dirstel** et **jcrespoc**
 
 ---
 

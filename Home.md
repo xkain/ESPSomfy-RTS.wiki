@@ -26,6 +26,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Boîtiers-préassemblés">Boîtiers préassemblés</a></b> <img width="14" height="14" alt="leboncoin-fr" src="https://github.com/user-attachments/assets/3200f61d-901e-4c69-b70b-36d3df104761" /> : Fiche technique et assistant d'auto-configuration pour votre boîtier prêt à l'emploi.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Composants">Composants</a></b> : Liste du matériel requis pour fabriquer un appareil ESPSomfy-RTS.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Contrôle-des-moteurs-avec-GPIO">Contrôle via GPIO</a></b> : Raccordement de boutons et commandes physiques.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Guide-d'installation">Guide d'installation</a></b> : Installer le firmware par USB depuis le navigateur — <a href="/xkain/ESPSomfy-RTS/wiki/Guide-d'installation#3-télécharger-la-bonne-image">choisir l'image de votre puce</a>, <a href="/xkain/ESPSomfy-RTS/wiki/Guide-d'installation#5-flasher-par-usb">flasher</a>, et <a href="/xkain/ESPSomfy-RTS/wiki/Guide-d'installation#7-si-vous-veniez-du-firmware-de-rstrouse">arriver depuis le firmware de rstrouse</a>.</li>
         </ul>
       </td>
     </tr>
@@ -71,7 +72,7 @@ Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ES
       <td style="padding: 15px; border-style: hidden; vertical-align: top;">
         <ul>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/Pièces-(Rooms)">Pièces (Rooms)</a></b> : Organiser et découper votre maison par zones.</li>
-          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS">Équipements</a></b> : Ajouter vos volets ou stores et gérer l'<b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#2-appairage-pairing">Appairage</a></b>, les <b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#3-liaison-de-télécommande-link-remote">Télécommandes</a></b> ou les <b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#5-définir-code-rolling-code">Rolling Codes</a></b>.</li>
+          <li><b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS">Équipements</a></b> : Ajouter vos volets ou stores et gérer l'<b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#5-appairer-le-moteur">Appairage</a></b>, les <b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#6-lier-vos-télécommandes-physiques">Télécommandes</a></b> ou les <b><a href="/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#8-définir-le-code-tournant">Rolling Codes</a></b>.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/GROUPES-(Groups)">Groupes</a></b> & <b><a href="/xkain/ESPSomfy-RTS/wiki/RÉPÉTEUR-(Repeaters)">Répéteurs</a></b> : Centraliser vos commandes et étendre la portée du signal radio.</li>
           <li><b><a href="/xkain/ESPSomfy-RTS/wiki/TÉLÉCOMMANDE-VIRTUELLE(Virtual-Remote)">Télécommande Virtuelle</a></b> : Simuler un émetteur physique depuis l'interface.</li>
         </ul>

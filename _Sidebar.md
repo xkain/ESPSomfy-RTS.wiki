@@ -9,6 +9,15 @@
 
 ---
 
+### Installation
+* [[Guide d'installation]]
+  * [Télécharger la bonne image](/xkain/ESPSomfy-RTS/wiki/Guide-d'installation#3-télécharger-la-bonne-image)
+  * [Flasher par USB](/xkain/ESPSomfy-RTS/wiki/Guide-d'installation#5-flasher-par-usb)
+  * [Premier démarrage](/xkain/ESPSomfy-RTS/wiki/Guide-d'installation#6-premier-démarrage)
+  * [Venir du firmware de rstrouse](/xkain/ESPSomfy-RTS/wiki/Guide-d'installation#7-si-vous-veniez-du-firmware-de-rstrouse)
+
+---
+
 [Factory Reset](/xkain/ESPSomfy-RTS/wiki/Factory-Reset)
 
 [Moniteur série](/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie)

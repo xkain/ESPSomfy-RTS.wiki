@@ -98,7 +98,7 @@ refaire pour chaque membre.
 
 1. **Lancez l'assistant** avec `ASSOCIER UN ÉQUIPEMENT`.
 
-   <img width="729" src="https://github.com/user-attachments/assets/1fe41172-f621-4269-a066-286c45e12a14" />
+   <img width="729" src="https://github.com/user-attachments/assets/b52a65d8-9ef4-4793-8ef5-e7e0ed2c3085" />
 
 2. **Choisissez l'équipement**, puis `SUIVANT`.
 
@@ -124,7 +124,7 @@ refaire pour chaque membre.
 
 L'équipement apparaît dans la liste des membres, et les boutons de visualisation s'activent.
 
-<img width="881" height="397" alt="Copie d&#39;écran_20260304_195835" src="https://github.com/user-attachments/assets/d49af573-dd06-424b-af71-c9d073667bb8" />
+<img width="800" src="https://github.com/user-attachments/assets/14ffd268-539d-4a5a-b0db-802ec035adb8" />
 
 ## 5. Retirer un équipement
 

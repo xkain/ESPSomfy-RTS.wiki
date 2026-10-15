@@ -13,12 +13,12 @@ ESPSomfy-RTS permet de créer des groupes d'équipements. Contrairement à une e
 
 ### Ajouter et Éditer un Groupe
 
-La gestion des groupes est identique à celle des volets individuels :
+La gestion des groupes est identique à celle des équipements individuels :
 
 1.  **Accès** : `Somfy` > `Groupes`.
 2.  **Ajout** : Cliquez sur le bouton **Ajouter Groupe**. 
     > * *Note : Vous devez enregistrer le groupe avec un nom avant de pouvoir l'appairer.*
-    > * Les boutons `haut`, `my` et `bas` sont grisé et inactifs tant qu'au moins un volet n'a pas été ajouté au groupe.
+    > * Tant que le groupe n'est pas enregistré, les boutons `haut`, `my`, `bas` et le bouton **ASSOCIER UN ÉQUIPEMENT** ne sont **pas affichés** : il n'y a encore rien à commander.
 
 
 ###  Paramètres du Groupe
@@ -29,24 +29,24 @@ La gestion des groupes est identique à celle des volets individuels :
     * **RTS** : Protocole standard.
     * **RTW** : Ce protocole est apparu en Europe sous la marque ASA Motors.
     * **RTV** : Variante du protocole où les moteurs sont marqués pour fonctionner à **433.92 MHz**.
-      > _Si vous avez par exemple défini **RTW** lors que la configuration de la Radio alors **RTW** sera proposé par defaut._
+      > _Si vous avez par exemple défini **RTW** lors de la configuration de la Radio alors **RTW** sera proposé par defaut._
 * **Bits** : Vous pouvez choisir entre **56-bit** et **80-bit**. Les modèles à molette d'orientation (Tilt) utilisent souvent le **80-bit**.
-  > Si vous avez défini **80-bit** lors que la configuration de la Radio alors **80-bit** sera proposé par defaut et vice-versa.
+  > Si vous avez défini **80-bit** lors de la configuration de la Radio alors **80-bit** sera proposé par defaut et vice-versa.
 * **ID Télécommande (Adresse)** : Un identifiant unique de 24 bits. 
 
-*  **Visualisation :** Cette partie vous permet d'observer le comportement des volets dans votre groupes directement pendant la configuration. Cela vous évite de multiplier les allers-retours avec la page d'accueil pour tester vos réglages.
-   > * Comme dit quelques lignes plus haut, les boutons `haut`, `my` et `bas` sont grisé et inactifs tant qu'au moins un volet n'a pas été ajouté au groupe.
+*  **Visualisation :** Cette partie vous permet d'observer le comportement des équipements de votre groupe directement pendant la configuration. Cela vous évite de multiplier les allers-retours avec la page d'accueil pour tester vos réglages.
+   > * Elle n'apparaît qu'une fois le groupe enregistré, et les boutons `haut`, `my` et `bas` restent alors **grisés** tant qu'aucun équipement n'y a été associé.
    <img width="878" height="102" alt="Copie d&#39;écran_20260304_183851" src="https://github.com/user-attachments/assets/9da61612-2044-4ce3-8b33-29a70ffcfd38" />
  
 
 * **Commandes (Inverser)** : À utiliser si les équipements descendent quand vous appuyez sur "Monter". 
-  > *Note :* Monter n'est pas descendre. Si c'est inversé, votre moteur est mal configuré et vous devriez normalement inverser le sens sur le moteur lui-même. Cette case vous permet toutefois d'enverser le comportement dans l'application.
+  > *Note :* Monter n'est pas descendre. Si c'est inversé, votre moteur est mal configuré et vous devriez normalement inverser le sens sur le moteur lui-même. Cette case vous permet toutefois d'inverser le comportement dans l'application.
 * **Répéter commandes** : Par défaut, l'ordre est envoyé une fois, puis répété une fois. 
-  > *Conseil :* Augmentez cette valeur (jusqu'à 4 max) pour les moteurs à batterie qui "s'endorment" et sont lents à se réveiller. Ne l'augmentez pas inutilement : l'ESP ne peut rien entendre quand il parle !
+  > *Conseil :* Augmentez cette valeur (jusqu'à **7** répétitions) pour les moteurs à batterie qui "s'endorment" et sont lents à se réveiller. Ne l'augmentez pas inutilement : l'ESP ne peut rien entendre quand il parle !
 
 > [!NOTE]
 > Une fois que vous avez cliqué sur le bouton **AJOUTER GROUPE** :  
-> * le bouton est remplacé par **SAUVEGARDER GROUPE**, ce qui vous permettra de modifier les paramettres de votre groupe si vous faites des changements à l'avenir
+> * le bouton est remplacé par **SAUVEGARDER GROUPE**, ce qui vous permettra de modifier les paramètres de votre groupe si vous faites des changements à l'avenir
 > * Le bouton **ASSOCIER UN ÉQUIPEMENT** apparait, nous allons donc pouvoir associer un équipement dans le groupe
 
 
@@ -70,7 +70,7 @@ Pour qu'un moteur réponde au groupe, il doit enregistrer l'adresse du groupe da
 
     <img width="729" src="https://github.com/user-attachments/assets/76237059-b23c-46ad-aaf8-4deb701cb0e0" />
 
-5.  **Validation** : Cliquez sur **APPAIRER AU GROUPE**. Le volet effectue un second "jog" pour confirmer l'enregistrement.
+5.  **Validation** : Cliquez sur **APPAIRER AU GROUPE**. L'équipement effectue un second "jog" pour confirmer l'enregistrement.
 
     <img  alt="Copie d&#39;écran_20260304_195819" src="https://github.com/user-attachments/assets/f3c71b43-9c32-447e-ae4b-5d1b4a4885f5" />
 

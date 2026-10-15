@@ -7,9 +7,7 @@ page couvre le sous-onglet **Radio**, où l'on déclare le câblage puis où l'o
 | **[Journaux Radio](Journaux-Radio)** | Voir en direct les trames reçues : le tableau de bord du diagnostic. |
 | **[Balayage de Fréquence](Balayage-de-Fréquence)** | Mesurer la fréquence réelle d'une télécommande. Outil lancé depuis cette page. |
 
-<p align="center">
-  <img alt="Configuration Radio" src="https://github.com/user-attachments/assets/edcaadef-c328-4997-96a6-1ec81938a141" width="800" />
-</p>
+<img width="100%" height="1296" alt="Capture d&#39;écran_20261014_232206" src="https://github.com/user-attachments/assets/3a7f8522-5f9f-4915-8cfe-2e26dfc9a4b9" />
 
 > [!TIP]
 > **Utilisateurs du boîtier :** si vous avez acheté l'un de mes boîtiers ESPSomfy-RTS prêt à l'emploi, la

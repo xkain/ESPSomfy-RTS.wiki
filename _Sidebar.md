@@ -41,6 +41,7 @@
   * [[Mettre à jour]]
     * [Les fichiers d'une release](Mettre-à-jour#2-les-fichiers-dune-release)
     * [GitHub mise à jour](Mettre-à-jour#3-github-mise-à-jour)
+    * [Passage entre les v2.x.x et la v3](Mettre-à-jour#le-passage-entre-les-v2xx-et-la-v3)
 * **Configurer le Réseau**
   * [[Connexion]]
     * [WI-FI](/xkain/ESPSomfy-RTS/wiki/Connexion#utiliser-une-connexion-wifi)

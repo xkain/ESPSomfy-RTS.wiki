@@ -66,7 +66,7 @@ Cependant, cet utilitaire devient indispensable dans deux situations :
 Dans le cas d'un Factory Reset complet, votre matériel repasse avec les configurations d'usine par défaut (interface en anglais, fuseau horaire Etc/UTC, broches GPIO de la radio non configurées). L'assistant applique alors tous les réglages régionaux (langue française, heure Europe/Paris), injecte la configuration matérielle exacte de votre boîtier (assignation des GPIO pour le module CC1101) et active le module radio.
 
 ### Comment l'utiliser ?
-L'opération est d'une simplicité enfantine : il vous suffit de sélectionner le bon modèl de boîtier et cliquer sur le bouton **DÉMARRER**. L'assistant valide chaque étape, enregistre les paramètres en tâche de fond, puis recharge automatiquement la page. ESPSomfy-RTS est maintenant préconfiguré pour votre boîtier !
+L'opération est d'une simplicité enfantine : il vous suffit de sélectionner le bon modèl de boîtier et cliquer sur le bouton `DÉMARRER`. L'assistant valide chaque étape, enregistre les paramètres en tâche de fond, puis recharge automatiquement la page. ESPSomfy-RTS est maintenant préconfiguré pour votre boîtier !
 
 
 <img width="800px" alt="Capture d&#39;écran_20260528_112324" src="https://github.com/user-attachments/assets/a6c62b2f-a636-442f-8ce8-c953a80967ed" />

@@ -59,12 +59,12 @@ Trois boutons, qui ouvrent chacun une fenêtre.
 
 | Bouton | Ce qu'il écrit |
 | --- | --- |
-| **GitHub mise à jour** | *Mise à jour recommandée (Firmware + LittleFS)* — l'appareil télécharge les deux moitiés depuis GitHub et choisit lui-même les fichiers de votre puce. |
-| **Mise à jour Firmware** | *Mise à jour locale du cœur du système (.bin)* — un fichier depuis votre ordinateur, l'interface web n'est pas touchée. |
-| **Mise à jour LittleFS** | *Mise à jour locale de l'interface web uniquement (.bin)* — l'inverse : l'interface et les langues, sans toucher au firmware. |
+| `GitHub mise à jour` | *Mise à jour recommandée (Firmware + LittleFS)* — l'appareil télécharge les deux moitiés depuis GitHub et choisit lui-même les fichiers de votre puce. |
+| `Mise à jour Firmware` | *Mise à jour locale du cœur du système (.bin)* — un fichier depuis votre ordinateur, l'interface web n'est pas touchée. |
+| `Mise à jour LittleFS` | *Mise à jour locale de l'interface web uniquement (.bin)* — l'inverse : l'interface et les langues, sans toucher au firmware. |
 
 > [!TIP]
-> **GitHub mise à jour** est la bonne réponse dans la très grande majorité des cas : c'est la
+> `GitHub mise à jour` est la bonne réponse dans la très grande majorité des cas : c'est la
 > seule qui garde les deux moitiés en phase.
 
 Le détail de chaque fenêtre, les fichiers publiés par une *release* et le choix de celui qui
@@ -79,8 +79,8 @@ l'écran. Si cela persiste, videz le cache depuis votre navigateur lui-même.
 
 ## 5. Documentation et signalement
 
-* **Documentation** — ouvre ce guide de configuration.
-* **Signaler un problème** — ouvre un formulaire de rapport de bug sur GitHub, pré-rempli.
+* `Documentation` — ouvre ce guide de configuration.
+* `Signaler un problème` — ouvre un formulaire de rapport de bug sur GitHub, pré-rempli.
 
 > [!IMPORTANT]
 > Ce formulaire est réservé aux **bugs du firmware**. Pour une question de configuration ou une

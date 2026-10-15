@@ -24,7 +24,7 @@ Si vous possédez de nombreux volets, l'affichage sur une seule page peut vite d
 
    <img width="800" alt="Onglet Pièces" src="https://github.com/user-attachments/assets/9c047daa-521b-40a2-89e6-f289b31378b3" />
 
-2. Cliquez sur le bouton **AJOUTER PIÈCE**, entrez le nom souhaité, puis validez en cliquant à nouveau sur **AJOUTER PIÈCE**.
+2. Cliquez sur le bouton `AJOUTER PIÈCE`, entrez le nom souhaité, puis validez en cliquant à nouveau sur `AJOUTER PIÈCE`.
 
    <img width="800" alt="Ajout de pièce" src="https://github.com/user-attachments/assets/227a570c-aed5-4636-b3a6-43cd3d65dbc0" />
 
@@ -32,7 +32,7 @@ Si vous possédez de nombreux volets, l'affichage sur une seule page peut vite d
 
 
 > [!NOTE]
-> Une fois la pièce créée, le bouton **AJOUTER PIÈCE** devient **SAUVEGARDER PIÈCE**. Cela vous permet de modifier le nom à tout moment. Une fois l'édition terminée, votre nouvelle pièce apparaît dans la liste.
+> Une fois la pièce créée, le bouton `AJOUTER PIÈCE` devient `SAUVEGARDER PIÈCE`. Cela vous permet de modifier le nom à tout moment. Une fois l'édition terminée, votre nouvelle pièce apparaît dans la liste.
 
 > [!TIP]
 > **Astuce d'organisation :** Vous pouvez réorganiser l'ordre d'affichage de vos pièces très facilement grâce à un système de **Glisser/Déposer** directement dans la liste.

@@ -15,7 +15,7 @@ les atteint tous.
 | | |
 | --- | --- |
 | **Nombre de groupes** | 14 au maximum |
-| **Équipements par groupe** | 32 au maximum |
+| **Équipements par groupe** | 30, soit la totalité de vos équipements |
 | **Commandes disponibles** | **Monter**, **My**, **Descendre** |
 | **Position en pourcentage** | non |
 
@@ -37,24 +37,29 @@ concernés sur le [[Tableau de bord]] alors qu'une seule trame est partie.
 ## 2. Créer un groupe
 
 1. **Accès** : `Somfy` > `Groupes`.
-2. **Ajout** : cliquez sur **AJOUTER GROUPE**, donnez-lui un nom, puis enregistrez.
+2. **Ajout** : cliquez sur `AJOUTER GROUPE`, donnez-lui un nom, puis enregistrez.
 
 > [!IMPORTANT]
-> **Tant que le groupe n'est pas enregistré, la zone de visualisation et le bouton ASSOCIER UN
-> ÉQUIPEMENT ne s'affichent pas.** Il n'y a encore ni adresse ni membre : rien à commander. Ils
-> apparaissent après le premier enregistrement.
+> **Tant que le groupe n'est pas créé, deux choses ne s'affichent pas du tout** — ni grisées, ni
+> inactives : **absentes de la page**.
+>
+> * la zone de visualisation et ses trois boutons **Monter**, **My** et **Descendre** ;
+> * le bouton `ASSOCIER UN ÉQUIPEMENT`.
+>
+> Elles apparaissent au premier enregistrement. Avant lui, le groupe n'a ni adresse ni membre :
+> il n'y a rien à commander et rien à quoi s'associer.
 
 Une fois le groupe enregistré :
 
-* le bouton **AJOUTER GROUPE** devient **SAUVEGARDER GROUPE**, pour vos modifications ultérieures ;
-* le bouton **ASSOCIER UN ÉQUIPEMENT** apparaît.
+* le bouton `AJOUTER GROUPE` devient `SAUVEGARDER GROUPE`, pour vos modifications ultérieures ;
+* le bouton `ASSOCIER UN ÉQUIPEMENT` apparaît.
 
 ## 3. Les paramètres
 
 | Paramètre | Ce qu'il fait |
 | --- | --- |
 | **Nom** | Jusqu'à 20 caractères, n'importe quel caractère imprimable. |
-| **Pièce** | Range le groupe dans une pièce — **Accueil** par défaut. Le filtre par pièce du tableau de bord s'y réfère. |
+| **Pièce** | Range le groupe dans une pièce — **Accueil** par défaut. C'est ce qui alimente le filtre du [[Tableau de bord]] — voir [[Pièces (Rooms)]]. |
 | **Protocole** | **RTS** (standard), **RTW** (marque ASA Motors en Europe) ou **RTV** (variante calée sur 433,92 MHz). |
 | **Bits** | **56-bit** ou **80-bit**. Les moteurs à molette d'orientation utilisent souvent le 80-bit. |
 | **ID Télécommande** | L'adresse 24 bits propre au groupe, celle que les moteurs retiendront. |
@@ -91,16 +96,16 @@ rien bouger.
 L'adresse du groupe doit entrer dans la mémoire de chaque moteur. C'est une opération radio, à
 refaire pour chaque membre.
 
-1. **Lancez l'assistant** avec **ASSOCIER UN ÉQUIPEMENT**.
+1. **Lancez l'assistant** avec `ASSOCIER UN ÉQUIPEMENT`.
 
    <img width="729" src="https://github.com/user-attachments/assets/1fe41172-f621-4269-a066-286c45e12a14" />
 
-2. **Choisissez l'équipement**, puis **SUIVANT**.
+2. **Choisissez l'équipement**, puis `SUIVANT`.
 
    <img width="729" src="https://github.com/user-attachments/assets/f32bc497-cef9-48fa-a9b6-2c9495a3961f" />
 
 3. **Ouvrez la mémoire du moteur** : sur la télécommande individuelle de cet équipement, maintenez
-   le bouton **PROG** au dos jusqu'au va-et-vient du moteur.
+   le bouton `PROG` au dos jusqu'au va-et-vient du moteur.
 
    <img width="729" src="https://github.com/user-attachments/assets/c0811c73-da71-4067-8a8e-9fbe062e3bcc" />
 
@@ -108,7 +113,7 @@ refaire pour chaque membre.
 
    <img width="729" src="https://github.com/user-attachments/assets/76237059-b23c-46ad-aaf8-4deb701cb0e0" />
 
-5. **Validez** avec **APPAIRER AU GROUPE**. Le moteur effectue un second va-et-vient : il vient
+5. **Validez** avec `APPAIRER AU GROUPE`. Le moteur effectue un second va-et-vient : il vient
    d'enregistrer l'adresse.
 
    <img alt="Copie d&#39;écran_20260304_195819" src="https://github.com/user-attachments/assets/f3c71b43-9c32-447e-ae4b-5d1b4a4885f5" />

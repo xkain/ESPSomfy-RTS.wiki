@@ -33,7 +33,7 @@ eux-mêmes.
 
 > [!NOTE]
 > Changer la langue recharge la page immédiatement, le choix est mémorisé
-> dans l'appareil sans avoir besoin de cliquer sur le bouton **Enregistrer**
+> dans l'appareil sans avoir besoin de cliquer sur le bouton `Enregistrer`
 
 ## 3. Réseau et mises à jour
 
@@ -58,13 +58,13 @@ Deux commutateurs.
 
 > [!IMPORTANT]
 > La couleur s'applique à l'écran dès que vous la choisissez, mais elle n'est **pas encore
-> enregistrée**. Sans un clic sur **Enregistrer**, elle revient à la précédente au prochain
+> enregistrée**. Sans un clic sur `Enregistrer`, elle revient à la précédente au prochain
 > chargement de la page.
 
 ## 5. Les deux boutons du bas
 
-* **Redémarrer** — redémarre l'appareil. Les réglages non enregistrés sont perdus.
-* **Enregistrer** — écrit en mémoire tout ce que vous avez modifié sur cette page. Passez les
+* `Redémarrer` — redémarre l'appareil. Les réglages non enregistrés sont perdus.
+* `Enregistrer` — écrit en mémoire tout ce que vous avez modifié sur cette page. Passez les
   options en revue de haut en bas, puis cliquez une seule fois à la fin.
 
 ---

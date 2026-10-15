@@ -25,7 +25,7 @@ L'utilisation de répéteurs augmente le trafic radio. Un usage excessif peut sa
 La procédure est automatisée grâce à la fonction de scan :
 
 1.  **Accès** : Allez dans la section `Somfy` > Onglet `Repeaters`.
-2.  **Lancer le scan** : Cliquez sur le bouton **CHERCHER TÉLÉCOMMANDE** (*Scan Remote*).
+2.  **Lancer le scan** : Cliquez sur le bouton `CHERCHER TÉLÉCOMMANDE` (*Scan Remote*).
 3.  **Capture** : L'assistant s'affiche. Appuyez sur n'importe quel bouton de votre télécommande physique.
 
     <img width="500" src="https://github.com/user-attachments/assets/fdef6143-d291-44ab-aee6-5b74795da43d" />

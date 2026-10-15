@@ -44,7 +44,7 @@ En bas, deux boutons :
 
 * un bouton de **mise à jour**, qui n'apparaît que lorsqu'une version plus récente a été repérée ;
   il ouvre directement la fenêtre de mise à jour GitHub — voir [[Mettre à jour]] ;
-* **Redémarrer**, qui relance l'appareil.
+* `Redémarrer`, qui relance l'appareil.
 
 > [!NOTE]
 > Si la radio est désactivée, la mention **désactivé** s'affiche à côté du groupe **Radio**. Aucune
@@ -154,7 +154,7 @@ Ils ne sont pas les mêmes selon le type de l'équipement.
 | --- | --- |
 | **Ampoule** | présent si l'équipement commande une lumière ; bascule son état. |
 | **Soleil** | présent si l'équipement a un capteur de soleil ; active ou désactive sa prise en compte par le moteur. |
-| **Favori** | ouvre la fenêtre de réglage de [La position My](#la-position-my). |
+| `Favori` | ouvre la fenêtre de réglage de [La position My](#la-position-my). |
 
 > [!NOTE]
 > Les témoins **Vent** et **Soleil** de gauche sont des *états reçus* : ils ne se cliquent pas. Le
@@ -192,7 +192,7 @@ volet.
 
 <img width="500" src="https://github.com/user-attachments/assets/f58119f8-3f76-449a-ab4b-dfe6b4ad0636" />
 
-Ouverte par le bouton **Favori**, ou par un appui long sur **My**. Mêmes curseurs, mais ils ne
+Ouverte par le bouton `Favori`, ou par un appui long sur **My**. Mêmes curseurs, mais ils ne
 commandent rien : ils **enregistrent** la position que le moteur rejoindra ensuite sur un appui
 court sur **My**.
 

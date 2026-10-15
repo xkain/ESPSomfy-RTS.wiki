@@ -16,12 +16,12 @@ Les trois fenêtres se distinguent par les moitiés qu'elles écrivent.
 
 | Fenêtre | Écrit | Source du fichier |
 | --- | --- | --- |
-| **GitHub mise à jour** | les **deux** | téléchargé par l'appareil depuis GitHub |
-| **Mise à jour Firmware** | le firmware seul | un `.bin` depuis votre ordinateur |
-| **Mise à jour LittleFS** | LittleFS seul | un `.bin` depuis votre ordinateur |
+| `GitHub mise à jour` | les **deux** | téléchargé par l'appareil depuis GitHub |
+| `Mise à jour Firmware` | le firmware seul | un `.bin` depuis votre ordinateur |
+| `Mise à jour LittleFS` | LittleFS seul | un `.bin` depuis votre ordinateur |
 
 > [!TIP]
-> Dans la très grande majorité des cas, **GitHub mise à jour** est la bonne réponse : c'est la
+> Dans la très grande majorité des cas, `GitHub mise à jour` est la bonne réponse : c'est la
 > seule qui garde les deux moitiés en phase. Les deux autres servent à rattraper une moitié
 > abîmée, à installer une version que vous avez compilée vous-même, ou à essayer un correctif
 > avant sa publication.
@@ -121,7 +121,7 @@ ensuite.
 
 ### Le passage entre les v2.x.x et la v3
 
-Si la version sélectionnée change de numéro majeur, le bouton **Mettre à jour** se **désactive**
+Si la version sélectionnée change de numéro majeur, le bouton `Mettre à jour` se **désactive**
 et un message rouge explique pourquoi :
 
 > Passage à la v3.0.0 impossible en raison d'un changement majeur de la table de partition.
@@ -135,7 +135,7 @@ table de partition, et elle ne s'installe que par USB.
 ### Avant de lancer
 
 > [!IMPORTANT]
-> La fenêtre propose un bouton **Sauvegarde de la configuration**, qui télécharge un fichier
+> La fenêtre propose un bouton `Sauvegarde de la configuration`, qui télécharge un fichier
 > `.backup` dans votre navigateur. Prenez-le. Une mise à jour conserve normalement la
 > configuration, mais c'est la seule précaution qui ne coûte rien.
 
@@ -170,7 +170,7 @@ pas un fichier binaire LittleFS valide.*
 
 ## 6. Après une mise à jour
 
-Videz le cache du navigateur — le bouton **Vider le cache** de l'onglet [[Firmware]], ou le cache
+Videz le cache du navigateur — le bouton `Vider le cache` de l'onglet [[Firmware]], ou le cache
 de votre navigateur lui-même si l'affichage reste bizarre. Sans cela, le navigateur peut continuer
 de servir l'ancienne interface par-dessus le nouveau firmware.
 

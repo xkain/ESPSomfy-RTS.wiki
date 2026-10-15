@@ -45,7 +45,7 @@ la protection, et c'est le réglage le plus important de cette page.
 
 ## 3. Enregistrer
 
-Le bouton **Enregistrer** en bas de page applique la protection. Une fenêtre de confirmation
+Le bouton `Enregistrer` en bas de page applique la protection. Une fenêtre de confirmation
 s'affiche ensuite.
 
 > [!IMPORTANT]

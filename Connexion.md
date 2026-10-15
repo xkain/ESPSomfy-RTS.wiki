@@ -8,7 +8,8 @@ Cette page couvre le sous-onglet **Connexion**, décrit dans l'ordre où les ré
 > Ethernet RJ45 câblé, branchez le câble maintenant : ce sera plus simple ensuite.
 
 ---
-<img width="1600" alt="Capture d’écran 2026-05-21 à 15 19 34" src="https://github.com/user-attachments/assets/baf32266-3e04-4b60-88b9-42fe3471edb8" />
+
+<img width="100%" src="https://github.com/user-attachments/assets/54c13725-41c1-4527-97d1-bad4e6bc8155" />
 
 ## 1. Le bloc d'informations (en haut)
 
@@ -187,12 +188,12 @@ broches retenues.
 3. Le bouton `ENREGISTRER` de la fenêtre **se dégrise** alors.
 4. **Cliquez-le** pour écrire la configuration et redémarrer l'interface réseau.
 
-<img height="500" src="https://github.com/user-attachments/assets/8a170778-f229-4c4d-b836-60d4f3778af3" />
+   <img width="600" src="https://github.com/user-attachments/assets/ca362b9f-17eb-4e46-b0a2-917cacea50f2" />
 
 Une fois validé, l'appareil tente la connexion par le câble. Vous suivez le résultat dans le
 bloc d'informations en haut de ce même onglet, qui affiche désormais `Statut:` et `Vitesse:`.
 
-<img height="500" src="https://github.com/user-attachments/assets/41b0b377-e56e-4433-bc3c-0e43b5546bda" />
+<img width="600" src="https://github.com/user-attachments/assets/b09ea05f-f097-4e1d-afdf-6c1fbb88cd9f" />
 
 ### d. L'adresse IP n'est plus la même
 

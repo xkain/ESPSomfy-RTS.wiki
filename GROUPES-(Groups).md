@@ -1,89 +1,141 @@
-ESPSomfy-RTS permet de créer des groupes d'équipements. Contrairement à une exécution séquentielle (un équipement après l'autre), cette fonctionnalité utilise une **adresse radio unique** partagée pour une synchronisation parfaite.
+Un groupe commande plusieurs équipements **en une seule émission radio**, sur une adresse qui lui
+est propre. Ce n'est pas une boucle qui envoie l'ordre à chacun l'un après l'autre : les moteurs
+reçoivent la même trame au même instant et démarrent ensemble.
+
+---
 
 <img width="100%" src="https://github.com/user-attachments/assets/b00222df-bf72-4b75-9520-d9d95111085d" />
 
-### Caractéristiques techniques
+## 1. Ce qu'un groupe fait, et ce qu'il ne fait pas
 
-* **Capacité** : Vous pouvez créer jusqu'à **14 Groupes**.
-* **Synchronisation native** : Une seule commande est diffusée. Tous les moteurs reçoivent l'ordre simultanément et démarrent en même temps.
-* **Performance radio** : Réduit considérablement le trafic sur la fréquence 433.xxMHz, évitant les collisions de signaux.
-* **Limitation technique** : Les groupes ne supportent pas le positionnement en pourcentage (%). En raison des différences de timing entre chaque moteur, les commandes sont limitées à **MONTER**, **DESCENDRE** et **STOP (MY)**.
+Un groupe possède sa propre **adresse de télécommande**, exactement comme une télécommande
+physique. Chaque moteur membre enregistre cette adresse dans sa mémoire ; ensuite, une seule trame
+les atteint tous.
 
-
-
-### Ajouter et Éditer un Groupe
-
-La gestion des groupes est identique à celle des équipements individuels :
-
-1.  **Accès** : `Somfy` > `Groupes`.
-2.  **Ajout** : Cliquez sur le bouton **Ajouter Groupe**. 
-    > * *Note : Vous devez enregistrer le groupe avec un nom avant de pouvoir l'appairer.*
-    > * Tant que le groupe n'est pas enregistré, les boutons `haut`, `my`, `bas` et le bouton **ASSOCIER UN ÉQUIPEMENT** ne sont **pas affichés** : il n'y a encore rien à commander.
-
-
-###  Paramètres du Groupe
-
-* **Nom** : Identifiant du Groupe (ex: *Groupe Salon*). Limité à **20 caractères**. Vous pouvez utiliser n'importe quel caractère imprimable.
-* **Pièce** : Permet d'assigner le Groupe à une zone (par défaut : **Accueil**).
-* **Protocole** : Généralement **RTS** (56-bit). Vous avez néanmoins le choix d'utiliser `RTW`, `RTV`.
-    * **RTS** : Protocole standard.
-    * **RTW** : Ce protocole est apparu en Europe sous la marque ASA Motors.
-    * **RTV** : Variante du protocole où les moteurs sont marqués pour fonctionner à **433.92 MHz**.
-      > _Si vous avez par exemple défini **RTW** lors de la configuration de la Radio alors **RTW** sera proposé par defaut._
-* **Bits** : Vous pouvez choisir entre **56-bit** et **80-bit**. Les modèles à molette d'orientation (Tilt) utilisent souvent le **80-bit**.
-  > Si vous avez défini **80-bit** lors de la configuration de la Radio alors **80-bit** sera proposé par defaut et vice-versa.
-* **ID Télécommande (Adresse)** : Un identifiant unique de 24 bits. 
-
-*  **Visualisation :** Cette partie vous permet d'observer le comportement des équipements de votre groupe directement pendant la configuration. Cela vous évite de multiplier les allers-retours avec la page d'accueil pour tester vos réglages.
-   > * Elle n'apparaît qu'une fois le groupe enregistré, et les boutons `haut`, `my` et `bas` restent alors **grisés** tant qu'aucun équipement n'y a été associé.
-   <img width="878" height="102" alt="Copie d&#39;écran_20260304_183851" src="https://github.com/user-attachments/assets/9da61612-2044-4ce3-8b33-29a70ffcfd38" />
- 
-
-* **Commandes (Inverser)** : À utiliser si les équipements descendent quand vous appuyez sur "Monter". 
-  > *Note :* Monter n'est pas descendre. Si c'est inversé, votre moteur est mal configuré et vous devriez normalement inverser le sens sur le moteur lui-même. Cette case vous permet toutefois d'inverser le comportement dans l'application.
-* **Répéter commandes** : Par défaut, l'ordre est envoyé une fois, puis répété une fois. 
-  > *Conseil :* Augmentez cette valeur (jusqu'à **7** répétitions) pour les moteurs à batterie qui "s'endorment" et sont lents à se réveiller. Ne l'augmentez pas inutilement : l'ESP ne peut rien entendre quand il parle !
+| | |
+| --- | --- |
+| **Nombre de groupes** | 14 au maximum |
+| **Équipements par groupe** | 32 au maximum |
+| **Commandes disponibles** | **Monter**, **My**, **Descendre** |
+| **Position en pourcentage** | non |
 
 > [!NOTE]
-> Une fois que vous avez cliqué sur le bouton **AJOUTER GROUPE** :  
-> * le bouton est remplacé par **SAUVEGARDER GROUPE**, ce qui vous permettra de modifier les paramètres de votre groupe si vous faites des changements à l'avenir
-> * Le bouton **ASSOCIER UN ÉQUIPEMENT** apparait, nous allons donc pouvoir associer un équipement dans le groupe
+> **Pourquoi pas de pourcentage ?** Atteindre une position intermédiaire suppose de chronométrer
+> la course du moteur, puis de l'arrêter. Les moteurs d'un groupe n'ont ni la même course ni la
+> même vitesse : un arrêt commun les laisserait à des hauteurs différentes. Le groupe s'en tient
+> donc aux trois ordres qui ne dépendent d'aucun minutage.
 
+Après l'émission, l'appareil met à jour la position de **chaque membre** dans son suivi interne,
+sans émettre quoi que ce soit de plus. C'est ce qui fait bouger les cartes des équipements
+concernés sur le [[Tableau de bord]] alors qu'une seule trame est partie.
 
-### Associer équipement au Groupe
+> [!TIP]
+> L'économie radio n'est pas un détail. Dix équipements commandés individuellement, c'est dix
+> trames et leurs répétitions sur la même fréquence, avec le risque que certaines se télescopent.
+> Un groupe, c'est une trame.
 
-Pour qu'un moteur réponde au groupe, il doit enregistrer l'adresse du groupe dans sa mémoire. Répétez ces étapes pour chaque moteur membre :
+## 2. Créer un groupe
 
-1.  **Lancer l'assistant** : Cliquez sur **ASSOCIER UN ÉQUIPEMENT**.
+1. **Accès** : `Somfy` > `Groupes`.
+2. **Ajout** : cliquez sur **AJOUTER GROUPE**, donnez-lui un nom, puis enregistrez.
 
-    <img width="729" src="https://github.com/user-attachments/assets/1fe41172-f621-4269-a066-286c45e12a14" />
+> [!IMPORTANT]
+> **Tant que le groupe n'est pas enregistré, la zone de visualisation et le bouton ASSOCIER UN
+> ÉQUIPEMENT ne s'affichent pas.** Il n'y a encore ni adresse ni membre : rien à commander. Ils
+> apparaissent après le premier enregistrement.
 
-2.  **Sélection** : Choisissez l'équipement à intégrer au groupe puis cliquez sur **SUIVANT**.
-    
-    <img width="729" src="https://github.com/user-attachments/assets/f32bc497-cef9-48fa-a9b6-2c9495a3961f" />
+Une fois le groupe enregistré :
 
-3.  **Ouvrir la mémoire** : Prenez la télécommande individuelle de l'équipement et appuyez sur le bouton **PROG** (au dos) jusqu'au va-et-vient (jog) de l'équipement.
+* le bouton **AJOUTER GROUPE** devient **SAUVEGARDER GROUPE**, pour vos modifications ultérieures ;
+* le bouton **ASSOCIER UN ÉQUIPEMENT** apparaît.
 
-    <img width="729" src="https://github.com/user-attachments/assets/c0811c73-da71-4067-8a8e-9fbe062e3bcc" />
+## 3. Les paramètres
 
-4.  **Confirmation** : Un popup vous demande de confirmer si l'équipement a bien effectué son mouvement.
+| Paramètre | Ce qu'il fait |
+| --- | --- |
+| **Nom** | Jusqu'à 20 caractères, n'importe quel caractère imprimable. |
+| **Pièce** | Range le groupe dans une pièce — **Accueil** par défaut. Le filtre par pièce du tableau de bord s'y réfère. |
+| **Protocole** | **RTS** (standard), **RTW** (marque ASA Motors en Europe) ou **RTV** (variante calée sur 433,92 MHz). |
+| **Bits** | **56-bit** ou **80-bit**. Les moteurs à molette d'orientation utilisent souvent le 80-bit. |
+| **ID Télécommande** | L'adresse 24 bits propre au groupe, celle que les moteurs retiendront. |
+| **Commandes (Inverser)** | Si le groupe descend quand vous demandez de monter. |
+| **Répéter commandes** | De **aucune répétition** à **7 fois**. Une répétition par défaut. |
 
-    <img width="729" src="https://github.com/user-attachments/assets/76237059-b23c-46ad-aaf8-4deb701cb0e0" />
+> [!NOTE]
+> **Protocole** et **Bits** reprennent par défaut ce que vous avez choisi dans
+> [[Configurer la Radio]]. Si vous y avez réglé RTW et 80-bit, un nouveau groupe arrive en RTW
+> 80-bit.
 
-5.  **Validation** : Cliquez sur **APPAIRER AU GROUPE**. L'équipement effectue un second "jog" pour confirmer l'enregistrement.
+> [!TIP]
+> **Inverser les commandes est un pansement.** Si un moteur descend quand on lui dit de monter,
+> c'est son propre sens qui est à corriger, sur le moteur. La case existe pour les cas où ce n'est
+> pas possible.
 
-    <img  alt="Copie d&#39;écran_20260304_195819" src="https://github.com/user-attachments/assets/f3c71b43-9c32-447e-ae4b-5d1b4a4885f5" />
+> [!IMPORTANT]
+> **N'augmentez la répétition que si vous en avez besoin** — typiquement un moteur à batterie, lent
+> à se réveiller. Pendant qu'il émet, l'appareil n'écoute pas : chaque répétition inutile est du
+> temps d'écoute perdu.
 
-6.  **Finalisation** : Confirmez une dernière fois dans le popup final.
+### La zone de visualisation
 
-    <img width="768" src="https://github.com/user-attachments/assets/39bfa784-d590-401d-bd87-fafd137fc612" />
+<img width="878" height="102" alt="Copie d&#39;écran_20260304_183851" src="https://github.com/user-attachments/assets/9da61612-2044-4ce3-8b33-29a70ffcfd38" />
 
-Félicitations ! Vous avez un équipement dans votre groupe et les boutons de commande sont désormais actifs.
+Trois boutons pour essayer le groupe sans quitter la page de configuration, ce qui évite les
+allers-retours avec le tableau de bord.
+
+Ils restent **grisés** tant qu'aucun équipement n'est associé : sans membre, la trame ne ferait
+rien bouger.
+
+## 4. Associer un équipement
+
+L'adresse du groupe doit entrer dans la mémoire de chaque moteur. C'est une opération radio, à
+refaire pour chaque membre.
+
+1. **Lancez l'assistant** avec **ASSOCIER UN ÉQUIPEMENT**.
+
+   <img width="729" src="https://github.com/user-attachments/assets/1fe41172-f621-4269-a066-286c45e12a14" />
+
+2. **Choisissez l'équipement**, puis **SUIVANT**.
+
+   <img width="729" src="https://github.com/user-attachments/assets/f32bc497-cef9-48fa-a9b6-2c9495a3961f" />
+
+3. **Ouvrez la mémoire du moteur** : sur la télécommande individuelle de cet équipement, maintenez
+   le bouton **PROG** au dos jusqu'au va-et-vient du moteur.
+
+   <img width="729" src="https://github.com/user-attachments/assets/c0811c73-da71-4067-8a8e-9fbe062e3bcc" />
+
+4. **Confirmez** que le mouvement a bien eu lieu.
+
+   <img width="729" src="https://github.com/user-attachments/assets/76237059-b23c-46ad-aaf8-4deb701cb0e0" />
+
+5. **Validez** avec **APPAIRER AU GROUPE**. Le moteur effectue un second va-et-vient : il vient
+   d'enregistrer l'adresse.
+
+   <img alt="Copie d&#39;écran_20260304_195819" src="https://github.com/user-attachments/assets/f3c71b43-9c32-447e-ae4b-5d1b4a4885f5" />
+
+6. **Confirmez** une dernière fois.
+
+   <img width="768" src="https://github.com/user-attachments/assets/39bfa784-d590-401d-bd87-fafd137fc612" />
+
+L'équipement apparaît dans la liste des membres, et les boutons de visualisation s'activent.
 
 <img width="881" height="397" alt="Copie d&#39;écran_20260304_195835" src="https://github.com/user-attachments/assets/d49af573-dd06-424b-af71-c9d073667bb8" />
 
+## 5. Retirer un équipement
 
-> [!TIP]  
-> * Puisque l'adresse du groupe est physiquement enregistrée dans la mémoire du moteur, sa suppression nécessite une procédure de "désassociation" radio.
-> * Pour retirer un équipement du groupe, cliquez sur la **croix rouge** dans la liste des équipements associés et suivez le même processus.
-> * Cette étape est indispensable pour que le moteur "oublie" l'adresse du groupe et ne réponde plus aux commandes collectives.
+La **croix rouge** en face d'un membre, dans la liste des équipements associés. L'assistant
+redéroule la même procédure radio, en sens inverse.
+
+> [!IMPORTANT]
+> **Ce retrait n'est pas qu'un réglage.** L'adresse du groupe est écrite dans la mémoire du moteur,
+> pas dans l'appareil : sans cette procédure, le moteur continuerait de répondre aux commandes du
+> groupe même après avoir disparu de la liste. Ne supprimez donc pas un groupe avant d'en avoir
+> retiré ses membres — sinon il faudra recréer un groupe à la même adresse pour les détacher.
+
+---
+
+## Étape suivante
+
+* [[EQUIPEMENTS]] — créer un équipement et l'appairer à son moteur.
+* [[Tableau de bord]] — la carte de groupe, et le filtre par pièce.
+* [[Pièces (Rooms)]] — ranger groupes et équipements.

@@ -7,9 +7,7 @@ On l'ouvre depuis le sous-onglet **Radio**, avec le bouton **`SCANNER`**. Une fe
 **Balayage Radio** s'affiche : *« Analysez les fréquences environnantes pour identifier et
 configurer vos équipements radio. »*
 
-<p align="center">
-<img width="500" alt="Interface du Scanner Radio" src="https://github.com/user-attachments/assets/e03c593b-bb81-438b-bfe9-947c40b8a65d" />
-</p>
+<img width="100%" alt="Interface du Scanner Radio" src="https://github.com/user-attachments/assets/476cee7d-cdc9-46a2-ab4a-2441591435c8" />
 
 ---
 

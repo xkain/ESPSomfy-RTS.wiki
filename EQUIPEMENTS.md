@@ -1,7 +1,6 @@
 Commencez par cliquer sur le Bouton **AJOUTER ÉQUIPEMENT** cela vous permettra d'accéder à la page de création d'une "identité numérique" pour votre appareil. Pour que le système fonctionne parfaitement et reste synchronisé avec vos télécommandes physiques, il a besoin de connaître les caractéristiques techniques de votre moteur (Nom, Type, temps de course, type de protocole, etc.).
 
-<img width="1200" alt="Capture d’écran 2026-05-20 à 11 24 23" src="https://github.com/user-attachments/assets/c1731102-23e0-4d06-bc6d-17cfaeede0be" />
-
+<img width="100%" src="https://github.com/user-attachments/assets/ac1bee4e-9fb2-4b01-b38f-bd06978df882" />
 
 ### Caractéristiques Techniques
 * **Capacité** : ESPSomfy-RTS peut gérer jusqu'à **30 moteurs**.
@@ -64,7 +63,7 @@ Chaque équipement possède des paramètres spécifiques qui permettent d'ajuste
 
 Cette partie vous permet d'observer le comportement de l'équipement directement pendant sa configuration. Cela vous évite de multiplier les allers-retours avec la page d'accueil pour tester vos réglages.
 
-<img height="101" alt="Copie d&#39;écran_20260520_110837" src="https://github.com/user-attachments/assets/58a44f58-7725-4176-a9cf-632b8b26840d" />
+<img height="101" src="https://github.com/user-attachments/assets/58a44f58-7725-4176-a9cf-632b8b26840d" />
 
 
 > [!NOTE]
@@ -108,7 +107,7 @@ Ces valeurs s'expriment en **millisecondes** (1s = 1000ms). C'est le secret d'un
 
 * **Capteur Lumière** : Cette option apparait seulement si le type est **Garage**, Une icône "Ampoule" apparaîtra sur l'écran d'accueil pour activer/désactiver la fonction. 
 
-   <img width="463" height="186" alt="Copie d&#39;écran_20260302_180334" src="https://github.com/user-attachments/assets/ed4c5cea-ee0b-422b-a204-35f459f5f56a" />
+   <img width="463" src="https://github.com/user-attachments/assets/ed4c5cea-ee0b-422b-a204-35f459f5f56a" />
 
    _Note : Pour que cela fonctionne, un capteur physique doit être lié au moteur._
 
@@ -164,11 +163,11 @@ L'appairage consiste à enregistrer l'adresse de votre ESPSomfy-RTS dans la mém
 4.  **Valider Enregistrement** : Cliquez sur le bouton **APPAIRAGE RÉUSSI**, l'assistant se fermera de lui-même, le bouton **APPAIRER** est devenu **DÉSAPPAIRER**
 
 
-<img width="33%" alt="Copie d&#39;écran_20260520_093333" src="https://github.com/user-attachments/assets/4803ab5c-43ac-4d44-a59c-f5ff98635e23" />
+<img width="33%" src="https://github.com/user-attachments/assets/4803ab5c-43ac-4d44-a59c-f5ff98635e23" />
 
-<img width="33%" alt="Copie d&#39;écran_20260520_093404" src="https://github.com/user-attachments/assets/ee10d254-ef84-43a4-b610-ca4d0299e0a8" />
+<img width="33%" src="https://github.com/user-attachments/assets/ee10d254-ef84-43a4-b610-ca4d0299e0a8" />
 
-<img width="33%" alt="Copie d&#39;écran_20260520_093415" src="https://github.com/user-attachments/assets/db5520ed-7f4c-4954-8820-cf1f7e42f953" />
+<img width="33%" src="https://github.com/user-attachments/assets/db5520ed-7f4c-4954-8820-cf1f7e42f953" />
 
 ### Le Mode Expert (Nouveauté v2.5.2)
 
@@ -179,7 +178,7 @@ Le Mode Expert, activable d'un simple clic via le commutateur (switch) en haut d
 > [!TIP]
 >Ce mode est idéal pour les installations denses : il fait gagner un temps précieux en évitant les allers-retours dans les menus de l'assistant standard.
 
-<img width="400" alt="Copie d&#39;écran_20260520_095900" src="https://github.com/user-attachments/assets/27953a13-623b-4488-840b-3b44433dd445" />
+<img width="400" src="https://github.com/user-attachments/assets/27953a13-623b-4488-840b-3b44433dd445" />
 
 
 
@@ -253,5 +252,5 @@ L'ESPSomfy-RTS vous permet de modifier manuellement le "Rolling Code" d'un équi
 > * **Conseil :** Vous pouvez cliquer sur le bouton **DÉFINIR CODE** juste pour satisfaire votre curiosité et voir la valeur actuelle, mais ne modifiez rien à moins de savoir exactement ce que vous faites. L'application veille sur vous, mais elle ne peut pas empêcher une erreur de saisie manuelle !
 
 
-<img width="828" height="694" alt="Copie d&#39;écran_20260520_113445" src="https://github.com/user-attachments/assets/966a95fe-166c-404e-8d89-fe45996f2165" />
+<img width="800" src="https://github.com/user-attachments/assets/966a95fe-166c-404e-8d89-fe45996f2165" />
 

@@ -1,7 +1,7 @@
 Le sous-onglet **Journaux** (`Radio → Journaux`) affiche en direct les trames radio reçues. C'est
 l'outil de diagnostic central : tant qu'une télécommande n'apparaît pas ici, rien ne fonctionnera.
 
-<img alt="Journaux radio" src="https://github.com/user-attachments/assets/eca7dca1-e49f-498b-947e-ea53e9f91dec" />
+<img width="100%" alt="Journaux radio" src="https://github.com/user-attachments/assets/4b8438c7-721c-4ae5-82be-9e2f318a5009" />
 
 Les trames les plus récentes s'affichent **en haut** de la liste. Chaque pression sur une
 télécommande d'origine génère une ligne.

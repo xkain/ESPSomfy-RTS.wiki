@@ -44,11 +44,16 @@
 * **Configurer Somfy**
   * [[Pièces (Rooms)]]
   * [[EQUIPEMENTS]]
-    * [Appairage (Pairing)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#2-appairage-pairing)
-    * [Liaison télécommande (Link Remote)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#3-liaison-de-télécommande-link-remote)
-    * [Liaison des Capteurs (Linking Sensors)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#4-liaison-des-capteurs-linking-sensors)
-    * [Définir Code (Rolling Code)](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#5-définir-code-rolling-code)
-  * [[GROUPES (Groups)]] 
+    * [Les temps de course](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#3-les-temps-de-course)
+    * [Appairer le moteur](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#5-appairer-le-moteur)
+    * [Lier vos télécommandes](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#6-lier-vos-télécommandes-physiques)
+    * [Lier un capteur](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#7-lier-un-capteur)
+    * [Définir le code tournant](/xkain/ESPSomfy-RTS/wiki/EQUIPEMENTS#8-définir-le-code-tournant)
+  * [[GROUPES (Groups)]]
+    * [Créer un groupe](/xkain/ESPSomfy-RTS/wiki/GROUPES-(Groups)#2-créer-un-groupe)
+    * [Les paramètres](/xkain/ESPSomfy-RTS/wiki/GROUPES-(Groups)#3-les-paramètres)
+    * [Associer un équipement](/xkain/ESPSomfy-RTS/wiki/GROUPES-(Groups)#4-associer-un-équipement)
+    * [Retirer un équipement](/xkain/ESPSomfy-RTS/wiki/GROUPES-(Groups)#5-retirer-un-équipement)
   * [[RÉPÉTEUR (Repeaters)]]
   * [[TÉLÉCOMMANDE VIRTUELLE(Virtual Remote)]]
 * **Configurer la Radio**

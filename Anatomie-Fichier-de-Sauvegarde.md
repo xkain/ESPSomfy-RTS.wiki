@@ -188,7 +188,7 @@ depuis l'interface — voir la note plus haut). Longueur totale : **276 octets**
 | Longueur de trame | 3 | 56 ou 80 bits | 2+ |
 | Temps de montée | 10 | En ms | 1+ |
 | Temps de descente | 10 | En ms | 1+ |
-| Temps d'inclinaison | 10 | En ms — voir [Temps de course et Inclinaison](EQUIPEMENTS#temps-de-course-et-inclinaison-motor-timing) | 1+ |
+| Temps d'inclinaison | 10 | En ms — voir [Les temps de course](EQUIPEMENTS#3-les-temps-de-course) | 1+ |
 | Pas (Step Size) | 5 | 1 à 1000 | 6+ |
 | Télécommande liée 1 à 5 | 10 chacune | Adresse de la télécommande | 1+ |
 | Télécommande liée 6 et 7 | 10 chacune | | 5+ |
@@ -224,7 +224,7 @@ observées dans un fichier sont donc des sommes : `131` = `0x80 | 0x02 | 0x01`.
 | `0x40` | Lighted | Dernier état de la sortie lumière |
 | `0x80` | SimMy | La position My est simulée par le firmware |
 
-Voir [Liaison des Capteurs](EQUIPEMENTS#4-liaison-des-capteurs-linking-sensors).
+Voir [Lier un capteur](EQUIPEMENTS#7-lier-un-capteur).
 
 ### Types d'équipement
 

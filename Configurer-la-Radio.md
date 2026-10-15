@@ -317,7 +317,7 @@ seul. La méthode consiste maintenant à **ne faire varier qu'un seul paramètre
   qui en faisait fonctionner six.
 * **Ré-appairer les équipements récalcitrants** à la fréquence que vous avez retenue, depuis la
   [[télécommande virtuelle|TÉLÉCOMMANDE VIRTUELLE(Virtual Remote)]] ou l'
-  [appairage](EQUIPEMENTS#2-appairage-pairing). Le moteur apprend alors à écouter l'appareil
+  [appairage](EQUIPEMENTS#5-appairer-le-moteur). Le moteur apprend alors à écouter l'appareil
   directement, et l'écart avec sa télécommande d'origine n'a plus d'importance.
 
 > [!TIP]

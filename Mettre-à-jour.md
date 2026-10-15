@@ -31,7 +31,7 @@ Les trois fenêtres se distinguent par les moitiés qu'elles écrivent.
 Une *release* publie **treize fichiers**, en trois familles. Les tailles ci-dessous sont celles
 de la v2.6.0, à titre d'ordre de grandeur.
 
-### Le firmware, une variante par puce
+### Le firmware, une variante par modèle d'ESP32
 
 | Fichier | Pour |
 | --- | --- |
@@ -44,13 +44,13 @@ de la v2.6.0, à titre d'ordre de grandeur.
 
 Environ 1,1 à 1,3 Mo chacun. **C'est le fichier que réclame la fenêtre Mise à jour Firmware.**
 
-### L'interface, un seul fichier pour toutes les puces
+### L'interface, un seul fichier pour tous les ESP32
 
 | Fichier | Pour |
 | --- | --- |
-| `SomfyController.littlefs.bin` | toutes les puces, sans distinction |
+| `SomfyController.littlefs.bin` | tous les ESP32, sans distinction |
 
-Environ 1,4 Mo. Il ne porte **pas** de nom de puce, et ce n'est pas un oubli : cette partition ne
+Environ 1,4 Mo. Il ne porte **pas** de nom de modèle, et ce n'est pas un oubli : cette partition ne
 contient que des fichiers — pages, scripts, images, langues — et aucun code compilé pour un
 processeur donné. C'est aussi pourquoi la fenêtre LittleFS ne vous demande pas quel modèle vous
 avez. **C'est le fichier que réclame la fenêtre Mise à jour LittleFS.**
@@ -59,7 +59,7 @@ avez. **C'est le fichier que réclame la fenêtre Mise à jour LittleFS.**
 
 | Fichier | Pour |
 | --- | --- |
-| `SomfyController.onboard.<puce>.bin.zip` | une variante par puce, les six mêmes que ci-dessus |
+| `SomfyController.onboard.<modèle>.bin.zip` | une variante par modèle, les six mêmes que ci-dessus |
 
 Environ 0,9 Mo compressé. Cette image contient **tout** : le chargeur d'amorçage, la **table de
 partition**, le firmware et LittleFS. C'est la seule qui remplace la table de partition, et donc
@@ -83,9 +83,9 @@ traducteur.
 
 ### L'appareil choisit son fichier lui-même
 
-Vous ne désignez pas de fichier : l'appareil interroge sa propre puce et en déduit le nom.
+Vous ne désignez pas de fichier : l'appareil lit le modèle de son ESP32 et en déduit le nom.
 
-| Puce détectée | Critère | Fichier retenu |
+| ESP32 détecté | Critère | Fichier retenu |
 | --- | --- | --- |
 | ESP32-S3 | flash ≥ 8 Mo | `esp32s3_8mb` |
 | ESP32-S3 | sinon | `esp32s3_4mb` |
@@ -110,14 +110,14 @@ l'alimentation.** À la fin, l'appareil redémarre.
 ### Pourquoi une version peut manquer dans la liste
 
 La liste n'est pas celle des *releases* brutes de GitHub. Pour chaque version, l'appareil lit la
-**liste des noms de fichiers** publiés et en déduit les puces couvertes. Deux filtres s'appliquent
+**liste des noms de fichiers** publiés et en déduit les modèles couverts. Deux filtres s'appliquent
 ensuite.
 
-* **Le firmware de votre puce doit être publié dans cette version.** Si son nom n'y figure pas, la
+* **Le firmware de votre ESP32 doit être publié dans cette version.** Si son nom n'y figure pas, la
   version ne vous est pas proposée — et c'est heureux.
 * **Seules les cinq dernières *releases* sont consultées.** L'appareil n'en demande pas plus à
-  GitHub : une version plus ancienne que ces cinq-là n'apparaîtra jamais, quelle que soit votre
-  puce.
+  GitHub : une version plus ancienne que ces cinq-là n'apparaîtra jamais, quel que soit votre
+  ESP32.
 
 ### Le passage entre les v2.x.x et la v3
 
@@ -143,7 +143,7 @@ table de partition, et elle ne s'installe que par USB.
 
 <img height="500" alt="Mise à jour manuelle du firmware" src="https://github.com/user-attachments/assets/f7f5df90-a36e-45cb-98c4-ee6979695b83" />
 
-Installe un `SomfyController.ino.<puce>.bin` que vous avez déjà sur votre ordinateur. **Le cœur du
+Installe un `SomfyController.ino.<modèle>.bin` que vous avez déjà sur votre ordinateur. **Le cœur du
 système seul** : l'interface web n'est pas touchée.
 
 La fenêtre contrôle le **nom** du fichier avant de l'envoyer. Un nom qui ne contient pas `.ino.`
@@ -151,7 +151,7 @@ ou qui ne finit pas par `.bin` est refusé, avec le message *Ce fichier n'est pa
 binaire de firmware valide.* Vous ne pouvez donc pas vous tromper de moitié.
 
 > [!WARNING]
-> Ce contrôle porte sur le nom, **pas sur la puce**. Un binaire destiné à une autre puce porte un
+> Ce contrôle porte sur le nom, **pas sur le modèle**. Un binaire destiné à un autre ESP32 porte un
 > nom parfaitement valide et sera accepté : l'appareil devient alors muet et il faut le reflasher
 > par USB. Vérifiez vous-même que la fin du nom correspond à la ligne **Puce** du relevé d'état.
 

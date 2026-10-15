@@ -96,7 +96,7 @@ parle au chargeur d'amorçage de l'ESP32 par Web Serial — exactement ce que fe
 commande, sans ligne de commande.
 
 Deux raisons de le préférer : **rien à installer** sur votre ordinateur — ni Python, ni `esptool`,
-ni l'IDE Arduino — et la même procédure sous Windows, macOS et Linux. C'est aussi pourquoi l'image
+ni PlatformIO — et la même procédure sous Windows, macOS et Linux. C'est aussi pourquoi l'image
 `onboard` est publiée en **un seul fichier** : le chargeur d'amorçage, la table de partition, le
 firmware et l'interface y sont déjà fusionnés à leurs adresses respectives, si bien que l'outil
 n'a rien à savoir du projet pour l'installer correctement.

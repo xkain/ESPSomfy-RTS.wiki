@@ -9,7 +9,7 @@ Le **paramétrage** du courtier (adresse, port, identifiants) se fait dans l'int
 
 ESPSomfy-RTS publie des attributs sur votre broker MQTT et s'abonne à des sujets (topics) qui vous permettent de contrôler les volets. Pour activer votre broker, connectez-le dans les pages de configuration sous la section MQTT. Cela lancera le rapport d'état des volets vers votre broker sous le sujet que vous avez assigné.
 
-<img width="100%" height="731" src="https://github.com/user-attachments/assets/eef86440-13ab-4285-8763-f5bb79046dcf" />
+<img width="100%" src="https://github.com/user-attachments/assets/eef86440-13ab-4285-8763-f5bb79046dcf" />
 
 # Sujets publiés (Published Topics)
 ESPSomfy RTS publie les informations relatives aux volets et aux groupes configurés dans une arborescence hiérarchique de sujets. Tous les sujets ESPSomfy RTS sont publiés sous un sujet racine (root topic) que vous définissez dans la configuration.
@@ -121,7 +121,7 @@ ESPSomfy RTS prend en charge l'auto-découverte MQTT. Cependant, si vous utilise
 2. Cochez l'option **Publier découverte**.
 3. Renseignez le **sujet racine de découverte** (root discovery topic) dans le champ prévu à cet effet.
 
-<img width="100%" height="731" alt="Capture d&#39;écran_20261014_231259" src="https://github.com/user-attachments/assets/397d9a98-61a3-4d3b-adc2-c720075a65fb" />
+<img width="100%" alt="Capture d&#39;écran_20261014_231259" src="https://github.com/user-attachments/assets/397d9a98-61a3-4d3b-adc2-c720075a65fb" />
 
 ---
 

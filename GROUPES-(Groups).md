@@ -169,6 +169,8 @@ déjà le principe du jog.
 L'assistant de retrait a le même commutateur ; il n'y laisse que `OUVRIR MÉMOIRE` et
 `DÉSAPPAIRER DU GROUPE`.
 
+<img width="600" src="https://github.com/user-attachments/assets/0490a61a-e46f-49bb-8a6d-3685cbbdb9dc" />
+
 > [!NOTE]
 > C'est le **même réglage** que dans l'assistant d'appairage d'un équipement : l'activer d'un côté
 > l'active de l'autre. Il vaut pour la session de navigation en cours, et l'interface revient au
@@ -198,3 +200,4 @@ redéroule la même procédure radio en sens inverse, et se valide avec `DÉSAPP
 * [[EQUIPEMENTS]] — créer un équipement et l'appairer à son moteur.
 * [[Tableau de bord]] — la carte de groupe, et le filtre par pièce.
 * [[Pièces (Rooms)]] — ranger groupes et équipements.
+

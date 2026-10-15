@@ -1,7 +1,6 @@
 La **Télécommande Virtuelle** vous permet d'utiliser l'interface comme une véritable télécommande physique, autorisant des combinaisons de touches et des pressions de différentes durées.
 
-<img  alt="Capture d’écran 2026-03-04 à 23 54 20" src="https://github.com/user-attachments/assets/6fb1ed5b-09a8-4607-b3b5-52cf9b26a07b" />
-
+<img width="100%" src="https://github.com/user-attachments/assets/fea59814-b8fe-47ab-b6f0-ac2c94789825" />
 
 ### Pourquoi utiliser la Télécommande Virtuelle ?
 Cet outil est indispensable si vous n'avez aucune télécommande physique sous la main. Il permet de :

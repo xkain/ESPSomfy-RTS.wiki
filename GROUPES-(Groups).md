@@ -45,6 +45,7 @@ concernés sur le [[Tableau de bord]] alors qu'une seule trame est partie.
 >
 > * la zone de visualisation et ses trois boutons **Monter**, **My** et **Descendre** ;
 > * le bouton `ASSOCIER UN ÉQUIPEMENT`.
+> <img width="880" src="https://github.com/user-attachments/assets/213a06d2-3e78-41ca-bc72-e2d46ae6783a" />
 >
 > Elles apparaissent au premier enregistrement. Avant lui, le groupe n'a ni adresse ni membre :
 > il n'y a rien à commander et rien à quoi s'associer.
@@ -83,7 +84,7 @@ Une fois le groupe enregistré :
 
 ### La zone de visualisation
 
-<img width="878" height="102" alt="Copie d&#39;écran_20260304_183851" src="https://github.com/user-attachments/assets/9da61612-2044-4ce3-8b33-29a70ffcfd38" />
+<img width="445" src="https://github.com/user-attachments/assets/c0b0bec2-83a6-4dc4-99a0-622bed944ce2" />
 
 Trois boutons pour essayer le groupe sans quitter la page de configuration, ce qui évite les
 allers-retours avec le tableau de bord.
@@ -144,3 +145,4 @@ redéroule la même procédure radio, en sens inverse.
 * [[EQUIPEMENTS]] — créer un équipement et l'appairer à son moteur.
 * [[Tableau de bord]] — la carte de groupe, et le filtre par pièce.
 * [[Pièces (Rooms)]] — ranger groupes et équipements.
+

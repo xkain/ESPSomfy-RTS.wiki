@@ -196,9 +196,12 @@ feriez pour ajouter une télécommande physique.
 
 ### Le mode expert
 
-Un commutateur en haut de l'assistant supprime les étapes intermédiaires et regroupe tout sur une
-seule page. Utile quand on enchaîne beaucoup d'équipements et qu'on connaît déjà le principe du
-jog.
+Un commutateur **Mode Expert** en haut de l'assistant supprime les étapes intermédiaires et
+regroupe tout sur une seule page : il ne reste que `PROG`, `APPAIRAGE RÉUSSI` et `ANNULER`. Utile
+quand on enchaîne beaucoup d'équipements et qu'on connaît déjà le principe du jog.
+
+C'est le même réglage que dans l'assistant d'association d'un groupe — voir
+[[GROUPES (Groups)]] — et il revient au mode guidé au rechargement de la page.
 
 <img width="400" src="https://github.com/user-attachments/assets/27953a13-623b-4488-840b-3b44433dd445" />
 

@@ -1,6 +1,6 @@
-Cette page couvre la **première installation** d'ESPSomfy-RTS : écrire la puce entière par USB,
+Cette page couvre la **première installation** d'ESPSomfy-RTS : écrire l'ESP32 en entier par USB,
 depuis un navigateur, sans rien installer sur votre ordinateur. C'est la voie à prendre dans deux
-cas — une puce qui n'a jamais reçu ce firmware, et un appareil qui tourne aujourd'hui sous le
+cas — un ESP32 qui n'a jamais reçu ce firmware, et un appareil qui tourne aujourd'hui sous le
 firmware d'origine de **rstrouse**.
 
 Une fois l'appareil en service, vous n'y revenez plus : les versions suivantes s'installent depuis
@@ -12,15 +12,15 @@ l'interface, en deux clics — voir [[Mettre à jour]].
 
 L'appareil tient en deux partitions, le firmware et l'interface web, et une **table de partition**
 qui dit où chacune commence. Les mises à jour par l'interface réécrivent les partitions, jamais la
-table : elles supposent une puce déjà découpée à la bonne mesure.
+table : elles supposent un ESP32 déjà découpé à la bonne mesure.
 
 L'image dite **onboard** est la seule à contenir l'ensemble — chargeur d'amorçage, table de
-partition, firmware et interface. Elle écrase la puce du premier au dernier octet, et c'est
+partition, firmware et interface. Elle écrase l'ESP32 du premier au dernier octet, et c'est
 précisément ce qu'il faut pour une première installation.
 
 | Votre situation | La voie à prendre |
 | --- | --- |
-| Puce neuve, ou firmware d'un autre projet | **Cette page** — USB, image `onboard` |
+| ESP32 neuf, ou firmware d'un autre projet | **Cette page** — USB, image `onboard` |
 | Firmware d'origine de rstrouse | **Cette page** — USB, image `onboard` |
 | Déjà sous ce firmware | [[Mettre à jour]], depuis l'interface |
 
@@ -31,21 +31,31 @@ précisément ce qu'il faut pour une première installation.
 
 ## 2. Prérequis
 
-* Un ordinateur avec **Google Chrome** ou **Microsoft Edge**. Safari et Firefox ne prennent pas
-  correctement en charge Web Serial, la technologie qui permet au navigateur de parler au port USB.
+* Un **ordinateur** avec **Google Chrome**, **Microsoft Edge** ou **Firefox 151** au minimum. Tout
+  repose sur Web Serial, la technologie qui laisse une page web parler au port USB.
 * Un **câble USB de données**. Beaucoup de câbles fournis avec des chargeurs ne transportent que
   l'alimentation : avec ceux-là, aucun port n'apparaîtra.
-* L'image `onboard` correspondant à votre puce, décompressée.
+* L'image `onboard` correspondant à votre modèle d'ESP32, décompressée.
+
+> [!NOTE]
+> **Firefox sait le faire depuis peu.** Mozilla a longtemps refusé Web Serial, et ne l'a ajouté
+> qu'avec **Firefox 151**, paru en mai 2026. Une version antérieure ne verra pas votre ESP32 — et
+> cela vaut pour l'ordinateur seulement : Firefox pour Android ne l'expose pas. **Safari ne le
+> prend toujours pas en charge**, à aucune version.
 
 ## 3. Télécharger la bonne image
 
-Rendez-vous sur la page des *releases* du projet et ouvrez la section **Assets** de la dernière
-version. Elle publie treize fichiers ; pour une installation par USB, **un seul vous concerne** :
-celui dont le nom contient `onboard`.
+Ouvrez la page de la dernière version publiée :
+[**github.com/xkain/ESPSomfy-RTS/releases/latest**](https://github.com/xkain/ESPSomfy-RTS/releases/latest)
+— la liste complète des versions est sur
+[la page Releases](https://github.com/xkain/ESPSomfy-RTS/releases).
 
-<img height="400" alt="Section Assets d'une release" src="https://github.com/user-attachments/assets/51431f92-0c4d-4ea1-ae82-21cc32131880" />
+Dépliez sa section **Assets** : elle publie treize fichiers, et pour une installation par USB
+**un seul vous concerne**, celui dont le nom contient `onboard`.
 
-| Votre puce | Le fichier à prendre |
+<img height="500" alt="Section Assets d'une release" src="https://github.com/user-attachments/assets/46319e7d-4d99-4845-9ab7-7f9e539a2d33" />
+
+| Votre ESP32 | Le fichier à prendre |
 | --- | --- |
 | ESP32 classique, sans PSRAM | `SomfyController.onboard.esp32.bin.zip` |
 | ESP32 avec PSRAM (WROVER) | `SomfyController.onboard.esp32wrover.bin.zip` |
@@ -58,7 +68,7 @@ celui dont le nom contient `onboard`.
 donnerez au navigateur, pas le `.zip`.
 
 > [!NOTE]
-> Les deux **éditions préassemblées** reposent toutes les deux sur une puce ESP32 sans PSRAM :
+> Les deux **éditions préassemblées** reposent toutes les deux sur un ESP32 sans PSRAM :
 > prenez `SomfyController.onboard.esp32.bin.zip`, pour le modèle Wi-Fi comme pour le modèle
 > Ethernet. Voir [[Boîtiers préassemblés]].
 
@@ -70,7 +80,7 @@ donnerez au navigateur, pas le `.zip`.
 ## 4. Avant d'écraser : la sauvegarde
 
 Si un appareil est déjà en service — sous ce firmware ou sous celui de rstrouse — **prenez une
-sauvegarde avant de flasher**. L'image `onboard` efface la puce entière, configuration comprise :
+sauvegarde avant de flasher**. L'image `onboard` efface tout l'ESP32, configuration comprise :
 équipements, groupes, pièces, réseau, tout disparaît.
 
 Depuis l'interface actuelle, onglet `Système` > sous-onglet `Firmware`, le bouton
@@ -79,11 +89,29 @@ de côté : vous le rechargerez après l'installation.
 
 ## 5. Flasher par USB
 
-1. **Branchez l'appareil** à votre ordinateur avec le câble USB.
-2. Ouvrez [**https://web.esphome.io/**](https://web.esphome.io/) dans Chrome ou Edge.
-3. Cliquez sur `CONNECT`.
+Nous passons par **web.esphome.io**, l'outil de flashage du projet ESPHome. Il n'installe pas
+ESPHome : avec l'option « choisir un fichier », il écrit sur l'ESP32 l'image que vous lui donnez,
+telle quelle, à partir du premier octet. C'est l'utilitaire `esptool` porté dans le navigateur, qui
+parle au chargeur d'amorçage de l'ESP32 par Web Serial — exactement ce que ferait une ligne de
+commande, sans ligne de commande.
 
-   <img height="600" alt="Bouton Connect de web.esphome.io" src="https://github.com/user-attachments/assets/82252f39-04e8-474b-85f2-5020fd782360" />
+Deux raisons de le préférer : **rien à installer** sur votre ordinateur — ni Python, ni `esptool`,
+ni l'IDE Arduino — et la même procédure sous Windows, macOS et Linux. C'est aussi pourquoi l'image
+`onboard` est publiée en **un seul fichier** : le chargeur d'amorçage, la table de partition, le
+firmware et l'interface y sont déjà fusionnés à leurs adresses respectives, si bien que l'outil
+n'a rien à savoir du projet pour l'installer correctement.
+
+> [!NOTE]
+> **Le site suit la langue de votre navigateur.** Les libellés et les captures ci-dessous sont ceux
+> de la version française. Avec un navigateur en anglais, lisez `Connect`,
+> `Prepare for first use` et `Install`.
+
+1. **Branchez l'appareil** à votre ordinateur avec le câble USB.
+2. Ouvrez [**https://web.esphome.io/**](https://web.esphome.io/) dans l'un des trois navigateurs
+   ci-dessus.
+3. Cliquez sur `Connection`.
+
+   <img width="80%" alt="Bouton Connection de web.esphome.io" src="https://github.com/user-attachments/assets/162a2581-90fb-427a-bdc7-3c013baa8e0d" />
 
 4. Une fenêtre liste les ports série. Choisissez le vôtre — souvent nommé `USB Single Serial`,
    `CP210x` ou `CH340` — puis `Connexion`.
@@ -91,22 +119,27 @@ de côté : vous le rechargerez après l'installation.
    * *Si aucun port n'apparaît : changez de câble, ou installez le pilote CH340 / CP210x
      correspondant à votre carte.*
 
-   <img height="600" alt="Choix du port série" src="https://github.com/user-attachments/assets/64f2faff-87f9-4175-8b38-31f2216a23ff" />
+   <img width="80%" alt="Choix du port série" src="https://github.com/user-attachments/assets/0827930e-d7a9-43d0-a531-c846c07b9005" />
 
-5. Cliquez sur `INSTALL`.
+5. Cliquez sur `INSTALLER`, à droite du bouton bleu `Préparation pour la première utilisation` —
+   ce dernier installerait ESPHome, ce n'est pas ce que nous voulons.
 
-   <img height="600" alt="Bouton Install" src="https://github.com/user-attachments/assets/dac816e9-e66e-450d-bf0f-dfbaa2b11c81" />
+   <img width="80%" alt="Bouton Install" src="https://github.com/user-attachments/assets/f703cd01-7f01-4af2-9709-19e938f1f71c" />
 
 6. Cliquez sur `Choisir un fichier` et désignez le `.bin` décompressé à l'étape 3.
 
-   <img height="600" alt="Choix du fichier binaire" src="https://github.com/user-attachments/assets/db221584-f69a-4712-ae15-26dea7cf4794" />
+   <img width="80%" alt="Choix du fichier binaire" src="https://github.com/user-attachments/assets/fb0aeed7-6bff-4f85-a7aa-c25cd461cd45" />
 
-7. Cliquez de nouveau sur `INSTALL` pour lancer l'écriture.
-8. **Patientez jusqu'à 100 %.** Ne fermez pas l'onglet et ne débranchez pas le câble.
+7. Le fichier choisi, cliquez de nouveau sur `INSTALLER` pour lancer l'écriture.
+8. **L'installation se déroule en trois temps** : connexion à l'appareil, effacement complet de
+   l'ESP32, puis écriture — c'est seulement à ce moment qu'une barre de progression apparaît.
+   **Ne fermez pas l'onglet et ne débranchez pas le câble.**
 
-   <img height="600" alt="Barre de progression du flashage" src="https://github.com/user-attachments/assets/d968653c-1f7b-4186-8d2a-9e900f7d1250" />
+   <img width="33%" alt="Nettoyage" src="https://github.com/user-attachments/assets/5da0997f-7695-4558-a199-052ef3f233ab" /><img width="33%" alt="Effacement" src="https://github.com/user-attachments/assets/de1a3248-efe4-4be9-8edf-989cecc599b4" /><img width="33%" alt="Écriture" src="https://github.com/user-attachments/assets/84d5b0ec-8f2a-487b-9d03-abcb4bbe4941" />
 
-9. Un message de succès s'affiche. `LOGS & CONSOLE` vous laisse regarder l'appareil démarrer.
+9. Un message annonce la fin de l'installation, et l'appareil redémarre de lui-même.
+
+   <img width="80%" alt="Succès" src="https://github.com/user-attachments/assets/acc6630c-fab2-4e38-b0fb-0695708827c1" />
 
 > [!NOTE]
 > **Certaines cartes demandent un geste pour accepter l'écriture.** Le D1 Mini se flashe tel quel,
@@ -153,3 +186,4 @@ groupes et adresses de télécommande** sont repris : vos moteurs n'ont pas à �
 * [[Connexion]] — rejoindre votre réseau, en Wi-Fi ou en Ethernet.
 * [[Tableau de bord]] — la visite de l'interface, écran par écran.
 * [[Mettre à jour]] — les versions suivantes, depuis l'interface.
+

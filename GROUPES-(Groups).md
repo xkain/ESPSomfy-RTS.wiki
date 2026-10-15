@@ -1,6 +1,6 @@
-ESPSomfy-RTS permet de créer des groupes de volets. Contrairement à une exécution séquentielle (un volet après l'autre), cette fonctionnalité utilise une **adresse radio unique** partagée pour une synchronisation parfaite.
+ESPSomfy-RTS permet de créer des groupes d'équipements. Contrairement à une exécution séquentielle (un équipement après l'autre), cette fonctionnalité utilise une **adresse radio unique** partagée pour une synchronisation parfaite.
 
-<img alt="Capture d’écran 2026-03-03 à 21 20 29" src="https://github.com/user-attachments/assets/04b82b16-b7ce-4605-bd07-3ea96f36a40e" />
+<img width="100%" src="https://github.com/user-attachments/assets/b00222df-bf72-4b75-9520-d9d95111085d" />
 
 ### Caractéristiques techniques
 
@@ -39,7 +39,7 @@ La gestion des groupes est identique à celle des volets individuels :
    <img width="878" height="102" alt="Copie d&#39;écran_20260304_183851" src="https://github.com/user-attachments/assets/9da61612-2044-4ce3-8b33-29a70ffcfd38" />
  
 
-* **Commandes (Inverser)** : À utiliser si les volets descendent quand vous appuyez sur "Monter". 
+* **Commandes (Inverser)** : À utiliser si les équipements descendent quand vous appuyez sur "Monter". 
   > *Note :* Monter n'est pas descendre. Si c'est inversé, votre moteur est mal configuré et vous devriez normalement inverser le sens sur le moteur lui-même. Cette case vous permet toutefois d'enverser le comportement dans l'application.
 * **Répéter commandes** : Par défaut, l'ordre est envoyé une fois, puis répété une fois. 
   > *Conseil :* Augmentez cette valeur (jusqu'à 4 max) pour les moteurs à batterie qui "s'endorment" et sont lents à se réveiller. Ne l'augmentez pas inutilement : l'ESP ne peut rien entendre quand il parle !
@@ -47,23 +47,28 @@ La gestion des groupes est identique à celle des volets individuels :
 > [!NOTE]
 > Une fois que vous avez cliqué sur le bouton **AJOUTER GROUPE** :  
 > * le bouton est remplacé par **SAUVEGARDER GROUPE**, ce qui vous permettra de modifier les paramettres de votre groupe si vous faites des changements à l'avenir
-> * Le bouton **ASSORCIER VOLET** apparait, nous allons donc pouvoir associer un volet dans le groupe
+> * Le bouton **ASSOCIER UN ÉQUIPEMENT** apparait, nous allons donc pouvoir associer un équipement dans le groupe
 
 
-### Associer Volet au Groupe
+### Associer équipement au Groupe
 
 Pour qu'un moteur réponde au groupe, il doit enregistrer l'adresse du groupe dans sa mémoire. Répétez ces étapes pour chaque moteur membre :
 
-1.  **Lancer l'assistant** : Cliquez sur **ASSOCIER VOLET**.
-    <img width="878" alt="Copie d&#39;écran_20260304_195634" src="https://github.com/user-attachments/assets/c390020c-3460-45ff-b884-92e3eba1b4b0" />
+1.  **Lancer l'assistant** : Cliquez sur **ASSOCIER UN ÉQUIPEMENT**.
 
-2.  **Sélection** : Choisissez le volet à intégrer au groupe puis cliquez sur **SUIVANT**.
-    <img width="878" height="687" alt="Copie d&#39;écran_20260304_195727" src="https://github.com/user-attachments/assets/33db879c-a6ba-49c3-b7b6-2c0d556cf6fa" />
-on** : Choisissez le volet à intégrer au groupe puis cliquez sur **SUIVANT**.
+    <img width="729" src="https://github.com/user-attachments/assets/1fe41172-f621-4269-a066-286c45e12a14" />
 
-3.  **Ouvrir la mémoire** : Prenez la télécommande individuelle du volet et appuyez sur le bouton **PROG** (au dos) jusqu'au va-et-vient (jog) du volet.
-4.  **Confirmation** : Un popup vous demande de confirmer si le volet a bien effectué son mouvement.
-    <img width="881" height="787" alt="Copie d&#39;écran_20260304_195752" src="https://github.com/user-attachments/assets/c1cd152a-18b4-448d-a52f-a09223826370" />
+2.  **Sélection** : Choisissez l'équipement à intégrer au groupe puis cliquez sur **SUIVANT**.
+    
+    <img width="729" src="https://github.com/user-attachments/assets/f32bc497-cef9-48fa-a9b6-2c9495a3961f" />
+
+3.  **Ouvrir la mémoire** : Prenez la télécommande individuelle de l'équipement et appuyez sur le bouton **PROG** (au dos) jusqu'au va-et-vient (jog) de l'équipement.
+
+    <img width="729" src="https://github.com/user-attachments/assets/c0811c73-da71-4067-8a8e-9fbe062e3bcc" />
+
+4.  **Confirmation** : Un popup vous demande de confirmer si l'équipement a bien effectué son mouvement.
+
+    <img width="729" src="https://github.com/user-attachments/assets/76237059-b23c-46ad-aaf8-4deb701cb0e0" />
 
 5.  **Validation** : Cliquez sur **APPAIRER AU GROUPE**. Le volet effectue un second "jog" pour confirmer l'enregistrement.
 
@@ -71,16 +76,14 @@ on** : Choisissez le volet à intégrer au groupe puis cliquez sur **SUIVANT**.
 
 6.  **Finalisation** : Confirmez une dernière fois dans le popup final.
 
-    <img alt="Copie d&#39;écran_20260304_195826" src="https://github.com/user-attachments/assets/f39cdfbd-07ab-44f6-96b2-5f14241803dd" />
+    <img width="768" src="https://github.com/user-attachments/assets/39bfa784-d590-401d-bd87-fafd137fc612" />
 
-
-
-Félicitations ! Vous avez un volet dans votre groupe et les boutons de commande sont désormais actifs.
+Félicitations ! Vous avez un équipement dans votre groupe et les boutons de commande sont désormais actifs.
 
 <img width="881" height="397" alt="Copie d&#39;écran_20260304_195835" src="https://github.com/user-attachments/assets/d49af573-dd06-424b-af71-c9d073667bb8" />
 
 
 > [!TIP]  
 > * Puisque l'adresse du groupe est physiquement enregistrée dans la mémoire du moteur, sa suppression nécessite une procédure de "désassociation" radio.
-> * Pour retirer un volet du groupe, cliquez sur la **croix rouge** dans la liste des volets associés et suivez le même processus.
+> * Pour retirer un équipement du groupe, cliquez sur la **croix rouge** dans la liste des équipements associés et suivez le même processus.
 > * Cette étape est indispensable pour que le moteur "oublie" l'adresse du groupe et ne réponde plus aux commandes collectives.

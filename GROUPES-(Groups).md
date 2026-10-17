@@ -142,11 +142,9 @@ refaire pour chaque membre.
 5. **Validez** avec `APPAIRER AU GROUPE`. Le moteur effectue un second va-et-vient : il vient
    d'enregistrer l'adresse.
 
-   <img alt="Copie d&#39;écran_20260304_195819" src="https://github.com/user-attachments/assets/f3c71b43-9c32-447e-ae4b-5d1b4a4885f5" />
-
-6. **Confirmez** une dernière fois.
-
    <img width="768" src="https://github.com/user-attachments/assets/39bfa784-d590-401d-bd87-fafd137fc612" />
+
+6. **Confirmez** si il a bien fait le deuxième va-et-vient, l'assistant se fermera.
 
 L'équipement apparaît dans la liste des membres, et les boutons de visualisation s'activent.
 

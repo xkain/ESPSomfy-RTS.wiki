@@ -107,9 +107,10 @@ Votre boîtier fonctionne d'abord en Wi-Fi. Le passage en Ethernet se fait en qu
 1. **Configurez d'abord votre Wi-Fi.** C'est lui qui prend le relais si le câble Ethernet est débranché. Tant qu'aucun réseau Wi-Fi n'est enregistré, la tuile Ethernet reste grisée et vous propose `CONFIGURER LE WI-FI`.
 2. **Branchez le câble Ethernet**, puis dans **Réseau › Connexion**, choisissez **Ethernet**.
 3. **Cliquez sur `CONFIGURER L'ETHERNET AUTOMATIQUEMENT`** dans la tuile **Édition Ethernet & Wi-Fi**. Elle choisit pour vous la carte **WT32-ETH01** et active le **secours Wi-Fi**. Vous n'avez rien d'autre à régler.
-4. **Cliquez sur `ENREGISTRER`**, puis confirmez avec `PASSER EN ETHERNET`.
 
-<img width="800" src="https://github.com/user-attachments/assets/6170072c-76e7-4b78-ba01-52cd196a21a4" />
+   <img width="800" src="https://github.com/user-attachments/assets/6170072c-76e7-4b78-ba01-52cd196a21a4" />
+
+4. **Cliquez sur `ENREGISTRER`**, puis confirmez avec `PASSER EN ETHERNET`.
 
 > [!IMPORTANT]
 > **Votre boîtier change d'adresse.** Il redémarre sur l'Ethernet, et la connexion Ethernet n'est pas la même que la connexion Wi-Fi : votre box internet lui attribue une **autre adresse IP**. La page ouverte ne répondra plus. Le passage peut prendre un peu de temps : patientez un moment, recharger la page si vous êtes déjà sur **http://espsomfyrts.local** (ou le nom d'hôte que vous avez choisi). Si cette adresse ne s'ouvre pas, cherchez **ESPSomfyRTS** dans la liste des appareils connectés de votre box internet : elle indique la nouvelle adresse IP.

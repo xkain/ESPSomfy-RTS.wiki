@@ -67,6 +67,14 @@ Rien d'autre : pas de compte, pas de logiciel à installer.
 Reliez-le à l'ordinateur par le câble USB. Il peut rester alimenté et fonctionner
 normalement : lire le port série ne l'interrompt pas.
 
+> [!WARNING]
+> **Boîtier préassemblé, Édition Ethernet & Wi-Fi :** sur ce modèle, le module USB intégré est
+> relié à la ligne de redémarrage. La fenêtre des journaux **reste vide** tant que vous n'avez
+> pas cliqué sur **Réinitialiser l'appareil** (étape 4), et ce clic **redémarre** le boîtier :
+> il quitte le réseau quelques secondes. Voir
+> [Boîtiers préassemblés](https://github.com/xkain/ESPSomfy-RTS/wiki/Bo%C3%AEtiers-pr%C3%A9assembl%C3%A9s#-lire-le-moniteur-s%C3%A9rie).
+
+
 ### 2. Ouvrir la page et se connecter
 
 Allez sur **[web.esphome.io](https://web.esphome.io)**. Une carte intitulée **Appareil
@@ -141,7 +149,7 @@ Cliquez sur **Déconnecter** quand vous avez fini.
 |---|---|---|
 | Aucun port proposé | câble d'alimentation seule, ou pilote manquant | changer de câble, puis installer le pilote |
 | « Impossible d'ouvrir le port série » | une autre console, un IDE ou un installateur tient déjà le port | fermer l'autre fenêtre, débrancher/rebrancher au besoin |
-| La fenêtre reste vide | l'appareil ne parle que lorsqu'il a quelque chose à dire | cliquer **Réinitialiser l'appareil** : un démarrage, lui, parle toujours |
+| La fenêtre reste vide | l'appareil ne parle que lorsqu'il a quelque chose à dire ; sur l'**Édition Ethernet & Wi-Fi**, il attend ce clic | cliquer **Réinitialiser l'appareil** : un démarrage, lui, parle toujours |
 | Des caractères illisibles | mauvaise vitesse, ou carte restée en mode d'écriture | vérifier 115 200 bauds ; débrancher puis rebrancher l'appareil |
 | Du texte, puis plus rien, alors que l'appareil tourne | la lecture a été mise en pause | cliquer **Démarrer** |
 
@@ -151,6 +159,12 @@ Cliquez sur **Déconnecter** quand vous avez fini.
 
 Tous les outils ci-dessous lisent exactement le même flux. Le choix est affaire
 d'habitude — à une exception près : **un seul programme à la fois** peut ouvrir le port.
+
+> [!NOTE]
+> Sur l'**Édition Ethernet & Wi-Fi** des boîtiers préassemblés, ces outils **redémarrent
+> l'appareil** à l'ouverture du port. Le flux reprend alors depuis le démarrage, mais le
+> réseau tombe quelques secondes. Avec PlatformIO, les options `monitor_dtr = 0` et
+> `monitor_rts = 0` dans `platformio.ini` évitent ce redémarrage.
 
 ### VS Code
 
@@ -217,3 +231,4 @@ parfaitement exploitable pour un diagnostic.
 > Tout cela se passe **entre votre navigateur et le câble USB**. Ni la page d'ESPHome ni
 > celle du projet n'envoient quoi que ce soit sur un serveur : rien ne quitte votre
 > ordinateur tant que vous ne publiez pas le fichier vous-même.
+

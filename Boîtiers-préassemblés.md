@@ -59,10 +59,10 @@
 ### À quoi sert cet utilitaire ?
 Par défaut, le firmware d'origine prévoit des réglages universels. Les boîtiers que je vous envoie sont **déjà entièrement préconfigurés et testés** avant expédition. Vous n'avez donc strictement rien à faire lors du premier branchement.
 
-Cependant, cet utilitaire devient indispensable dans deux situations :
+Cependant, cet utilitaire devient indispensable dans trois situations :
 1. Après une mise à jour si, par hasard, certains paramètres système ont été réinitialisés.
 2. Après un [Factory Reset](https://github.com/xkain/ESPSomfy-RTS/wiki/Factory-Reset) (remise à zéro totale) de votre boîtier.
-3. Après une restauration, l'assistant n'écrit rien dans le fichier de sauvegarde.
+3. Après la restauration d'une sauvegarde sur un boîtier remis à zéro : le fichier de sauvegarde ne contient pas le modèle de boîtier mémorisé par l'assistant.
 
 Dans le cas d'un Factory Reset complet, votre matériel repasse avec les configurations d'usine par défaut (interface en anglais, fuseau horaire Etc/UTC, broches GPIO de la radio non configurées). Repassez d'abord l'interface en **Français** : l'assistant n'apparaît que dans cette langue. Il règle ensuite le fuseau horaire Europe/Paris, injecte la configuration matérielle exacte de votre boîtier (assignation des GPIO pour le module CC1101) et active le module radio.
 
@@ -113,7 +113,7 @@ Votre boîtier fonctionne d'abord en Wi-Fi. Le passage en Ethernet se fait en qu
 4. **Cliquez sur `ENREGISTRER`**, puis confirmez avec `PASSER EN ETHERNET`.
 
 > [!IMPORTANT]
-> **Votre boîtier change d'adresse.** Il redémarre sur l'Ethernet, et la connexion Ethernet n'est pas la même que la connexion Wi-Fi : votre box internet lui attribue une **autre adresse IP**. La page ouverte ne répondra plus. Le passage peut prendre un peu de temps : patientez un moment, recharger la page si vous êtes déjà sur **http://espsomfyrts.local** (ou le nom d'hôte que vous avez choisi). Si cette adresse ne s'ouvre pas, cherchez **ESPSomfyRTS** dans la liste des appareils connectés de votre box internet : elle indique la nouvelle adresse IP.
+> **Votre boîtier change d'adresse.** Il redémarre sur l'Ethernet, et la connexion Ethernet n'est pas la même que la connexion Wi-Fi : votre box internet lui attribue une **autre adresse IP**. La page ouverte ne répondra plus. Le passage peut prendre un peu de temps : patientez un moment, puis rechargez la page si vous étiez sur **http://espsomfyrts.local** (ou le nom d'hôte que vous avez choisi), ou ouvrez cette adresse. Si cette adresse ne s'ouvre pas, cherchez **ESPSomfyRTS** dans la liste des appareils connectés de votre box internet : elle indique la nouvelle adresse IP.
 
 > [!NOTE]
 > Si le câble Ethernet est débranché, le boîtier repasse tout seul sur votre Wi-Fi après un court délai, et redevient joignable à son adresse Wi-Fi.
@@ -121,25 +121,19 @@ Votre boîtier fonctionne d'abord en Wi-Fi. Le passage en Ethernet se fait en qu
 > [!WARNING]
 > **Ne changez pas le type de carte à la main.** La tuile sélectionne d'office le bon modèle. Choisir un autre type de carte appliquerait une mauvaise assignation des broches (GPIO). En raison des conflits électriques que cela peut engendrer sur les lignes de communication de la puce réseau, **un mauvais paramétrage peut rendre l'interface inaccessible, voire endommager le matériel de façon permanente.**
 
-## 🔎 Lire le moniteur série (Édition Ethernet & Wi-Fi)
+## 🔎 Lire le moniteur série
 
-Le moniteur série affiche ce que fait votre boîtier en direct : utile pour un diagnostic, ou si on vous le demande en cas de problème. Le plus simple est de passer par votre navigateur, sans rien installer.
-
-1. Branchez le boîtier en USB-C sur votre ordinateur.
-2. Ouvrez [web.esphome.io](https://web.esphome.io) avec **Chrome** ou **Edge**.
-3. Cliquez sur `CONNECT` et choisissez le port du boîtier.
-4. Ouvrez `LOGS`.
-5. **Cliquez sur `RESET DEVICE`.** Le boîtier redémarre et le journal défile, démarrage compris.
+Le moniteur série affiche ce que fait votre boîtier en direct : utile pour un diagnostic, ou si on vous le demande en cas de problème. La page [Journaux du port série](https://github.com/xkain/ESPSomfy-RTS/wiki/Journaux-du-port-serie) explique pas à pas comment le lire depuis votre navigateur, sans rien installer, avec [web.esphome.io](https://web.esphome.io).
 
 > [!IMPORTANT]
-> Sur l'Édition Ethernet & Wi-Fi, **le journal reste vide tant que vous n'avez pas cliqué sur `RESET DEVICE`**. À l'ouverture du port, le module USB intégré agit sur la ligne de redémarrage du boîtier ; `RESET DEVICE` le relance proprement. Ce n'est pas une panne. Les autres terminaux série (moniteur de l'IDE Arduino, `screen`, `minicom`…) feront aussi redémarrer le boîtier à leur ouverture.
-<br>
+> Sur l'Édition Ethernet & Wi-Fi, **le journal reste vide tant que vous n'avez pas cliqué sur `Réinitialiser l'appareil`** dans la fenêtre des journaux. Ce n'est pas une panne : le module USB intégré est relié à la ligne de redémarrage du boîtier. Ce bouton le relance, puis le journal défile, démarrage compris.
+>
+> Le boîtier redémarre donc : il quitte le réseau quelques secondes, puis revient. Les autres terminaux série (moniteur de l'IDE Arduino, `screen`, `minicom`…) le font aussi redémarrer dès l'ouverture du port.
 <br>
 
 ---
 
-## Un grand merci pour votre soutien !
+## Merci pour votre confiance !
 
-Avant toute chose, je tenais à vous remercier d'avoir acheté l'un de mes boîtiers. En faisant ce choix, **vous soutenez directement mon travail de développement**. 
+Merci d'avoir choisi l'un de ces boîtiers. Votre achat contribue directement au temps que je consacre au développement et au maintien de ce projet.
 
-C'est grâce à votre confiance et à votre contribution que je peux passer du temps à faire avancer ce projet open-source. **Merci à vous !**

@@ -118,7 +118,7 @@ C'est l'élément central de l'écran. De haut en bas :
   l'indicateur le plus immédiat de l'écran ;
 * la **pièce**, puis `Pos: 42%` et, si l'équipement s'incline, `Tilt: 39%`.
 
-<img width="500" height="186" src="https://github.com/user-attachments/assets/1bee6293-ad95-42aa-842e-720e34c198dd" />
+<img width="500" height="186" src="https://github.com/user-attachments/assets/8b157710-38b0-4437-bb47-d30a49324943" />
 
 ### Les boutons de commande
 

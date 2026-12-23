@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Home Assistant →](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/)**
+
 Cette page couvre l'intégration dédiée **ESPSomfy-RTS enhanced**, son installation via HACS, et
 la compatibilité avec l'intégration d'origine de rstrouse. Pour piloter l'appareil depuis Home
 Assistant **sans** intégration dédiée, voir [MQTT](MQTT#auto-découverte-mqtt-auto-discovery) ou

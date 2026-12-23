@@ -1,11 +1,32 @@
 <p align="center">
- <img width="1927" alt="banniereRTS" src="https://github.com/user-attachments/assets/5d253b64-b88f-4121-84c9-ea9d288d3e9a" />
+ <img width="100%" alt="ESPSomfy-RTS — Firmware pour ESP32 + CC1101, 433 MHz" src="https://raw.githubusercontent.com/xkain/ESPSomfy-RTS/main/images/banner.png" />
 </p>
 
 <h1 align="center">Wiki ESPSomfy-RTS</h1>
 <p align="center"><b>Une interface moderne et multilingue pour piloter simplement vos équipements RTS 433 MHz.</b></p>
 
 ---
+
+> [!IMPORTANT]
+> **La documentation a déménagé, et elle s'est bien enrichie !** Tout est désormais sur le **[nouveau site de documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/)**
+>
+> **The documentation has moved, and it has grown!** Everything now lives on the **[new documentation site →](https://xkain.github.io/ESPSomfy-RTS/guide/en/)**
+>
+> * **Une documentation pour chaque version du firmware :** [v2.x](https://xkain.github.io/ESPSomfy-RTS/guide/v2/) ou [v3.x](https://xkain.github.io/ESPSomfy-RTS/guide/v3/).<br>**Documentation for each firmware version:** [v2.x](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/) or [v3.x](https://xkain.github.io/ESPSomfy-RTS/guide/en/v3/).
+> * **Votre domotique :** [Home Assistant](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/), de l'installation aux [automatisations](https://xkain.github.io/ESPSomfy-RTS/guide/home-assistant/automations/), MQTT, API REST, et [bientôt Gladys Assistant](https://xkain.github.io/ESPSomfy-RTS/guide/integrations/).<br>**Your smart home:** [Home Assistant](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/), from installation to [automations](https://xkain.github.io/ESPSomfy-RTS/guide/en/home-assistant/automations/), MQTT, REST API, and [soon Gladys Assistant](https://xkain.github.io/ESPSomfy-RTS/guide/en/integrations/).
+> * **Des outils en ligne :** [installer le firmware](https://xkain.github.io/ESPSomfy-RTS/guide/tools/web-installer/) ou [lire les journaux](https://xkain.github.io/ESPSomfy-RTS/guide/tools/serial-logs/) depuis votre navigateur.<br>**Online tools:** [install the firmware](https://xkain.github.io/ESPSomfy-RTS/guide/en/tools/web-installer/) or [read the logs](https://xkain.github.io/ESPSomfy-RTS/guide/en/tools/serial-logs/) from your browser.
+> * **De l'aide :** une [FAQ](https://xkain.github.io/ESPSomfy-RTS/guide/faq/) et la liste des [télécommandes compatibles](https://xkain.github.io/ESPSomfy-RTS/guide/hardware/compatible-remotes/).<br>**Help:** an [FAQ](https://xkain.github.io/ESPSomfy-RTS/guide/en/faq/) and the list of [compatible remotes](https://xkain.github.io/ESPSomfy-RTS/guide/en/hardware/compatible-remotes/).
+> * **Plus agréable à lire :** recherche intégrée, thème clair ou sombre, en français et en anglais.<br>**Easier to read:** built-in search, light or dark theme, in French and English.
+>
+> Ce wiki n'est plus mis à jour et fermera à terme.<br>This wiki is no longer updated and will eventually close.
+
+<p align="center">
+  <a href="https://xkain.github.io/ESPSomfy-RTS/guide/v2/"><img alt="Documentation v2.x" src="https://img.shields.io/badge/Documentation-v2.x-1f6feb?style=for-the-badge"></a>
+  <a href="https://xkain.github.io/ESPSomfy-RTS/guide/v3/"><img alt="Documentation v3.x" src="https://img.shields.io/badge/Documentation-v3.x-6e7781?style=for-the-badge"></a>
+</p>
+
+> [!TIP]
+> **Vous avez acheté un boîtier ?** Il est livré préconfiguré, en v2.x. Tout est dans **[la notice de votre boîtier →](https://xkain.github.io/ESPSomfy-RTS/guide/boitiers/fiche-v2/)**
 
 ### À propos du projet
 Ce projet est un fork du firmware de **[rstrouse](https://github.com/rstrouse/ESPSomfy-RTS)**. Il conserve 100% de la fiabilité du protocole RTS original tout en offrant une interface utilisateur simplifiée et entièrement repensée.

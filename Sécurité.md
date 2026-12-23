@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Sécurité →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/configuration/security/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/configuration/security/)**
+
 Cette page couvre le sous-onglet **Sécurité** de l'onglet **Système**. Il protège l'accès à
 l'interface pour éviter qu'on manipule vos équipements ou votre configuration sans votre accord.
 

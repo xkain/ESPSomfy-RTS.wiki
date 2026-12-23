@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Équipements →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/somfy/devices/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/somfy/devices/)**
+
 Un équipement, c'est l'« identité numérique » d'un de vos moteurs : son adresse radio, son type,
 ses temps de course. ESPSomfy-RTS en a besoin pour parler au moteur **et** pour rester synchronisé
 avec vos télécommandes physiques, car le protocole RTS ne lui permet jamais d'interroger le moteur.

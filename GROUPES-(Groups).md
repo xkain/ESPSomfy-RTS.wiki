@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Groupes →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/somfy/groups/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/somfy/groups/)**
+
 Un groupe commande plusieurs équipements **en une seule émission radio**, sur une adresse qui lui
 est propre. Ce n'est pas une boucle qui envoie l'ordre à chacun l'un après l'autre : les moteurs
 reçoivent la même trame au même instant et démarrent ensemble.

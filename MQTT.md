@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[MQTT →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/integrations/mqtt/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/integrations/mqtt/)**
+
 Cette page décrit **ce qui circule sur MQTT** une fois le courtier connecté : les sujets que
 l'appareil publie, ceux auxquels il s'abonne pour recevoir vos commandes, et l'auto-découverte.
 Le **paramétrage** du courtier (adresse, port, identifiants) se fait dans l'interface, onglet

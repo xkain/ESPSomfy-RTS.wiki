@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Tableau de bord →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/dashboard/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/dashboard/)**
+
 Cette page couvre l'écran **Tableau de bord**, celui qui s'affiche à l'ouverture de l'interface :
 le cadre qui l'entoure, le filtre par pièce, et les cartes qui pilotent vos groupes et vos
 équipements. Les réglages, eux, ont leurs propres pages — voir [[Options]], [[Sécurité]] et

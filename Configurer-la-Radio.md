@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Configurer la radio →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/radio/configure/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/radio/configure/)**
+
 Le module **CC1101** est l'émetteur-récepteur 433 MHz qui parle à vos équipements Somfy. Cette
 page couvre le sous-onglet **Radio**, où l'on déclare le câblage puis où l'on accorde la radio.
 

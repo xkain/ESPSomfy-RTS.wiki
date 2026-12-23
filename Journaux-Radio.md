@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Journaux radio →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/radio/logs/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/radio/logs/)**
+
 Le sous-onglet **Journaux** (`Radio → Journaux`) affiche en direct les trames radio reçues. C'est
 l'outil de diagnostic central : tant qu'une télécommande n'apparaît pas ici, rien ne fonctionnera.
 

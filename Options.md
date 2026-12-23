@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Options →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/configuration/options/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/configuration/options/)**
+
 Cette page couvre le sous-onglet **Options** de l'onglet **Système**, décrit dans l'ordre où les
 réglages apparaissent à l'écran.
 

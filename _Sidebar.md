@@ -1,3 +1,11 @@
+### Nouvelle documentation
+* **[Documentation v2.x](https://xkain.github.io/ESPSomfy-RTS/guide/v2/)**
+* [Documentation v3.x](https://xkain.github.io/ESPSomfy-RTS/guide/v3/)
+* [Notice des boîtiers](https://xkain.github.io/ESPSomfy-RTS/guide/boitiers/fiche-v2/)
+* [English](https://xkain.github.io/ESPSomfy-RTS/guide/en/)
+
+---
+
 ### [[Home]]
 
 ---

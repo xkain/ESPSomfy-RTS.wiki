@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Journaux du port série →](https://xkain.github.io/ESPSomfy-RTS/guide/tools/serial-logs/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/tools/serial-logs/)**
+
 
 <img width="100%"  src="https://github.com/user-attachments/assets/c655bbf5-957a-4d88-87ba-7e45202c4237" />
 

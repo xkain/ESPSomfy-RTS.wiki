@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Anatomie du fichier de sauvegarde →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/maintenance/backup-anatomy/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/maintenance/backup-anatomy/)**
+
 > [!NOTE]
 > Cette page documente le format binaire du fichier `.backup` produit par **Sauvegarder**
 > (voir [Sauvegarde et restauration](Firmware#sauvegarde-et-restauration)) —

@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Télécommande virtuelle →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/somfy/virtual-remote/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/somfy/virtual-remote/)**
+
 La **Télécommande Virtuelle** vous permet d'utiliser l'interface comme une véritable télécommande physique, autorisant des combinaisons de touches et des pressions de différentes durées.
 
 <img width="100%" src="https://github.com/user-attachments/assets/fea59814-b8fe-47ab-b6f0-ac2c94789825" />

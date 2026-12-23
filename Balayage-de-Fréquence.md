@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Balayage de fréquence →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/radio/frequency-scan/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/radio/frequency-scan/)**
+
 Le **balayage de fréquence** mesure la fréquence réelle d'une télécommande. C'est l'outil à
 utiliser quand une télécommande n'apparaît pas dans les [Journaux Radio](Journaux-Radio) et que
 vous soupçonnez un écart de calage — voir

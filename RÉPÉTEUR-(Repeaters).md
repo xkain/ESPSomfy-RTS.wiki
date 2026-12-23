@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Répéteurs →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/somfy/repeaters/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/somfy/repeaters/)**
+
 L'ESPSomfy-RTS inclut une fonction de répétition de signal. L'appareil "écoute" les trames radio de vos télécommandes physiques et les réémet instantan
 
 <img width="100%" src="https://github.com/user-attachments/assets/aaf9ad38-1a64-4b46-a261-017064c22063" />

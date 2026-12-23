@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Firmware →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/configuration/firmware/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/configuration/firmware/)**
+
 Cette page couvre le sous-onglet **Firmware** de l'onglet **Système** : l'état de santé de
 l'ESP32, les mises à jour, la sauvegarde et la restauration, et les crédits du projet. Les
 réglages sont décrits dans l'ordre où ils apparaissent à l'écran.

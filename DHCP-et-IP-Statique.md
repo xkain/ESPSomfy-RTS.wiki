@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[DHCP et IP statique →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/configuration/dhcp-static-ip/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/configuration/dhcp-static-ip/)**
+
 Ce sous-onglet gère l'**adresse IP** de l'appareil sur votre réseau : celle que vous taperez dans
 votre navigateur, et celle que Home Assistant utilisera. Il se trouve dans l'onglet **Réseau**,
 deuxième sous-onglet, à côté de [Connexion](Connexion) et de

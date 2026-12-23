@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Notice des boîtiers officiels (v2.x) →](https://xkain.github.io/ESPSomfy-RTS/guide/boitiers/fiche-v2/)**
+
 ## À qui s'adresse cette page ?
 
 **Utilisateurs ciblés :** Cette page d'aide et l'utilitaire associé s'adressent **exclusivement** aux personnes ayant acheté l'un de [mes boîtiers préassemblés](https://www.leboncoin.fr/profile/77a39e2a-ddb5-44c8-828a-954652c46ee7). 

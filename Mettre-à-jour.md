@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Mettre à jour →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/configuration/update/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/configuration/update/)**
+
 Cette page détaille les **trois fenêtres de mise à jour** du sous-onglet **Firmware**, et les
 fichiers qu'elles consomment. Pour la visite de l'onglet lui-même — relevé d'état, bandeau de
 statut, sauvegarde et restauration — voir [[Firmware]].

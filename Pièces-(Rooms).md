@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Cette page a déménagé.** Ce wiki n'est plus mis à jour et fermera à terme. Version à jour : **[Pièces →](https://xkain.github.io/ESPSomfy-RTS/guide/v2/somfy/rooms/)**
+>
+> **This page has moved.** This wiki is no longer updated and will eventually close. Up-to-date version: **[English documentation →](https://xkain.github.io/ESPSomfy-RTS/guide/en/v2/somfy/rooms/)**
+
 L'onglet **Pièces** est l'outil d'organisation principal de l'ESPSomfy-RTS. Il vous permet de segmenter vos moteurs par zones ou thématiques pour une navigation fluide.
 
 <img width="100%" src="https://github.com/user-attachments/assets/443274d6-7236-4e3d-a148-0f7ef4d2a97e" />
